@@ -8,16 +8,16 @@
     "Bootstrap resamples preserve constituency structure within each year, but still treat MyNeta as fixed external control data."
   ],
   "observed": {
-    "female_coef": -0.5442096065905037,
-    "female_se": 0.3801004173084942,
-    "female_p": 0.1522147530895269,
-    "winnable_gap": -0.10901204326531211,
-    "calibration_slope": 0.8846023290389167,
-    "calibration_intercept": 0.1544056047969838,
-    "calibration_r2": 0.8223813152138706,
-    "n_matched": 7812,
-    "match_rate_overall": 0.6441292875989446,
-    "match_rate_female": 0.6582597730138714,
-    "match_rate_male": 0.643140714600794
+    "female_coef": -0.6152577052660493,
+    "female_se": 0.4036824714388996,
+    "female_p": 0.1274804841352082,
+    "winnable_gap": -0.1642514978809082,
+    "calibration_slope": 0.8772052004021308,
+    "calibration_intercept": 0.20664557818424548,
+    "calibration_r2": 0.8104887013292824,
+    "n_matched": 7639,
+    "match_rate_overall": 0.644967916244512,
+    "match_rate_female": 0.657997399219766,
+    "match_rate_male": 0.6440632054176072
   }
 }

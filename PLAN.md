@@ -11,8 +11,8 @@ current manuscript and reproducibility package are the authoritative baseline.
 | **P0** | Add convergent validation beyond the subsequent-election criterion | Open: cabinet, leadership, committee, or expert-outcome data are not available locally |
 | **P0** | Complete exit-test calibration and define distributional breadth | Partial: threshold/persistence sensitivity is complete; a legal or decision-theoretic derivation and a within-group breadth benchmark remain open |
 | **P1** | Complete the external claim/source aggregation audit | Partial: major numerical and official-source audits are complete; broader aggregation remains open |
-| **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 444-link review queue and consumer are ready; human decisions remain |
-| **P2** | Deposit the frozen package with Zenodo and obtain a DOI | Open: local archive and deposition metadata are ready |
+| **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 440-link review queue and consumer are ready; human decisions remain |
+| **P2** | Deposit the frozen package as a separate Zenodo Publication record and obtain a paper DOI (existing DOI `10.5281/zenodo.21591947` is the GitHub software archive, not a paper DOI) | Open: local archive and deposition metadata are ready |
 
 ## 1. Convergent validation
 
@@ -69,7 +69,7 @@ Artifact: `outputs/external_claims_source_audit_2026-07-17.md`.
 ## 4. Fuzzy-link adjudication
 
 Review `experiments/results/entity_resolution_adjudication_template.csv`. For each
-of the 444 links, enter `accept` or `reject`, an evidence reference, reviewer, UTC
+of the 440 links, enter `accept` or `reject`, an evidence reference, reviewer, UTC
 timestamp, and notes. Then run:
 
 ```bash

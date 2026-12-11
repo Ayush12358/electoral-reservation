@@ -1,13 +1,13 @@
 Subset,N,N_female,Female_Coef,SE,P_value,CI_lower,CI_upper,Dimension
-2004,3051,210,-0.5209,0.5094,0.3065,-1.5193,0.4774,Year
-2009,4761,312,-0.5873,0.5382,0.2751,-1.6421,0.4675,Year
-Party: National,2199,181,-0.7883,0.9445,0.4039,-2.6396,1.063,Party Type
-Party: Regional/Other,5613,341,-0.3276,0.2946,0.2661,-0.905,0.2498,Party Type
-Seat: General,5409,343,-0.5123,0.504,0.3094,-1.5001,0.4755,Seat Type
-Seat: SC Reserved,1837,133,-0.0121,0.4817,0.98,-0.9561,0.932,Seat Type
-Seat: ST Reserved,566,46,-2.4823,1.6124,0.1237,-5.6426,0.6781,Seat Type
-Seat: Winnable,1207,110,-0.6192,1.1369,0.586,-2.8476,1.6092,Winnable
-Seat: Non-Winnable,6605,412,-0.2777,0.3518,0.43,-0.9672,0.4119,Winnable
-Capability: High Capability,3906,273,0.2359,0.3557,0.5071,-0.4612,0.933,Capability Level
-Capability: Low Capability,3906,249,-1.5122,0.5364,0.0048,-2.5635,-0.4608,Capability Level
-Full Sample,7812,522,-0.5442,0.3801,0.1522,-1.2892,0.2008,Full
+2004,2878,194,-0.7426,0.6058,0.2203,-1.93,0.4449,Year
+2009,4761,312,-0.5571,0.5372,0.2997,-1.6099,0.4958,Year
+Party: National,2166,178,-0.8283,0.9732,0.3947,-2.7357,1.0792,Party Type
+Party: Regional/Other,5473,328,-0.4098,0.3313,0.2162,-1.0592,0.2396,Party Type
+Seat: General,5298,331,-0.5889,0.5401,0.2756,-1.6475,0.4697,Seat Type
+Seat: SC Reserved,1814,131,0.006,0.4942,0.9903,-0.9626,0.9746,Seat Type
+Seat: ST Reserved,527,44,-2.6834,1.7135,0.1173,-6.0418,0.675,Seat Type
+Seat: Winnable,1195,111,-0.7274,1.1891,0.5407,-3.058,1.6032,Winnable
+Seat: Non-Winnable,6444,395,-0.3085,0.3714,0.4061,-1.0364,0.4193,Winnable
+Capability: High Capability,3820,265,0.158,0.3698,0.6692,-0.5668,0.8828,Capability Level
+Capability: Low Capability,3819,241,-1.6259,0.5658,0.0041,-2.7348,-0.5169,Capability Level
+Full Sample,7639,506,-0.5985,0.4036,0.1381,-1.3895,0.1925,Full

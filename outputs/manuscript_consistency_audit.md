@@ -12,12 +12,12 @@ Audits the major quantitative claims introduced or relied on by the current revi
 |---|---|---|---|
 | Core full-control female coefficient | `summary_with_controls.csv` | −0.60 pp | verified |
 | Renomination CV AUC | `validation_renomination.csv` | 0.670 | verified |
-| Future vote-share criterion coefficient | `tcpd_future_performance_validation.csv` | −0.061 pp | verified |
+| Future vote-share criterion coefficient | `tcpd_future_performance_validation.csv` | −0.060 pp | verified |
 | Future-win criterion odds ratio | `tcpd_future_performance_validation.csv` | 1.001 | verified |
-| Accept-all fuzzy-link sensitivity | `fuzzy_match_sensitivity.csv` | −0.65 pp | verified |
+| Accept-all fuzzy-link sensitivity | `fuzzy_match_sensitivity.csv` | −0.71 pp | verified |
 | Exit-test sensitivity design | `exit_test_sensitivity.csv` | 100 combinations | verified |
-| TCPD Lok Sabha panel size | `extended_summary.csv` | 24,380 candidates (1,798 female, 7.4%) | verified |
-| Vidhan Sabha pooled coefficient | `vidhansabha_summary.csv` | −0.50 pp | verified |
+| TCPD Lok Sabha panel size | `extended_summary.csv` | 24,095 candidates (1,774 female, 7.4%) | verified |
+| Vidhan Sabha pooled coefficient | `vidhansabha_summary.csv` | −0.49 pp | verified |
 
 ## Remaining audit scope
 

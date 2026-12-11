@@ -42,19 +42,19 @@ def main():
     future = pd.read_csv(RESULTS / "tcpd_future_performance_validation.csv")
     vote = future.loc[future["outcome"] == "next_election_vote_share"].iloc[0]
     win = future.loc[future["outcome"] == "next_election_win"].iloc[0]
-    require_close("Future vote-share coefficient", float(vote["capability_coefficient"]), -0.061153)
-    require_close("Future-win odds ratio", float(win["capability_odds_ratio"]), 1.001377)
+    require_close("Future vote-share coefficient", float(vote["capability_coefficient"]), -0.060312)
+    require_close("Future-win odds ratio", float(win["capability_odds_ratio"]), 1.001332)
     checks.extend([
-        ("Future vote-share criterion coefficient", "tcpd_future_performance_validation.csv", "−0.061 pp", "−0.061 pp" in paper),
+        ("Future vote-share criterion coefficient", "tcpd_future_performance_validation.csv", "−0.060 pp", "−0.060 pp" in paper),
         ("Future-win criterion odds ratio", "tcpd_future_performance_validation.csv", "1.001", "odds ratio is 1.001" in paper),
     ])
 
     fuzzy = pd.read_csv(RESULTS / "fuzzy_match_sensitivity.csv")
     fuzzy_all = fuzzy.loc[fuzzy["scenario"] == "exact_plus_fuzzy_score_ge_0.94"].iloc[0]
-    if int(fuzzy_all["n_fuzzy"]) != 444:
-        raise AssertionError("Fuzzy sensitivity does not contain the expected 444 candidate links")
-    require_close("Accept-all fuzzy coefficient", float(fuzzy_all["female_coef"]), -0.654215)
-    checks.append(("Accept-all fuzzy-link sensitivity", "fuzzy_match_sensitivity.csv", "−0.65 pp", "−0.65 pp" in paper))
+    if int(fuzzy_all["n_fuzzy"]) != 440:
+        raise AssertionError("Fuzzy sensitivity does not contain the expected 440 candidate links")
+    require_close("Accept-all fuzzy coefficient", float(fuzzy_all["female_coef"]), -0.712446)
+    checks.append(("Accept-all fuzzy-link sensitivity", "fuzzy_match_sensitivity.csv", "−0.71 pp", "−0.71 pp" in paper))
 
     exit_sensitivity = pd.read_csv(RESULTS / "exit_test_sensitivity.csv")
     if len(exit_sensitivity) != 100:
@@ -64,13 +64,13 @@ def main():
     checks.append(("Exit-test sensitivity design", "exit_test_sensitivity.csv", "100 combinations", "100 combinations" in paper))
 
     extended = read_series("extended_summary.csv")
-    if int(extended["n_total"]) != 24380 or int(extended["n_female"]) != 1798:
+    if int(extended["n_total"]) != 24095 or int(extended["n_female"]) != 1774:
         raise AssertionError("TCPD Lok Sabha sample totals differ from audited values")
-    checks.append(("TCPD Lok Sabha panel size", "extended_summary.csv", "24,380 candidates (1,798 female, 7.4%)", "24,380 candidates (1,798 female, 7.4%)" in paper))
+    checks.append(("TCPD Lok Sabha panel size", "extended_summary.csv", "24,095 candidates (1,774 female, 7.4%)", "24,095 candidates (1,774 female, 7.4%)" in paper))
 
     vidhan = read_series("vidhansabha_summary.csv")
-    require_close("Vidhan Sabha pooled female coefficient", float(vidhan["overall_female_coef"]), -0.4989)
-    checks.append(("Vidhan Sabha pooled coefficient", "vidhansabha_summary.csv", "−0.50 pp", "−0.50 pp" in paper))
+    require_close("Vidhan Sabha pooled female coefficient", float(vidhan["overall_female_coef"]), -0.4922)
+    checks.append(("Vidhan Sabha pooled coefficient", "vidhansabha_summary.csv", "−0.49 pp", "−0.49 pp" in paper))
 
     failed_text = [label for label, _, _, present in checks if not present]
     if failed_text:

@@ -14,8 +14,8 @@ r2_2009_party_constituency,0.7961036646691436
 n_2009_party_constituency,4433.0
 r2_2009_state_level_fallback,0.4504973188056304
 n_2009_state_level_fallback,2260.0
-regression_beta,0.877205200402132
-regression_beta_se,0.006143538990641039
-regression_intercept,0.20664557818423002
-regression_intercept_se,0.041264395402962055
+regression_beta,0.8772052004021308
+regression_beta_se,0.00614353899064103
+regression_intercept,0.20664557818424548
+regression_intercept_se,0.04126439540296205
 regression_r2,0.8104887013292824

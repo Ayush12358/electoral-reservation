@@ -115,6 +115,14 @@ Creator: Maurya, Ayush
 
 Repository: {REPOSITORY}
 
+## Record status
+
+The existing DOI `10.5281/zenodo.21591947` identifies the GitHub v0.1.0
+software/reproducibility archive, not a paper DOI. Its stale reference to an
+accompanying arXiv paper must be removed by the author in Zenodo (manual step).
+The metadata in this folder instead prepares a separate future
+Publication/working-paper record; that deposit has not been made and has no DOI.
+
 ## Upload these files individually
 
 - `{PAPER.name}` — preservation and reader copy

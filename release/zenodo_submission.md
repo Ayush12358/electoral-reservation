@@ -14,7 +14,7 @@
 - [x] Publish the record.
 - [x] Add the assigned DOI to the README, paper, and citation metadata.
 
-Published version DOI: `10.5281/zenodo.21591947`.
+GitHub software-archive version DOI (not a paper DOI): `10.5281/zenodo.21591947`.
 All-versions DOI: `10.5281/zenodo.21591946`.
 
 The deposit must not include compressed TCPD or other third-party raw election

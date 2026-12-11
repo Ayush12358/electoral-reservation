@@ -12,7 +12,7 @@
 
 ## Abstract
 
-We introduce a computational measurement framework and provide an initial empirical validation of its measurement properties. The framework should be interpreted as a proof-of-concept rather than a fully validated measurement instrument. The core contribution is a conceptual decomposition: representation deficits occur through sequential institutional filters — nomination, seat quality, and vote conversion — each of which is independently measurable. We operationalize measured electoral contribution as a party-normalized residual: an observable proxy for latent capability, not capability itself. We evaluate the framework using Indian parliamentary elections (2004–2009), a TCPD extension through 2019, and a five-state Vidhan Sabha replication. The strongest substantive finding is the diagnostic decomposition: the largest observed disparity is the candidacy representation gap (women are 6.6% of matched candidates versus the contemporary 48.6% female-elector benchmark), while the vote-conversion gap is small and statistically uncertain. Within the observed nominated sample, measured electoral contribution differs little by gender after conditioning on observed covariates (−0.60 pp, SE: 0.40, p = 0.14, 95% CI: [−1.39, +0.19]); this estimate does not generalize to potential candidates because nomination is endogenous. Validation is mixed: the residual predicts 2009 renomination (OR = 1.05 per percentage point, cross-validated AUC = 0.66), but adds little to current vote share for predicting later vote share or winning among selected TCPD recontesters. The exit diagnostic is evaluated over 100 threshold and persistence choices; no combination yields a pass on the three observable conditions, while distributional breadth remains unmeasured. The five-state replication demonstrates institutional-setting portability with heterogeneous results; portability to other groups remains an open question.
+We introduce a computational measurement framework and provide an initial empirical validation of its measurement properties. The framework should be interpreted as a proof-of-concept rather than a fully validated measurement instrument. The core contribution is a conceptual decomposition: representation deficits occur through sequential institutional filters — nomination, seat quality, and vote conversion — each of which is independently measurable. We operationalize measured electoral contribution as a party-normalized residual: an observable proxy for latent capability, not capability itself. We evaluate the framework using Indian parliamentary elections (2004–2009), a TCPD extension through 2019, and a five-state Vidhan Sabha replication. The strongest substantive finding is the diagnostic decomposition: the largest observed disparity is the candidacy representation gap (women are 6.6% of matched candidates versus the contemporary 48.6% female-elector benchmark), while the vote-conversion gap is small and statistically uncertain. Within the observed nominated sample, measured electoral contribution differs little by gender after conditioning on observed covariates (−0.60 pp, SE: 0.40, p = 0.14, 95% CI: [−1.39, +0.19]); this estimate does not generalize to potential candidates because nomination is endogenous. Validation is mixed: the residual predicts 2009 renomination (OR = 1.05 per percentage point, cross-validated AUC = 0.67), but adds little to current vote share for predicting later vote share or winning among selected TCPD recontesters. The exit diagnostic is evaluated over 100 threshold and persistence choices; no combination yields a pass on the three observable conditions, while distributional breadth remains unmeasured. The five-state replication demonstrates institutional-setting portability with heterogeneous results; portability to other groups remains an open question.
 
 **Keywords:** candidate capability, party gatekeeping, women's representation, electoral reservation, India, quota exit
 
@@ -54,11 +54,11 @@ The literature on women's representation in India consistently identifies party 
 
 CASI research (Bhowmick) documents that candidate selection committees remain male-dominated, and women's entry is largely filtered through family pipelines rather than independent organizational advancement. This is evidence consistent with party gatekeeping, although the available data do not observe nomination aspirants or directly estimate their ticket probabilities.
 
-ADR's 2026 analysis reports that, within its defined party-ticket universe, no national party met the 33% benchmark for female candidate distribution. This is an attributed research finding, not an official all-party census; the enacted reservation's seat provisions were not yet operative. The Hindu reported that only 10.2% of women were fielded in 20 state assembly elections since the bill's passage.
+ADR's 2026 ticket-distribution analysis reports that, in its 2024 Lok Sabha universe, no national party met the 33% benchmark for female candidates. This is an attributed research finding, not an official all-party census; the enacted reservation's seat provisions were not yet operative. The Hindu, reporting ADR's analysis, found that women were only 10.2% of candidates fielded across the 20 States/UTs that held Assembly elections after the bill's passage.
 
 ### 2.3 Voter Acceptance and Exposure Effects
 
-When women do receive comparable tickets, the evidence suggests they perform similarly to men. PRS's analysis of the 2019 Lok Sabha found that across parties with 10 or more MPs, women were as likely to win as men — implying that the conversion deficit (voter-side bias) is small when ticket quality is controlled.
+When women do receive comparable tickets, the evidence suggests they perform similarly to men. PRS's analysis of the 2019 Lok Sabha found that across parties with 10 or more MPs, women were as likely to win as men — consistent with a small conversion deficit within parties.
 
 Banerjee, Banerjee, Hankla, Singh, and Thomas ("She Wins," 2021) find that party affiliation often dampens the effect of gender on voter choice — party loyalty becomes the primary factor, and gender becomes secondary. This supports the finding that the conversion deficit is small. Beaman et al. (2009) show that exposure to women leaders reduces gender bias, suggesting that representation can be self-reinforcing.
 
@@ -66,7 +66,7 @@ Banerjee, Banerjee, Hankla, Singh, and Thomas ("She Wins," 2021) find that party
 
 Bhavnani (2009) provides critical evidence on what happens after gender quotas are removed. Using a natural experiment in Indian panchayats, he finds that gender quotas persist: women in constituencies previously reserved for them were approximately five times more likely to win subsequent elections. Quotas introduce women into politics and teach parties that women can win. However, ethnic quotas (SC/ST) appear not to persist — Bhavnani (2017) finds that after removal, SC candidates' chances of winning do not improve, using a different empirical design. This asymmetry has direct implications for exit policy, though the comparison draws on two distinct studies with different empirical strategies.
 
-Bhalotra, Clots-Figueras, and Iyer (2018) find that a woman's electoral victory increases her own re-election probability but does not reliably increase new female entry — suggesting structural barriers persist even after individual success.
+Bhalotra, Clots-Figueras, and Iyer (2018) find that female incumbents are more likely than male incumbents to recontest, while new female entry declines — suggesting structural barriers persist even after individual success.
 
 ### 2.5 Computational Measurement and Fairness
 
@@ -284,7 +284,7 @@ A new proxy requires validation against related but distinct outcomes, alongside
 | Predictor | Odds Ratio | Coef / SE | p-value |
 |---|---:|---:|---:|
 | Capability (2004) | 1.046 | 0.045 / 0.007 | <0.001 |
-| Female | 0.744 | −0.296 / 0.213 | 0.165 |
+| Female | 0.775 | −0.255 / 0.219 | 0.244 |
 | Has Criminal Cases | 1.387 | 0.327 / 0.130 | 0.012 |
 | Log Assets | 1.077 | 0.074 / 0.017 | <0.001 |
 | Education | 1.203 | 0.185 / 0.048 | <0.001 |
@@ -297,19 +297,19 @@ Each 1 percentage-point increase in capability increases the odds of renominatio
 - Female high capability: 16.8% renomination rate
 - Female low capability: 10.3% renomination rate
 
-**Incremental validity:** Capability is predictive, but it does not dominate raw vote share for predicting renomination. In 5-fold cross-validation, raw vote share + controls achieves AUC = 0.692, capability + controls achieves AUC = 0.660, and raw vote share + capability + controls reaches AUC = 0.696. The residual therefore adds modest incremental signal when paired with raw vote share (+0.004 AUC), but raw vote share remains the stronger single benchmark for this particular outcome. This is a constraint on the measurement claim, not a failure of the decomposition: renomination is partly a party-selection decision that may reward observed vote share directly.
+**Incremental validity:** Capability is predictive, but it does not dominate raw vote share for predicting renomination. In 5-fold cross-validation, raw vote share + controls achieves AUC = 0.695, capability + controls achieves AUC = 0.664, and raw vote share + capability + controls reaches AUC = 0.701. The residual therefore adds modest incremental signal when paired with raw vote share (+0.006 AUC), but raw vote share remains the stronger single benchmark for this particular outcome. This is a constraint on the measurement claim, not a failure of the decomposition: renomination is partly a party-selection decision that may reward observed vote share directly.
 
-**Subsequent-election criterion validity (TCPD):** The TCPD panel supplies stable candidate identifiers for 18,325 candidate-election records in 2004–2014, of which 2,616 (14.3%) recontested at the next scheduled Lok Sabha election. Recontesting is strongly selected: controlling for current vote share and observed covariates, a one-point higher residual is associated with 1.2% higher odds of recontesting (OR = 1.012, p < 0.001); women recontest at 16.7% versus 14.1% for men. The validation sample is therefore not representative of all nominated candidates.
+**Subsequent-election criterion validity (TCPD):** The TCPD panel supplies stable candidate identifiers for 18,040 candidate-election records in 2004–2014, of which 2,572 (14.3%) recontested at the next scheduled Lok Sabha election. Recontesting is strongly selected: controlling for current vote share and observed covariates, a one-point higher residual is associated with 1.1% higher odds of recontesting (OR = 1.011, p < 0.001); women recontest at 16.9% versus 14.1% for men. The validation sample is therefore not representative of all nominated candidates.
 
-Among recontesters, contribution has little incremental persistence once current vote share is included: the coefficient for next-election vote share is −0.061 pp (HC3 SE = 0.032, p = 0.056), and grouped five-fold cross-validated RMSE changes only from 11.383 to 11.372. For next-election winning, its odds ratio is 1.001 (p = 0.797), with grouped cross-validated AUC essentially unchanged (0.8461 to 0.8462). These results do not provide independent support for treating the residual as a stable capability instrument; they reinforce its narrower role as an election-specific, model-dependent measure of electoral contribution.
+Among recontesters, contribution has little incremental persistence once current vote share is included: the coefficient for next-election vote share is −0.060 pp (HC3 SE = 0.032, p = 0.056), and grouped five-fold cross-validated RMSE changes only from 11.382 to 11.381. For next-election winning, its odds ratio is 1.001 (p = 0.801), with grouped cross-validated AUC essentially unchanged (0.8473 to 0.8471). These results do not provide independent support for treating the residual as a stable capability instrument; they reinforce its narrower role as an election-specific, model-dependent measure of electoral contribution.
 
 **Validity assessment:** The residual is theoretically motivated as candidate-specific electoral contribution (Section 3.1.1), and the renomination association shows that it is consequential to one party decision. However, the limited incremental signal for subsequent performance, weak temporal stability, and endogenous validation samples mean that validation remains preliminary. Convergent validity (expert assessments or appointments), discriminant validity from raw vote share, and portability remain to be demonstrated.
 
 ### 4.5 Robustness and Measurement Audit
 
-The measurement-validation suite implements several roadmap items. On the full 2004–2009 candidate table (N = 12,128), the expected-vote model has R² = 0.805. Regressing actual vote share on expected vote share yields a calibration slope of 0.885 and intercept of 0.154. Residuals have mean −0.95 pp, SD 6.84 pp, median −0.27 pp, and high kurtosis (12.73), indicating heavy-tailed candidate/constituency shocks. Breusch–Pagan tests reject homoskedasticity (p < 0.001), so HC3 robust standard errors are used throughout. Influence diagnostics identify 1,151 observations with Cook's distance above 4/N; these are retained but flagged for robustness review.
+The measurement-validation suite implements several roadmap items. On the full 2004–2009 candidate table (N = 11,844), the expected-vote model has R² = 0.791. Regressing actual vote share on expected vote share yields a calibration slope of 0.877 and intercept of 0.207. Residuals have mean −0.97 pp, SD 7.08 pp, median −0.29 pp, and high kurtosis (12.01), indicating heavy-tailed candidate/constituency shocks. Breusch–Pagan tests reject homoskedasticity (p < 0.001), so HC3 robust standard errors are used throughout. Influence diagnostics identify 1,142 observations with Cook's distance above 4/N; these are retained but flagged for robustness review.
 
-Temporal stability is weak in the current pre/post-delimitation window: for 731 repeated cleaned candidate names observed in both 2004 and 2009, the residual correlation is only 0.052. This weak correlation should be interpreted cautiously because the 2008 delimitation changed constituency boundaries and the repeated-name match is not a manually verified candidate panel.
+Temporal stability is weak in the current pre/post-delimitation window: for 694 repeated cleaned candidate names observed in both 2004 and 2009, the residual correlation is only 0.053. This weak correlation should be interpreted cautiously because the 2008 delimitation changed constituency boundaries and the repeated-name match is not a manually verified candidate panel.
 
 Implemented robustness checks now include:
 - First-stage calibration and residual distribution audit.
@@ -318,10 +318,10 @@ Implemented robustness checks now include:
 - Expected-vote model ablations.
 - A 1,728-specification curve varying controls, vote-share thresholds, year filters, party filters, seat filters, and winnability thresholds.
 - Placebo tests: gender-label permutation and capability-score permutation.
-- Constituency-block full-pipeline bootstrap over the raw election table (100 year-stratified draws), which re-estimates the first-stage baseline before matching and serves as a conservative uncertainty stress test (female coefficient mean −0.30 pp; 95% interval [−1.46, +0.61]; winnable-gap mean +0.74 pp; 95% interval [-8.34, +12.11]).
+- Constituency-block full-pipeline bootstrap over the raw election table (100 year-stratified draws), which re-estimates the first-stage baseline before matching and serves as a conservative uncertainty stress test (female coefficient mean −0.32 pp; 95% interval [−1.52, +0.62]; winnable-gap mean +1.27 pp; 95% interval [−7.37, +13.00]).
 - TCPD model-family sensitivity benchmark (baseline vs ridge vs random forest vs gradient boosting surrogate), which shows that tree-based models can reduce RMSE but do not overturn the main interpretive baseline.
 
-**Fuzzy-link sensitivity:** The exact-match sample remains the main analysis. As a bound, we re-estimated the full-control model after accepting all 444 conservative fuzzy links (name score ≥0.93; composite score ≥0.94) without manual adjudication. The female coefficient changes from −0.54 pp to −0.65 pp (HC3 SE = 0.38, p = 0.084; 95% CI [−1.40, +0.09]). Across stricter score thresholds (0.95–0.98), it ranges from −0.57 to −0.68 pp and all confidence intervals include zero. The qualitative inference therefore does not depend on these candidate links, but their effect is not negligible enough to silently merge them; the review queue remains unresolved.
+**Fuzzy-link sensitivity:** The exact-match sample remains the main analysis. As a bound, we re-estimated a sensitivity specification (female, criminal cases, log assets, education, and year fixed effects, without the education-missing indicator) after accepting all 440 conservative fuzzy links (name score ≥0.93; composite score ≥0.94) without manual adjudication. The female coefficient moves from −0.62 pp in the exact-match version of this sensitivity specification to −0.71 pp (HC3 SE = 0.40, p = 0.076; 95% CI [−1.50, +0.08]). Across stricter score thresholds (0.95–0.98), it ranges from −0.64 to −0.74 pp and all confidence intervals include zero. The qualitative inference therefore does not depend on these candidate links, but their effect is not negligible enough to silently merge them; the review queue remains unresolved.
 
 Remaining requirements now center on hierarchical models, manual entity-resolution adjudication, and contemporary-election replication.
 
@@ -354,22 +354,22 @@ The current benchmarks are mixed and therefore useful. For the 2004 → 2009 ren
 
 | Model | CV AUC | CV Brier | Δ AUC vs. raw vote share + controls |
 |---|---:|---:|---:|
-| Intercept only | 0.500 | 0.138 | −0.192 |
-| Raw vote share | 0.684 | 0.127 | −0.008 |
-| Capability only | 0.624 | 0.135 | −0.068 |
-| Controls only | 0.634 | 0.135 | −0.058 |
-| Raw vote share + controls | 0.692 | 0.127 | 0.000 |
-| Capability + controls | 0.660 | 0.133 | −0.032 |
-| Raw vote share + capability + controls | 0.696 | 0.127 | +0.004 |
+| Intercept only | 0.500 | 0.137 | −0.195 |
+| Raw vote share | 0.688 | 0.125 | −0.007 |
+| Capability only | 0.625 | 0.133 | −0.070 |
+| Controls only | 0.634 | 0.133 | −0.061 |
+| Raw vote share + controls | 0.695 | 0.125 | 0.000 |
+| Capability + controls | 0.664 | 0.130 | −0.030 |
+| Raw vote share + capability + controls | 0.701 | 0.125 | +0.006 |
 
 For 2009 vote-share prediction, the first-stage ablation confirms that party baselines carry most predictive signal:
 
 | Expected-vote model | RMSE | MAE | R² |
 |---|---:|---:|---:|
-| Global mean only | 14.73 | 12.10 | −0.027 |
-| Party national mean | 9.40 | 4.89 | 0.582 |
-| Party-state baseline | 8.05 | 3.68 | 0.693 |
-| Party-constituency baseline | 8.00 | 3.65 | 0.697 |
+| Global mean only | 14.75 | 12.16 | −0.029 |
+| Party national mean | 9.61 | 4.95 | 0.564 |
+| Party-state baseline | 8.37 | 3.89 | 0.668 |
+| Party-constituency baseline | 8.33 | 3.86 | 0.672 |
 
 This benchmark supports the party-normalization premise, but it also warns against overstating the residual as a superior predictive score. It is best interpreted as a diagnostic measurement of candidate-specific over/under-performance conditional on party and seat context.
 
@@ -413,7 +413,7 @@ The 2024 election represented a regression — both in the number of women MPs (
 
 The observed evidence shows a large candidacy representation gap and is consistent with party gatekeeping; it does not directly identify nomination discrimination because nomination aspirants are unobserved:
 
-- ADR's 2026 ticket-distribution analysis reports that no national party in its defined universe met the 33% benchmark
+- ADR's 2026 ticket-distribution analysis reports that no national party in its 2024 Lok Sabha universe met the 33% benchmark
 - TMC had the highest proportion of women MPs at 38% (11 of 29)
 - Party-specific winner counts are omitted here pending a single authoritative, election-specific source
 - Across parties with 10+ MPs in 2019, women were as likely to win as men (PRS analysis)
@@ -425,8 +425,8 @@ When women receive comparable tickets, their performance appears similar to men'
 Descriptive evidence is consistent with Stage 1 as a primary barrier:
 
 - Women were only 9.6% of Lok Sabha 2024 candidates despite women comprising 48.6% of registered electors (ECI 2024)
-- ADR's defined party-ticket universe did not meet the 33% benchmark
-- ADR found that only 10.2% of women were fielded in 20 state assembly elections since the Women's Reservation Bill's passage
+- No national party in ADR's 2024 Lok Sabha ticket analysis met the 33% benchmark
+- ADR found that women were only 10.2% of candidates fielded across the 20 States/UTs that held Assembly elections after the Women's Reservation Bill's passage
 
 Complementary evidence from the TCPD-AID panel documents the representation shortfall at scale: among observed major-party candidates across multiple election cycles, 92.89% were men. This is evidence consistent with party gatekeeping, not a direct estimate of ticket probabilities among aspirants. The reservation of SC/ST seats modestly expands the observed female candidate pool: the odds that an observed candidate is a woman are 1.27 times higher in reserved constituencies than in General constituencies, suggesting that caste-based institutional correction may create a partial pipeline for gender diversity.
 
@@ -468,47 +468,47 @@ We apply the party-normalized measured-contribution framework to candidate-level
 | + Year FE | −0.62 pp | 0.40 | 0.12 | [−1.41, +0.17] | Year |
 | + Criminal + Assets | −0.61 pp | 0.41 | 0.13 | [−1.40, +0.19] | Criminal, Log Assets |
 | Full controls | −0.60 pp | 0.40 | 0.14 | [−1.39, +0.19] | Criminal, Log Assets, Education, Education missing, Year |
-| Full, excluding single-candidate party-state groups | −0.51 pp | 0.39 | 0.19 | [−1.27, +0.26] | Full |
+| Full, excluding single-candidate party-state groups | −0.55 pp | 0.40 | 0.17 | [−1.34, +0.24] | Full |
 
-The gender coefficient is **not statistically significant** in any specification. The 95% confidence interval includes zero in all specifications. This means we cannot reject the null hypothesis that men and women have the same measured-contribution residual in the observed nominated sample. The coefficient is stable across specifications (roughly −0.51 to −0.55 pp), but this is descriptive rather than causal because nomination is endogenous.
+The gender coefficient is **not statistically significant** in any specification. The 95% confidence interval includes zero in all specifications. This means we cannot reject the null hypothesis that men and women have the same measured-contribution residual in the observed nominated sample. The coefficient is stable across specifications (roughly −0.55 to −0.62 pp), but this is descriptive rather than causal because nomination is endogenous.
 
 **Three-stage decomposition:**
 
-1. **Candidacy representation gap (Stage 1):** Women are 6.7% of matched candidates versus the contemporary 48.6% female-elector benchmark. This is the largest observed shortfall, while the cross-time comparison is approximate and does not identify ticket probabilities among unobserved aspirants.
+1. **Candidacy representation gap (Stage 1):** Women are 6.6% of matched candidates versus the contemporary 48.6% female-elector benchmark. This is the largest observed shortfall, while the cross-time comparison is approximate and does not identify ticket probabilities among unobserved aspirants.
 
-2. **Winnable seat deficit (Stage 2):** Among ticketed candidates, women have a *higher* share of winnable tickets (21.1% vs. 15.0%). This is consistent with survivorship bias, over-screening, or seat-quality compensation; it is not evidence that parties provide women equal nomination access.
+2. **Winnable seat deficit (Stage 2):** Among ticketed candidates, women have a *higher* share of winnable tickets (21.9% vs. 15.2%). This is consistent with survivorship bias, over-screening, or seat-quality compensation; it is not evidence that parties provide women equal nomination access.
 
-3. **Vote conversion deficit (Stage 3):** Among candidates in winnable seats, the female capability gap is −0.11 pp. This is substantively small relative to residual dispersion and does not support a large voter-side conversion penalty in the observed sample.
+3. **Vote conversion deficit (Stage 3):** Among candidates in winnable seats, the female capability gap is −0.16 pp. This is substantively small relative to residual dispersion and does not support a large voter-side conversion penalty in the observed sample.
 
-**Institutional simulation:** A simple pipeline simulation illustrates the diagnostic value of the decomposition. Under the observed pipeline, the simulated female winner share is 8.4%. Equalizing nominations to the contemporary 48.6% female-elector benchmark while holding observed female winnability and conversion rates fixed raises the simulated winner share to 54.8%. Equalizing only winnable-seat allocation lowers the simulated share to 6.1% because women already have a higher observed winnable-ticket rate in this selected sample. Equalizing only conversion raises the simulated share slightly to 9.1%. This is a descriptive simulation, not a causal counterfactual, and uses a contemporary benchmark for historical elections; it reinforces that nomination is the largest bottleneck in the measured pipeline.
+**Institutional simulation:** A simple pipeline simulation illustrates the diagnostic value of the decomposition. Under the observed pipeline, the simulated female winner share is 8.6%. Equalizing nominations to the contemporary 48.6% female-elector benchmark while holding observed female winnability and conversion rates fixed raises the simulated winner share to 55.7%. Equalizing only winnable-seat allocation lowers the simulated share to 6.1% because women already have a higher observed winnable-ticket rate in this selected sample. Equalizing only conversion raises the simulated share slightly to 9.3%. This is a descriptive simulation, not a causal counterfactual, and uses a contemporary benchmark for historical elections; it reinforces that nomination is the largest bottleneck in the measured pipeline.
 
-**Specification curve and placebo tests:** Across 1,728 specifications, the median female coefficient is −0.29 pp, the 5th–95th percentile range is [−1.25, +0.30], and 94.9% of confidence intervals include zero. Gender-label permutation yields a two-sided permutation p-value of 0.10 for the observed coefficient. Measured-contribution-score permutation reduces in-sample renomination AUC from 0.668 to 0.638 on average, indicating that the proxy contains predictive information, although raw vote share remains stronger for the renomination task.
+**Specification curve and placebo tests:** Across 1,728 specifications, the median female coefficient is −0.34 pp, the 5th–95th percentile range is [−1.49, +0.30], and 94.9% of confidence intervals include zero. Gender-label permutation yields a two-sided permutation p-value of 0.12 for the observed coefficient. Measured-contribution-score permutation reduces in-sample renomination AUC from 0.667 to 0.639 on average, indicating that the proxy contains predictive information, although raw vote share remains stronger for the renomination task.
 
-**Interpretation:** Across the analyzed elections, observed disparities are more consistent with party-level nomination constraints than with voter-side rejection. Women who receive tickets have somewhat higher observed win rates in the matched sample (14.4% vs. 10.7%) and a higher observed winnable-ticket rate, yet they remain a small minority of candidates. The capability gap is substantively small and statistically uncertain. However, selection into candidacy prevents definitive causal attribution: we only observe capability for candidates who were nominated, and women who receive tickets are not randomly selected.
+**Interpretation:** Across the analyzed elections, observed disparities are more consistent with party-level nomination constraints than with voter-side rejection. Women who receive tickets have somewhat higher observed win rates in the matched sample (14.8% vs. 10.7%) and a higher observed winnable-ticket rate, yet they remain a small minority of candidates. The capability gap is substantively small and statistically uncertain. However, selection into candidacy prevents definitive causal attribution: we only observe capability for candidates who were nominated, and women who receive tickets are not randomly selected.
 
-**Limitations:** These results cover only 2004 and 2009 elections, which span the 2008 delimitation that changed constituency boundaries. A same-name constituency in 2004 and 2009 is not necessarily a comparable geographic unit; treating 2004 as a pre-delimitation replication and 2009 as the start of the stable-boundary period would be more rigorous. The exact merge between parliament data and MyNeta achieves 64.4% coverage overall (65.8% for women, 64.3% for men). The theoretical upper bound for 2004 matching is only 60.0% because the local MyNeta file contains fewer affidavit rows than the election-results file, so the plan's >85% target is impossible without additional raw data. A conservative fuzzy-matching pass identifies 444 candidate links for manual review. An accept-all sensitivity moves the full-control coefficient from −0.54 to −0.65 pp but leaves its 95% confidence interval crossing zero; these links are therefore not admitted to the main analysis. Standard errors are heteroskedasticity-robust (HC3). The 6.7% candidate share (2004–2009 matched sample) and the contemporary 48.6% female-elector benchmark are from different time periods; the comparison is approximate.
+**Limitations:** These results cover only 2004 and 2009 elections, which span the 2008 delimitation that changed constituency boundaries. A same-name constituency in 2004 and 2009 is not necessarily a comparable geographic unit; treating 2004 as a pre-delimitation replication and 2009 as the start of the stable-boundary period would be more rigorous. The exact merge between parliament data and MyNeta achieves 64.5% coverage overall (65.8% for women, 64.4% for men). The theoretical upper bound for 2004 matching is only 60.0% because the local MyNeta file contains fewer affidavit rows than the election-results file, so the plan's >85% target is impossible without additional raw data. A conservative fuzzy-matching pass identifies 440 candidate links for manual review. An accept-all sensitivity moves the coefficient of the fuzzy sensitivity specification (criminal cases, assets, education, year fixed effects) from −0.62 to −0.71 pp but leaves its 95% confidence interval crossing zero; these links are therefore not admitted to the main analysis. Standard errors are heteroskedasticity-robust (HC3). The 6.6% candidate share (2004–2009 matched sample) and the contemporary 48.6% female-elector benchmark are from different time periods; the comparison is approximate.
 
 ### 5.7 Heterogeneity Analysis
 
-We run separate regressions by party type, seat type, year, and capability level to identify where the gender gap varies. All regressions use the corrected matched sample (N = 7,812).
+We run separate regressions by party type, seat type, year, and capability level to identify where the gender gap varies. All regressions use the corrected matched sample (N = 7,639).
 
 | Subset | Female Coef | SE | p-value | N |
 |---|---:|---:|---:|---:|
-| 2004 | −0.52 | 0.51 | 0.31 | 3,051 |
-| 2009 | −0.59 | 0.54 | 0.28 | 4,761 |
-| National parties | −0.79 | 0.94 | 0.40 | 2,199 |
-| Regional/other parties | −0.33 | 0.29 | 0.27 | 5,613 |
-| General seats | −0.51 | 0.50 | 0.31 | 5,409 |
-| SC Reserved | −0.01 | 0.48 | 0.98 | 1,837 |
-| ST Reserved | −2.48 | 1.61 | 0.12 | 566 |
-| Winnable seats | −0.62 | 1.14 | 0.59 | 1,207 |
-| High capability | +0.24 | 0.36 | 0.51 | 3,906 |
-| Low capability | −1.51 | 0.54 | 0.005 | 3,906 |
-| Full sample (ref) | −0.54 | 0.38 | 0.15 | 7,812 |
+| 2004 | −0.74 | 0.61 | 0.22 | 2,878 |
+| 2009 | −0.56 | 0.54 | 0.30 | 4,761 |
+| National parties | −0.83 | 0.97 | 0.39 | 2,166 |
+| Regional/other parties | −0.41 | 0.33 | 0.22 | 5,473 |
+| General seats | −0.59 | 0.54 | 0.28 | 5,298 |
+| SC Reserved | +0.01 | 0.49 | 0.99 | 1,814 |
+| ST Reserved | −2.68 | 1.71 | 0.12 | 527 |
+| Winnable seats | −0.73 | 1.19 | 0.54 | 1,195 |
+| High capability | +0.16 | 0.37 | 0.67 | 3,820 |
+| Low capability | −1.63 | 0.57 | 0.004 | 3,819 |
+| Full sample (ref) | −0.60 | 0.40 | 0.14 | 7,639 |
 
-The low-capability split is statistically significant, but this split conditions on the dependent variable and is vulnerable to Berkson's paradox/truncation artifacts. To address this, we test pre-treatment interactions — whether the gender gap varies with education, assets, party type, seat type, or winnability. None are statistically significant: female × education (p = 0.50), female × log assets (p = 0.97), female × national party (p = 0.68), female × SC seat (p = 0.27), female × ST seat (p = 0.21), and female × winnable seat (p = 0.94).
+The low-capability split is statistically significant, but this split conditions on the dependent variable and is vulnerable to Berkson's paradox/truncation artifacts. To address this, we test pre-treatment interactions — whether the gender gap varies with education, assets, party type, seat type, or winnability. None are statistically significant: female × education (p = 0.58), female × log assets (p = 0.98), female × national party (p = 0.74), female × SC seat (p = 0.23), female × ST seat (p = 0.21), and female × winnable seat (p = 0.97).
 
-The lack of significant pre-treatment interactions supports the interpretation that DV-conditioned patterns are suggestive but likely artifactual. The overall null result (female coefficient = −0.54, p = 0.15) appears robust across pre-treatment subgroups. The ST-reserved point estimate remains negative and substantively large, but with only 46 women in the ST sample it is too imprecise for a firm conclusion.
+The lack of significant pre-treatment interactions supports the interpretation that DV-conditioned patterns are suggestive but likely artifactual. The overall null result (female coefficient = −0.60, p = 0.14) appears robust across pre-treatment subgroups. The ST-reserved point estimate remains negative and substantively large, but with only 44 women in the ST sample it is too imprecise for a firm conclusion.
 
 ### 5.8 Criminal Cases and Electoral Viability
 
@@ -524,19 +524,19 @@ This demonstrates that "winnability" in India is partly a function of money powe
 
 India's constitutional reservation for Scheduled Castes (SC) and Scheduled Tribes (ST) provides a natural comparison: these are groups that *already* receive seat-level institutional correction. If reservation is associated with different capability distributions, this informs the design of future women's reservation exit conditions.
 
-In our sample, SC candidates comprise 23.5% of observations (7.2% female), ST candidates 7.2% (8.1% female), and General candidates 69.2% (6.3% female). Women's candidate share is slightly higher in reserved seats, consistent with the framework's prediction that institutional correction can modestly expand the candidate pool.
+In our sample, SC candidates comprise 23.7% of observations (7.2% female), ST candidates 6.9% (8.3% female), and General candidates 69.3% (6.3% female). Women's candidate share is slightly higher in reserved seats, consistent with the framework's prediction that institutional correction can modestly expand the candidate pool.
 
 **Capability by category:**
 
 | Category | Female Coef | SE | p-value | N | N_Female |
 |---|---:|---:|---:|---:|---:|
-| General | −0.51 | 0.50 | 0.31 | 5,409 | 343 |
-| SC Reserved | −0.01 | 0.48 | 0.98 | 1,837 | 133 |
-| ST Reserved | −2.48 | 1.61 | 0.12 | 566 | 46 |
-| Interaction (F × SC) | +0.52 | 0.70 | 0.46 | 7,812 | — |
-| Interaction (F × ST) | −1.93 | 1.70 | 0.25 | 7,812 | — |
+| General | −0.59 | 0.54 | 0.28 | 5,298 | 331 |
+| SC Reserved | +0.01 | 0.49 | 0.99 | 1,814 | 131 |
+| ST Reserved | −2.68 | 1.71 | 0.12 | 527 | 44 |
+| Interaction (F × SC) | +0.86 | 0.72 | 0.23 | 7,639 | — |
+| Interaction (F × ST) | −2.21 | 1.76 | 0.21 | 7,639 | — |
 
-SC reserved seats show essentially no gender gap in capability (−0.01 pp, p = 0.98). ST reserved seats show a larger negative point estimate (−2.48 pp, p = 0.12), but with only 46 women (8.1%) in the ST sample, this estimate is too imprecise for substantive interpretation — the 95% CI spans [−5.64, +0.68]. The category × gender interaction terms are not statistically significant (SC: p = 0.46; ST: p = 0.25), meaning we cannot reject the null that the gender gap is the same across categories.
+SC reserved seats show essentially no gender gap in capability (+0.01 pp, p = 0.99). ST reserved seats show a larger negative point estimate (−2.68 pp, p = 0.12), but with only 44 women (8.3%) in the ST sample, this estimate is too imprecise for substantive interpretation — the 95% CI spans [−6.04, +0.68]. The category × gender interaction terms are not statistically significant (SC: p = 0.23; ST: p = 0.21), meaning we cannot reject the null that the gender gap is the same across categories.
 
 One possible explanation for the negative ST point estimate is that ST reserved seats are geographically concentrated in areas where party and local-network structures differ from General and SC seats. However, the sample is too small to test this mechanism.
 
@@ -558,7 +558,7 @@ These findings reinforce the paper's central message: the nomination stage is th
 
 ### 6.1 The Primary Diagnosis: Evidence Consistent with Party Gatekeeping
 
-The evidence suggests that Stage 1 (nomination) is the dominant barrier. Stage 2 (seat quality) does not appear to be a deficit in the selected 2004–2009 matched sample — women who receive tickets have a higher winnable-seat rate than men (21.1% vs. 15.0%), consistent with selection on quality or seat-quality compensation. Stage 3 (vote conversion) is small and statistically uncertain (−0.11 pp among winnable candidates). The correction should therefore primarily target party nomination rules, while further data should test whether this pattern holds in contemporary elections.
+The evidence suggests that Stage 1 (nomination) is the dominant barrier. Stage 2 (seat quality) does not appear to be a deficit in the selected 2004–2009 matched sample — women who receive tickets have a higher winnable-seat rate than men (21.9% vs. 15.2%), consistent with selection on quality or seat-quality compensation. Stage 3 (vote conversion) is small and statistically uncertain (−0.16 pp among winnable candidates). The correction should therefore primarily target party nomination rules, while further data should test whether this pattern holds in contemporary elections.
 
 **Mandatory party candidate quotas for winnable seats:**
 
@@ -568,7 +568,7 @@ A party can satisfy a simple quota by giving women losing seats. The meaningful 
 
 ### 6.2 The Exit Question
 
-The five-condition test provides a principled basis for when to remove reservation:
+The five-condition test provides a framework for assessing whether the conditions for relaxation are met:
 
 **Current status against exit conditions:**
 
@@ -614,11 +614,11 @@ This paper makes three contributions:
 
 3. **A formal five-condition test** for when institutional correction can be relaxed — requiring representation parity, ticket parity, win-probability parity, temporal stability, and distributional breadth across at least three election cycles.
 
-The strongest contribution of this paper is conceptual and measurement-oriented: the decomposition of political underrepresentation into sequential institutional filters — nomination, seat quality, and vote conversion — each independently measurable. The corrected empirical application to 7,812 matched candidates from 2004–2009 provides preliminary evidence consistent with this framework. Validation is mixed: the residual predicts later renomination (OR = 1.050, p < 0.001; CV AUC = 0.660), but has little incremental value for next-election vote share or winning in the selected TCPD recontester sample. Within the observed nominated sample, estimated measured electoral contribution differs little by gender (−0.54 pp, p = 0.15, 95% CI: [−1.29, +0.20]), suggesting that the measured conversion gap is small relative to nomination exclusion — but this estimate should not be interpreted as evidence about the broader population because nomination is endogenous.
+The strongest contribution of this paper is conceptual and measurement-oriented: the decomposition of political underrepresentation into sequential institutional filters — nomination, seat quality, and vote conversion — each independently measurable. The corrected empirical application to 7,639 matched candidates from 2004–2009 provides preliminary evidence consistent with this framework. Validation is mixed: the residual predicts later renomination (OR = 1.046, p < 0.001; CV AUC = 0.670), but has little incremental value for next-election vote share or winning in the selected TCPD recontester sample. Within the observed nominated sample, estimated measured electoral contribution differs little by gender (−0.60 pp, p = 0.14, 95% CI: [−1.39, +0.19]), suggesting that the measured conversion gap is small relative to nomination exclusion — but this estimate should not be interpreted as evidence about the broader population because nomination is endogenous.
 
-The five-condition exit test provides a transparent diagnostic framework, with threshold and persistence sensitivity now reported rather than asserted as universal standards. No tested threshold/persistence combination passes the three observable conditions in the TCPD panel; a complete five-condition assessment still requires data not assembled here, including a pre-specified measure of within-group breadth, party aspirant records, and contemporary election panels. We therefore present it as a calibrated design template, not a completed normative assessment.
+The five-condition exit test provides a transparent diagnostic framework, with threshold and persistence sensitivity now reported rather than asserted as universal standards. No tested threshold/persistence combination passes the three observable conditions in the TCPD panel; a complete five-condition assessment still requires data not assembled here, including a pre-specified measure of within-group breadth, party aspirant records, and contemporary election panels. We therefore present it as a transparent design template whose primary thresholds remain uncalibrated diagnostics, not derived standards, rather than a completed normative assessment.
 
-Demonstrating empirical portability across additional groups (SC/ST, OBC, minorities) and electoral systems is a necessary next step. The framework's value will ultimately be determined by whether it changes our understanding of democratic representation rather than merely measuring it. The current implementation adds robustness checks, specification curves, placebo tests, and benchmarking, but the 64.4% exact merge rate, impossible 2004 match ceiling under local MyNeta data, weak temporal residual correlation, and selection bias in the nominated sample warrant caution. This paper remains a proof-of-concept; it is closer to a validated measurement study than the earlier draft, but not yet at the standard required for a flagship computational social science publication.
+Demonstrating empirical portability across additional groups (SC/ST, OBC, minorities) and electoral systems is a necessary next step. The framework's value will ultimately be determined by whether it changes our understanding of democratic representation rather than merely measuring it. The current implementation adds robustness checks, specification curves, placebo tests, and benchmarking, but the 64.5% exact merge rate, impossible 2004 match ceiling under local MyNeta data, weak temporal residual correlation, and selection bias in the nominated sample warrant caution. This paper remains a proof-of-concept; it is closer to a validated measurement study than the earlier draft, but not yet at the standard required for a flagship computational social science publication.
 
 ---
 
@@ -671,50 +671,50 @@ We extend the analysis to the 2004-2019 Lok Sabha elections using the TCPD India
 
 ### 8.1 Lok Sabha Extension (2004-2019)
 
-**Dataset:** 24,380 candidates (1,798 female, 7.4%) across four elections. Female candidate share rose from 6.6% in 2004 to 8.5% in 2019.
+**Dataset:** 24,095 candidates (1,774 female, 7.4%) across four elections. Female candidate share rose from 6.5% in 2004 to 8.5% in 2019.
 
 **Measurement model fit:**
 
 | Election | R² | N | Mean Residual |
 |---|---:|---:|---:|
-| 2004 | 0.906 | 5,446 | 0.00 |
+| 2004 | 0.884 | 5,161 | 0.00 |
 | 2009 | 0.693 | 6,637 | −1.68 |
 | 2014 | 0.629 | 6,242 | −1.43 |
 | 2019 | 0.817 | 6,055 | +0.53 |
 
-Overall calibration: slope = 0.891, intercept = 0.31, R² = 0.781.
+Overall calibration: slope = 0.888, intercept = 0.33, R² = 0.775.
 
-Model-family sensitivity on the TCPD panel is mixed but informative: random forest lowers mean RMSE to 7.42 versus 8.70 for the baseline formula, while the baseline remains competitive on rank correlation and is easier to interpret. We therefore keep the baseline formula as the main specification and treat the alternative models as robustness checks.
+Model-family sensitivity on the TCPD panel is mixed but informative: random forest lowers mean RMSE to 7.41 versus 8.70 for the baseline formula, while the baseline remains competitive on rank correlation and is easier to interpret. We therefore keep the baseline formula as the main specification and treat the alternative models as robustness checks.
 
 **Pooled regression results (2004-2019):**
 
 | Model | Female Coef | SE | p-value | N |
 |---|---:|---:|---:|---:|
-| Bivariate | −0.24 pp | 0.23 | 0.30 | 24,380 |
-| + Year FE | −0.29 pp | 0.23 | 0.21 | 24,380 |
-| + Incumbent + Party Type | −0.11 pp | 0.23 | 0.64 | 24,380 |
-| Full controls | −0.16 pp | 0.23 | 0.48 | 24,380 |
+| Bivariate | −0.26 pp | 0.24 | 0.28 | 24,095 |
+| + Year FE | −0.30 pp | 0.23 | 0.19 | 24,095 |
+| + Incumbent + Party Type | −0.12 pp | 0.23 | 0.60 | 24,095 |
+| Full controls | −0.17 pp | 0.23 | 0.46 | 24,095 |
 
-The gender coefficient is not statistically significant in any specification. The coefficient is smaller in magnitude than the 2004-2009 original sample (−0.16 vs −0.54), suggesting the earlier estimate may have been inflated by the smaller sample or the specific matching procedure.
+The gender coefficient is not statistically significant in any specification. The coefficient is smaller in magnitude than in the core 2004–2009 full-control specification (−0.17 vs −0.60), suggesting the earlier estimate may have been inflated by the smaller sample or the specific matching procedure.
 
 **By-year results:**
 
 | Year | Female Coef | SE | p-value | N | N_female |
 |---|---:|---:|---:|---:|---:|
-| 2004 | −0.32 | 0.31 | 0.31 | 5,446 | 359 |
-| 2009 | −0.16 | 0.45 | 0.71 | 6,637 | 436 |
-| 2014 | −0.40 | 0.53 | 0.44 | 6,242 | 490 |
+| 2004 | −0.43 | 0.37 | 0.25 | 5,161 | 335 |
+| 2009 | −0.17 | 0.45 | 0.71 | 6,637 | 436 |
+| 2014 | −0.40 | 0.53 | 0.45 | 6,242 | 490 |
 | 2019 | +0.24 | 0.41 | 0.56 | 6,055 | 513 |
 
 The point estimate shifts from negative (2004-2014) to slightly positive (2019), though none are statistically significant.
 
 **Three-stage decomposition (pooled):**
 
-- **Nomination:** Women are 7.4% of candidates (up from 6.6% in 2004)
-- **Winnable seats:** Women have higher pooled winnable-ticket rates (19.7% vs 12.6% for men)
-- **Conversion:** Women have lower mean measured electoral contribution among winnable-seat candidates in each year (−1.33 pp in 2004, −0.15 in 2009, −0.90 in 2014, and −0.83 in 2019); these descriptive gaps are not controlled comparisons.
+- **Nomination:** Women are 7.4% of candidates (up from 6.5% in 2004)
+- **Winnable seats:** Women have higher pooled winnable-ticket rates (20.0% vs 12.6% for men)
+- **Conversion:** Women have lower mean measured electoral contribution among winnable-seat candidates in each year (−1.54 pp in 2004, −0.15 in 2009, −0.90 in 2014, and −0.83 in 2019); these descriptive gaps are not controlled comparisons.
 
-**Specification curve:** Across 888 specifications, the median female coefficient is +0.002 pp, with 78.9% of CIs including zero. The gender gap is not robust to specification choice.
+**Specification curve:** Across 888 specifications, the median female coefficient is −0.02 pp, with 79.7% of CIs including zero. The gender gap is not robust to specification choice.
 
 ### 8.2 Vidhan Sabha Replication (5 States)
 
@@ -724,7 +724,7 @@ The point estimate shifts from negative (2004-2014) to slightly positive (2019),
 
 | Model | Female Coef | SE | p-value | N |
 |---|---:|---:|---:|---:|
-| Pooled (5 states) | −0.50 pp | 0.17 | 0.003 | 141,562 |
+| Pooled (5 states) | −0.49 pp | 0.17 | 0.004 | 141,562 |
 
 **By-state results:**
 
@@ -732,13 +732,13 @@ The point estimate shifts from negative (2004-2014) to slightly positive (2019),
 |---|---:|---:|---:|---:|---:|
 | Uttar Pradesh | −1.00 pp | 0.21 | <0.001 | 61,079 | 2,630 |
 | West Bengal | −0.74 pp | 0.52 | 0.16 | 15,570 | 765 |
-| Bihar | +0.07 pp | 0.31 | 0.83 | 37,490 | 1,341 |
-| Haryana | +0.43 pp | 0.68 | 0.52 | 11,467 | 465 |
-| Andhra Pradesh | +0.09 pp | 0.57 | 0.88 | 15,956 | 796 |
+| Bihar | +0.09 pp | 0.31 | 0.77 | 37,490 | 1,341 |
+| Haryana | +0.45 pp | 0.69 | 0.51 | 11,467 | 465 |
+| Andhra Pradesh | +0.12 pp | 0.57 | 0.83 | 15,956 | 796 |
 
 The Vidhan Sabha replication reveals substantial state-level heterogeneity. Uttar Pradesh shows a large, statistically significant gender gap (−1.00 pp), while Bihar, Haryana, and Andhra Pradesh show no significant gap. This supports the framework's prediction that institutional context matters.
 
-**Portability assessment.** This is an empirical portability test across an institutional setting, not across a different disadvantaged group. The invariant components are the candidate-level unit, gender-group comparison, lagged party/constituency expected-vote baseline, and three-stage diagnostic. The adaptation is a state-specific historical baseline with state-election year controls over a longer 1962–2022 panel. The nomination bottleneck transports descriptively (women are 4.2% of candidates), but the Lok Sabha pooled near-null gender coefficient does not: the pooled assembly estimate is −0.50 pp and varies sharply by state. The test therefore supports adaptation of the framework to state assemblies while rejecting any claim that the substantive conversion result is invariant across institutions; it provides no empirical portability evidence for SC/ST, OBC, minority, migrant, or disabled candidates.
+**Portability assessment.** This is an empirical portability test across an institutional setting, not across a different disadvantaged group. The invariant components are the candidate-level unit, gender-group comparison, lagged party/constituency expected-vote baseline, and three-stage diagnostic. The adaptation is a state-specific historical baseline with state-election year controls over a longer 1962–2022 panel. The nomination bottleneck transports descriptively (women are 4.2% of candidates), but the Lok Sabha pooled near-null gender coefficient does not: the pooled assembly estimate is −0.49 pp and varies sharply by state. The test therefore supports adaptation of the framework to state assemblies while rejecting any claim that the substantive conversion result is invariant across institutions; it provides no empirical portability evidence for SC/ST, OBC, minority, migrant, or disabled candidates.
 
 **Three-stage decomposition (pooled):**
 
@@ -837,7 +837,7 @@ The core 2004–2009 analysis uses three files from `data/raw/`:
 | `myneta_2004.csv` | ADR/MyNeta | 3,261 | Criminal cases, assets, education (2004) |
 | `myneta_2009.csv` | ADR/MyNeta | 7,679 | Criminal cases, assets, education (2009) |
 
-After filtering (M/F gender, 2004/2009 elections, positive votes), computing vote shares on the full election table, estimating expected vote share, and merging on NAME + PC + PARTY + YEAR, the corrected exact-match analysis sample is N = 7,812. Exact match coverage is 64.4% overall, 65.8% for women, and 64.3% for men. The 2004 MyNeta file has only 3,261 rows for 5,435 candidates, so an >85% match rate is impossible for 2004 without additional raw affidavit data.
+After filtering (M/F gender, 2004/2009 elections, positive votes), computing vote shares on the full election table, estimating expected vote share, and merging on NAME + PC + PARTY + YEAR, the corrected exact-match analysis sample is N = 7,639. Exact match coverage is 64.5% overall, 65.8% for women, and 64.4% for men. The 2004 MyNeta file has only 3,261 rows for 5,435 candidates, so an >85% match rate is impossible for 2004 without additional raw affidavit data.
 
 ### Scripts
 
@@ -877,16 +877,16 @@ python experiments/measurement_validation_suite.py    # Entity-resolution audit,
 
 | Result | Value | Script / artifact |
 |---|---:|---|
-| Main female coefficient | −0.54 pp (SE: 0.38, p = 0.15) | `analysis_with_controls.py` |
-| First-stage R² | 0.805 overall | `step1_model_report.py` |
-| Validation CV AUC | 0.660 (SE: 0.016) | `validation_renomination.py` |
-| Raw vote share + controls CV AUC | 0.692 | `predictive_benchmarks.csv` |
-| Raw vote share + capability + controls CV AUC | 0.696 | `predictive_benchmarks.csv` |
-| Winnable-ticket share | Women 21.1%, men 15.0% | `summary_with_controls.csv` |
-| Capability gap among winnable candidates | −0.11 pp | `summary_with_controls.csv` |
-| Specification curve median female coefficient | −0.29 pp across 1,728 specs | `specification_curve_summary.csv` |
+| Main female coefficient | −0.60 pp (SE: 0.40, p = 0.14) | `analysis_with_controls.py` |
+| First-stage R² | 0.791 overall | `step1_model_report.py` |
+| Validation CV AUC | 0.670 (SE: 0.009) | `validation_renomination.py` |
+| Raw vote share + controls CV AUC | 0.695 | `predictive_benchmarks.csv` |
+| Raw vote share + capability + controls CV AUC | 0.701 | `predictive_benchmarks.csv` |
+| Winnable-ticket share | Women 21.9%, men 15.2% | `summary_with_controls.csv` |
+| Capability gap among winnable candidates | −0.16 pp | `summary_with_controls.csv` |
+| Specification curve median female coefficient | −0.34 pp across 1,728 specs | `specification_curve_summary.csv` |
 | Share of spec-curve CIs including zero | 94.9% | `specification_curve_summary.csv` |
-| ST reserved seat gap | −2.48 pp (p = 0.12) | `sc_st_analysis.py` |
+| ST reserved seat gap | −2.68 pp (p = 0.12) | `sc_st_analysis.py` |
 
 ### Dependencies
 

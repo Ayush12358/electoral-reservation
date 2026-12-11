@@ -10,6 +10,6 @@ winnable_male,13.6
 capability_gap_winnable,1.6717
 win_rate_female,15.3
 win_rate_male,10.2
-overall_female_coef,-0.4989
-overall_female_se,0.169
-overall_female_p,0.0032
+overall_female_coef,-0.4922
+overall_female_se,0.1691
+overall_female_p,0.0036
