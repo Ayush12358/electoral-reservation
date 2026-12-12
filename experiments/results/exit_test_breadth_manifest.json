@@ -1,0 +1,118 @@
+{
+  "strategy": "distributional-breadth benchmark for the five-condition exit test (condition 5)",
+  "status_note": "Proposed operationalization adopted for this diagnostic; not pre-registered and not a legal derivation of any threshold.",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
+  "sources": [
+    {
+      "path": "data/TCPD_GE_All_States_2026-7-26.csv.gz",
+      "bytes": 3279603,
+      "sha256": "0cd0c701d9a229b6c638e90db49be40463dc532957433e770942942087e2039d",
+      "rows": 91669,
+      "rows_after_load_tcpd_ge": 29831,
+      "loader": "experiments/tcpd_pipeline.load_tcpd_ge(years=(2004, 2009, 2014, 2019)) then add_tcpd_expected_vote_share (WINNABLE = EXPECTED_VOTE_SHARE > 35)"
+    }
+  ],
+  "definitions": {
+    "universe": "TCPD GE panel via experiments/tcpd_pipeline.py, General seats only (SEAT_TYPE == 'General'), exactly as experiments/exit_test_sensitivity.py; years 2004/2009/2014/2019; winnable defined as WINNABLE == 1 (EXPECTED_VOTE_SHARE > 35).",
+    "cell": "(party, state) = (PARTY_CLEAN, STATE_CLEAN)",
+    "primary_statistic": "Per election t, among cells with >=1 winnable candidate of either gender: p_{g,c} = share of gender g's winnable nominees in cell c; H_g = -sum_c p_{g,c} ln p_{g,c} / ln K with shared K = number of occupied cells; B_t = H_women / H_men.",
+    "pass_rule": "B_t >= 0.8 in year t (mirrors the lower bound of the primary [0.8, 1.2] parity band)",
+    "persistence_rule": ">= 3 consecutive cycles with B_t >= 0.8",
+    "robustness": "Same statistic over ALL nominees (not only winnable) in the same General-seat universe, with its own occupied-cell count K_all; reported, not headlined.",
+    "bootstrap": {
+      "method": "Resample candidates with replacement within gender-year (primary winnable sample), recompute H_women, H_men and B_t; K fixed at its observed value (the common ln K cancels in the ratio B_t).",
+      "reps": 999,
+      "seed": 20261212,
+      "ci": "percentile 2.5/97.5"
+    }
+  },
+  "years": [
+    2004,
+    2009,
+    2014,
+    2019
+  ],
+  "headline": {
+    "breadth_pass_any_window": true,
+    "breadth_passes_persistence_3_cycles": true,
+    "breadth_pass_any_single_year": true,
+    "years_passing": [
+      2004,
+      2009,
+      2014,
+      2019
+    ],
+    "max_consecutive_passing_years": 4,
+    "B_by_year": {
+      "2004": 0.9059743511131572,
+      "2009": 0.8244543141364625,
+      "2014": 0.866543328212083,
+      "2019": 0.8116619251496627
+    }
+  },
+  "robustness_all_nominees": {
+    "years_passing": [
+      2004,
+      2009,
+      2014,
+      2019
+    ],
+    "max_consecutive_passing_years": 4,
+    "B_by_year": {
+      "2004": 0.9616490511414171,
+      "2009": 0.9833715481940731,
+      "2014": 0.9531592216744816,
+      "2019": 0.9733128524050185
+    }
+  },
+  "counts_by_year": [
+    {
+      "year": 2004,
+      "n_winnable_women": 57,
+      "n_winnable_men": 530,
+      "K": 60,
+      "n_all_women": 266,
+      "n_all_men": 3991,
+      "K_all": 332
+    },
+    {
+      "year": 2009,
+      "n_winnable_women": 62,
+      "n_winnable_men": 630,
+      "K": 93,
+      "n_all_women": 336,
+      "n_all_men": 5094,
+      "K_all": 367
+    },
+    {
+      "year": 2014,
+      "n_winnable_women": 74,
+      "n_winnable_men": 573,
+      "K": 83,
+      "n_all_women": 370,
+      "n_all_men": 4726,
+      "K_all": 412
+    },
+    {
+      "year": 2019,
+      "n_winnable_women": 58,
+      "n_winnable_men": 430,
+      "K": 84,
+      "n_all_women": 383,
+      "n_all_men": 4595,
+      "K_all": 453
+    }
+  ],
+  "interpretation": "Breadth is one of five conjunctive exit conditions. No five-condition pass is claimed from this panel alone: the observable representation and winnable-ticket conditions in exit_test_year_metrics remain far below the proposed [0.8, 1.2] band."
+}

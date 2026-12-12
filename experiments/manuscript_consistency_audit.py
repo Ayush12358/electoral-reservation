@@ -88,6 +88,16 @@ def main():
     require_close("Convergent cabinet-appointment OR", float(conv_cap["odds_ratio"]), 1.0221817458170965, tolerance=0.002)
     checks.append(("Convergent cabinet-appointment association", "convergent_validation_summary.csv", "OR = 1.022", "OR = 1.022, HC1 SE (coef) = 0.008, p = 0.005" in paper))
 
+    breadth = pd.read_csv(RESULTS / "exit_test_breadth_year_metrics.csv")
+    b2019 = float(breadth.loc[breadth["year"] == 2019, "B"].iloc[0])
+    require_close("Exit-test breadth ratio 2019", b2019, 0.8116619251, tolerance=0.002)
+    checks.append(("Exit-test breadth ratio 2019 (proposed operationalization)", "exit_test_breadth_year_metrics.csv", "0.812", "0.812 (2019)" in paper))
+
+    committee = pd.read_csv(RESULTS / "committee_validation_summary.csv")
+    comm_cap = committee.loc[(committee["outcome"] == "any_member") & (committee["model"] == "logit") & (committee["term"] == "capability")].iloc[0]
+    require_close("Committee-appointment capability OR", float(comm_cap["odds_ratio"]), 1.0188556317, tolerance=0.002)
+    checks.append(("Committee-appointment convergent association (feasibility-limited)", "committee_validation_summary.csv", "OR = 1.019", "OR = 1.019, 95% CI [1.006, 1.032], p = 0.003" in paper))
+
     failed_text = [label for label, _, _, present in checks if not present]
     if failed_text:
         raise AssertionError("Manuscript text missing audited claim(s): " + ", ".join(failed_text))

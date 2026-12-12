@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-07-26T00:00:00Z",
+  "generated_at_utc": "2026-12-12T00:00:00Z",
   "files": [
     {
       "path": "data/raw/centre_no-of-members.csv",
@@ -60,6 +60,16 @@
       "path": "data/raw/TCPD_Indian_Cabinet_1990_2021.csv",
       "bytes": 514167,
       "sha256": "5acc295d0d318c2e4e19f23362aa6a9a0a1afcc9ee66ab2bf32dcc448daf17e9"
+    },
+    {
+      "path": "data/raw/committee_members_sansad.json",
+      "bytes": 9171413,
+      "sha256": "265ad4de4482d2b586bfcdc72578724b90995d4e760b3a2db16dc11ad9615deb"
+    },
+    {
+      "path": "data/raw/sansad_member_directory.json",
+      "bytes": 2238047,
+      "sha256": "aacf3cc95f5cd1ad7849e8b53645ac4b246eba256fca93a3714660744f1cf88c"
     }
   ]
 }

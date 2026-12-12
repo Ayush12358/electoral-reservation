@@ -30,6 +30,7 @@ fi
 "$PYTHON_BIN" experiments/measurement_validation_suite.py
 "$PYTHON_BIN" experiments/fuzzy_match_sensitivity.py
 "$PYTHON_BIN" experiments/apply_entity_resolution_adjudication.py
+"$PYTHON_BIN" experiments/fuzzy_link_prioritization.py
 "$PYTHON_BIN" experiments/bootstrap_uncertainty.py
 "$PYTHON_BIN" experiments/full_pipeline_bootstrap.py --n-boot "$FULL_BOOT_N"
 
@@ -39,7 +40,9 @@ if [[ "$RUN_EXTENDED" == "1" ]]; then
   "$PYTHON_BIN" experiments/extended_loksabha_analysis.py
   "$PYTHON_BIN" experiments/tcpd_future_performance_validation.py
   "$PYTHON_BIN" experiments/convergent_validation.py
+  "$PYTHON_BIN" experiments/committee_validation.py
   "$PYTHON_BIN" experiments/exit_test_sensitivity.py
+  "$PYTHON_BIN" experiments/exit_test_breadth_benchmark.py
   "$PYTHON_BIN" experiments/vidhansabha_replication.py
   "$PYTHON_BIN" experiments/manuscript_consistency_audit.py
 fi

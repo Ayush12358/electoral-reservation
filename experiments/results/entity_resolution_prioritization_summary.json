@@ -1,0 +1,261 @@
+{
+  "description": "Prioritized human-adjudication work queue for the 440 conservative fuzzy entity links. No decisions are filled; decision columns remain blank.",
+  "definitions": {
+    "LARGE_CAP": "|CAPABILITY| >= 10 pp",
+    "tiers": {
+      "T1": "female + winner + large",
+      "T2": "female + winner + small",
+      "T3": "female + nonwinner + large",
+      "T4": "female + nonwinner + small",
+      "T5": "male + winner + large",
+      "T6": "male + winner + small",
+      "T7": "male + nonwinner + large",
+      "T8": "male + nonwinner + small"
+    },
+    "sort": "tier ascending, then |CAPABILITY| descending, then match_score descending, then review_id ascending (deterministic tie-break)",
+    "join": "entity_resolution_adjudication_template.csv left-join merge_audit_exact.csv on PARL_ROW_ID (one-to-one)"
+  },
+  "headline_counts": {
+    "n_rows": 440,
+    "female": 28,
+    "winners": 41,
+    "female_winners": 3,
+    "tier_counts": {
+      "T1": 2,
+      "T2": 1,
+      "T3": 6,
+      "T4": 19,
+      "T5": 14,
+      "T6": 24,
+      "T7": 45,
+      "T8": 329
+    }
+  },
+  "tier_counts": {
+    "T1": 2,
+    "T2": 1,
+    "T3": 6,
+    "T4": 19,
+    "T5": 14,
+    "T6": 24,
+    "T7": 45,
+    "T8": 329
+  },
+  "female_count": 28,
+  "winner_count": 41,
+  "female_winner_count": 3,
+  "female_winners": [
+    {
+      "PARL_ROW_ID": 154,
+      "parliament_name": "MAYA WATI",
+      "YEAR": 2004,
+      "CAPABILITY": 19.692553411500064,
+      "tier": "T1",
+      "review_priority": "P4"
+    },
+    {
+      "PARL_ROW_ID": 11202,
+      "parliament_name": "RANJEET RANJAN",
+      "YEAR": 2004,
+      "CAPABILITY": 6.801860437948392,
+      "tier": "T2",
+      "review_priority": "P2"
+    },
+    {
+      "PARL_ROW_ID": 11485,
+      "parliament_name": "MIRA KUMAR",
+      "YEAR": 2004,
+      "CAPABILITY": 24.461249725705507,
+      "tier": "T1",
+      "review_priority": "P3"
+    }
+  ],
+  "top_review_ids_by_tier": {
+    "T1": [
+      25,
+      2
+    ],
+    "T2": [
+      24
+    ],
+    "T3": [
+      284,
+      117,
+      411,
+      221,
+      165,
+      319
+    ]
+  },
+  "top_members_t1_t3": {
+    "T1": [
+      {
+        "rank": 1,
+        "review_id": 25,
+        "PARL_ROW_ID": 11485,
+        "parliament_name": "MIRA KUMAR",
+        "YEAR": 2004,
+        "CAPABILITY": 24.461249725705507,
+        "match_score": 0.9571428571428572,
+        "review_priority": "P3"
+      },
+      {
+        "rank": 2,
+        "review_id": 2,
+        "PARL_ROW_ID": 154,
+        "parliament_name": "MAYA WATI",
+        "YEAR": 2004,
+        "CAPABILITY": 19.692553411500064,
+        "match_score": 0.9470588235294116,
+        "review_priority": "P4"
+      }
+    ],
+    "T2": [
+      {
+        "rank": 3,
+        "review_id": 24,
+        "PARL_ROW_ID": 11202,
+        "parliament_name": "RANJEET RANJAN",
+        "YEAR": 2004,
+        "CAPABILITY": 6.801860437948392,
+        "match_score": 0.975,
+        "review_priority": "P2"
+      }
+    ],
+    "T3": [
+      {
+        "rank": 4,
+        "review_id": 284,
+        "PARL_ROW_ID": 7816,
+        "parliament_name": "BHOGADI RAMA DEVI",
+        "YEAR": 2009,
+        "CAPABILITY": -36.34441617331068,
+        "match_score": 0.9727272727272728,
+        "review_priority": "P2"
+      },
+      {
+        "rank": 5,
+        "review_id": 117,
+        "PARL_ROW_ID": 2470,
+        "parliament_name": "SANGEETA KUMARI SINGH DEO",
+        "YEAR": 2009,
+        "CAPABILITY": -25.38689525583733,
+        "match_score": 0.9625,
+        "review_priority": "P3"
+      },
+      {
+        "rank": 6,
+        "review_id": 411,
+        "PARL_ROW_ID": 12066,
+        "parliament_name": "HENA SHAHAB",
+        "YEAR": 2009,
+        "CAPABILITY": -22.88776578232442,
+        "match_score": 0.9571428571428572,
+        "review_priority": "P3"
+      },
+      {
+        "rank": 7,
+        "review_id": 221,
+        "PARL_ROW_ID": 5925,
+        "parliament_name": "SUMAN MAHATO",
+        "YEAR": 2009,
+        "CAPABILITY": -22.6641697450556,
+        "match_score": 0.9608695652173912,
+        "review_priority": "P3"
+      },
+      {
+        "rank": 8,
+        "review_id": 165,
+        "PARL_ROW_ID": 4328,
+        "parliament_name": "SEEMA UPADHYAY",
+        "YEAR": 2009,
+        "CAPABILITY": -17.193007276060847,
+        "match_score": 0.9689655172413794,
+        "review_priority": "P3"
+      },
+      {
+        "rank": 9,
+        "review_id": 319,
+        "PARL_ROW_ID": 9144,
+        "parliament_name": "BINDU CHAUDHARY",
+        "YEAR": 2009,
+        "CAPABILITY": -15.871947167793952,
+        "match_score": 0.94,
+        "review_priority": "P4"
+      }
+    ]
+  },
+  "spec_cross_check_discrepancy": {
+    "commissioned_spec_expected": {
+      "female": 28,
+      "winners": 37,
+      "female_winners": 3,
+      "tier_counts": {
+        "T1": 2,
+        "T2": 1,
+        "T3": 6,
+        "T4": 19,
+        "T5": 11,
+        "T6": 23,
+        "T7": 47,
+        "T8": 331
+      }
+    },
+    "computed_from_inputs_under_stated_rule": {
+      "female": 28,
+      "winners": 41,
+      "female_winners": 3,
+      "tier_counts": {
+        "T1": 2,
+        "T2": 1,
+        "T3": 6,
+        "T4": 19,
+        "T5": 14,
+        "T6": 24,
+        "T7": 45,
+        "T8": 329
+      }
+    },
+    "note": "Female counts and the three named female winners reproduce exactly; the spec's male-winner counts do not. Joining the 440-row template to merge_audit_exact.csv on PARL_ROW_ID and applying the stated tiers gives 4 more (male) winners than the spec expected: 3 large-|CAPABILITY| and 1 small. Rows were NOT reclassified to match the spec."
+  },
+  "sources": [
+    {
+      "path": "experiments/results/entity_resolution_adjudication_template.csv",
+      "sha256": "525c50cfda5d7b8973b30d3bf101a97eb61c299718e3714dd1e1724f5fbacace",
+      "bytes": 53759,
+      "rows": 440
+    },
+    {
+      "path": "experiments/results/merge_audit_exact.csv",
+      "sha256": "7d288536b7cc0ca1c6e569f21d5467cbc0dc401dda3c179aa0df61ecad8d20dd",
+      "bytes": 4511066,
+      "rows": 11844
+    }
+  ],
+  "output": {
+    "path": "experiments/results/entity_resolution_prioritized_queue.csv",
+    "sha256": "19820d7895e5d29d50edd8776571953cf646acdfd40407560ea0d47b0d4bd4cf",
+    "bytes": 67286,
+    "rows": 440
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    },
+    "platform_full": "Linux-6.17.0-PRoot-Distro-aarch64-with-glibc2.43"
+  },
+  "decision_columns_blank": [
+    "decision",
+    "evidence_reference",
+    "reviewer",
+    "reviewed_at_utc",
+    "notes"
+  ]
+}
