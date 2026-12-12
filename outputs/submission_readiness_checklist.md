@@ -30,28 +30,36 @@ decisions, then the deposits themselves. Ordered action lists follow.
    - **DOI timing.** Reserve the DOI before publication if the paper DOI
      should appear inside the PDF (that requires rebuilding the PDF with the
      DOI first); otherwise publish, then record the assigned DOI in step 6.
-3. **Pre-upload verification (after the parent rebuild of generated
-   artifacts).** The arXiv-source builder was re-run for this audit, so the
-   LaTeX source ZIP contents changed; the Zenodo copies must be rebuilt and
-   re-hashed before upload — do not upload stale copies:
+3. **Pre-upload verification (done 2026-12-12; re-run the checks before
+   uploading).** The final v0.1.1 rebuild is complete: the Zenodo copies were
+   rebuilt from the current arXiv ZIP/PDF and re-hashed, and the sizes/hashes
+   below are recorded from those rebuilt files. Do not upload any other copies:
    - Rebuild: `python scripts/build_arxiv_package.py`, then
      `python scripts/build_zenodo_package.py` (the Zenodo LaTeX ZIP is a copy
      of `release/electoral_reservation_arxiv_v0.1.zip`, and the Zenodo PDF is
      a copy of `arxiv/main.pdf`).
    - Verify: `sha256sum -c zenodo/SHA256SUMS.txt`; confirm the replication
-     tarball still has 119 members and excludes raw data; confirm no
+     tarball has 134 members and excludes raw data; confirm no
      compressed TCPD or other third-party raw datasets are in the tarball.
-   - Re-record the sizes/hashes below from the rebuilt `zenodo/` files.
-4. **Files to upload individually** (values observed 2026-12-12; the PDF and
-   TeX-source rows will change on rebuild — the tarball is unaffected by the
-   arXiv-builder fix):
+   - Sizes/hashes below were recorded 2026-12-12 from the rebuilt `zenodo/`
+     files and cross-checked against `zenodo/SHA256SUMS.txt` (PDF, LaTeX ZIP
+     and tarball hashes) and `release/v0.1.1_SHA256SUMS.txt` (ZIP and tarball
+     hashes).
+   - Machine check: `python experiments/verify_submission_payloads.py` —
+     19/19 PASS on 2026-12-12 (`outputs/submission_payload_verification.md`):
+     Zenodo payloads byte-identical to release counterparts, both
+     SHA256SUMS files verify (3 entries each), ZIP member sets and nested
+     payloads exact, tarball member count matches the frozen manifest and
+     contains no raw-data files (derived results CSVs included by design).
+4. **Files to upload individually** (values recorded 2026-12-12 from the final
+   v0.1.1 rebuild; Zenodo copies are byte-identical to the release counterparts):
 
    | File (`zenodo/`) | Bytes | SHA-256 |
    |---|---|---|
-   | `electoral_capability_working_paper_v0.1.1.pdf` | 622542 | `f1945149c7b5669205d351c0f4d630a342c8cc1216f1999586211a05d325f23cc` |
-   | `electoral_capability_latex_source_v0.1.1.zip` | 139250 (pre-rebuild) | `09597b61bfa1d59291dfe566ce3dddf17bde93807acd183ae411fc2b2ea753ea` (pre-rebuild; rebuild copies the current arXiv ZIP: 139235 bytes, `3f0a87117f9f0d604a06d1c2a75aec71deb16f945833ff63375c93644905f54e`) |
-   | `electoral_reservation_replication_v0.1.1.tar.gz` | 10476314 | `5a9cb988baca12bdea773580cb216f58356700dec330a8e949626d3a3fd35dbf` (119 members, raw data excluded) |
-   | `SHA256SUMS.txt` | 337 (pre-rebuild) | rebuilt by `build_zenodo_package.py` |
+   | `electoral_capability_working_paper_v0.1.1.pdf` | 627055 | `0d2c6a328dd92f8aa2233efd1608dc409e612b89eb305b098caedf40711d23e5` |
+   | `electoral_capability_latex_source_v0.1.1.zip` | 140438 | `5e325c4df560642434112652c91e4e222c0d453a9f9128f2ac6f6822553c268d` (byte-identical copy of `release/electoral_reservation_arxiv_v0.1.zip`) |
+   | `electoral_reservation_replication_v0.1.1.tar.gz` | 10621734 | `250f21fd73517df6d041db0f3c966f0d79cbeec122d07d2a71607293b8a24fd7` (134 members, raw data excluded; byte-identical to `release/electoral_reservation_frozen_2026-07-17.tar.gz`) |
+   | `SHA256SUMS.txt` | 337 | `d5e195c9f489b4100447d7018c2a07e96aede568d2d237d91c128f5b25b0aced` (lists the three payload hashes above) |
 
    `zenodo_metadata.json` and `zenodo/README.md` are form inputs, not deposit
    files.
@@ -99,14 +107,17 @@ decisions, then the deposits themselves. Ordered action lists follow.
    submission form; no selection is encoded in the package (the license
    applies to the manuscript only and does not relicense third-party data).
 4. **Files.** Upload `release/electoral_reservation_arxiv_v0.1.zip`
-   (post-fix build observed 2026-12-12: 139235 bytes, SHA-256
-   `3f0a87117f9f0d604a06d1c2a75aec71deb16f945833ff63375c93644905f54e`;
-   re-verify after the parent rebuild). Six members: `main.tex`,
+   (final v0.1.1 build, 2026-12-12: 140438 bytes, SHA-256
+   `5e325c4df560642434112652c91e4e222c0d453a9f9128f2ac6f6822553c268d`).
+   Six members: `main.tex`,
    `main.bbl` (45 bibliography entries), `references.bib`,
    `measurement_model_concepts.png`, `arxiv_metadata.txt`, `README.md`.
-   Do not upload repository datasets as ancillary files. Before submitting,
-   compile twice from a clean extraction of the ZIP with PDFLaTeX and inspect
-   the generated PDF.
+   Do not upload repository datasets as ancillary files. Clean-extraction
+   compile check done 2026-12-12: fresh extraction of the ZIP, two
+   `pdflatex -interaction=nonstopmode -halt-on-error` passes, both exit 0,
+   30 pages, no errors and no undefined citations/references in the final log
+   (`outputs/clean_room_arxiv_compile_check.md`). Still inspect arXiv's own
+   generated proof after submitting (step 6).
 5. **Form fields.** Title/author as in `arxiv_metadata.txt`; abstract from
    the same file; comments field: "Working paper. Code, data documentation,
    and reproducibility materials are available at
