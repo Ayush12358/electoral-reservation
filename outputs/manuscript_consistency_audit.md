@@ -21,6 +21,8 @@ Audits the major quantitative claims introduced or relied on by the current revi
 | Core spec-curve CI-includes-zero share | `specification_curve_summary.csv` | 99.2% | verified |
 | Extended spec-curve CI-includes-zero share | `extended_spec_curve_summary.csv` | 94.9% | verified |
 | Convergent cabinet-appointment association | `convergent_validation_summary.csv` | OR = 1.022 | verified |
+| Exit-test breadth ratio 2019 (proposed operationalization) | `exit_test_breadth_year_metrics.csv` | 0.812 | verified |
+| Committee-appointment convergent association (feasibility-limited) | `committee_validation_summary.csv` | OR = 1.019 | verified |
 
 ## Remaining audit scope
 

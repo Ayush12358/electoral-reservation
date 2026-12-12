@@ -8,17 +8,17 @@ current manuscript and reproducibility package are the authoritative baseline.
 
 | Priority | Remaining revision | Status |
 |---|---|---|
-| **P0** | Add convergent validation beyond the subsequent-election criterion | Partial: cabinet-appointment convergent validation implemented (`experiments/convergent_validation.py`, winner-conditional, preliminary); committee/leadership/expert outcomes remain open |
-| **P0** | Complete exit-test calibration and define distributional breadth | Partial: threshold/persistence sensitivity complete (100 combinations); proposed decision-theoretic rationale drafted for PAPER §3.4 (not a legal derivation); within-group breadth benchmark remains open — breadth reported unobserved, never as a pass |
-| **P1** | Complete the external claim/source aggregation audit | Partial: 38 claim clusters audited (27 original + 11 extension rows, 2 still open); remaining §2.1/§2.5 and TCPD-AID dynamics gaps tracked in `outputs/external_claims_source_audit_2026-07-17.md` |
-| **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 440-link review queue and consumer are ready; human decisions remain |
+| **P0** | Add convergent validation beyond the subsequent-election criterion | Partial: cabinet validation implemented (winner-conditional, preliminary); committee validation implemented but feasibility-limited — exact join matched 47.7% of winners, below the pre-set 50% threshold, so reported as corroborative (`experiments/committee_validation.py`); leadership/expert outcomes remain open |
+| **P0** | Complete exit-test calibration and define distributional breadth | Partial: threshold/persistence sensitivity complete (100 combinations); decision-theoretic rationale in PAPER §3.4 (not a legal derivation); within-group breadth now has a proposed operationalization (`experiments/exit_test_breadth_benchmark.py`: male-referenced entropy ratio, point-estimate pass in all cycles, bootstrap CIs include values below threshold) — legal derivation of thresholds/breadth benchmark remains open |
+| **P1** | Complete the external claim/source aggregation audit | Partial: 40 claim clusters audited (27 original + extension rows 28–40); Row 11 ADR counts recomputed from ADR state-wise table (subset 10.41%; ADR narrative 10.2% misassigned — erratum still owed by ADR); remaining Partial rows 29/30/33/35/37/38 concern paywalled glosses and interpretation labelling, tracked in `outputs/external_claims_source_audit_2026-07-17.md` |
+| **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 440-link queue now materiality-ranked (`experiments/fuzzy_link_prioritization.py`; women-first tiers T1–T3 = 9 links) and consumer ready; human decisions remain |
 | **P2** | Deposit the frozen package as a separate Zenodo Publication record and obtain a paper DOI (existing DOI `10.5281/zenodo.21591947` is the GitHub software archive, not a paper DOI) | Open: local archive and deposition metadata are ready |
 
 ## 1. Convergent validation
 
 The TCPD subsequent-election vote-share and winning analyses provide a criterion
 outcome distinct from 2009 renomination, but they are selected among recontesters
-and provide little incremental signal. Cabinet appointment (TCPD Indian Council of Ministers, joined on stable candidate identifiers) is now analyzed in `experiments/convergent_validation.py` among source-election winners; committee, leadership, and expert-assessment outcomes remain open.
+and provide little incremental signal. Cabinet appointment (TCPD Indian Council of Ministers, joined on stable candidate identifiers) is now analyzed in `experiments/convergent_validation.py` among source-election winners; Committee appointment is also analyzed (`experiments/committee_validation.py`) but its exact join matched only 47.7% of winners, below the pre-set feasibility threshold, so it is corroborative only; leadership and expert-assessment outcomes remain open.
 
 For any added outcome:
 
@@ -34,13 +34,9 @@ and state that validation remains preliminary.
 ## 2. Exit-test calibration and breadth
 
 The threshold/persistence sensitivity artifact already tests 100 parity and
-persistence combinations. A proposed decision-theoretic rationale is drafted in PAPER.md §3.4; a defensible legal derivation and the within-group breadth benchmark remain open.
+persistence combinations. A proposed decision-theoretic rationale is drafted in PAPER.md §3.4; a defensible legal derivation remains open, and the within-group breadth benchmark is operationalized only as a proposed diagnostic (next paragraph).
 
-The distributional-breadth condition also needs an observable within-group
-attribute and benchmark. Until that exists, report the exit test only as an
-empirical diagnostic under stated design choices; do not treat an unobserved
-breadth condition as passed or make a normative recommendation about removing
-institutional correction.
+The distributional-breadth condition now has a proposed (not pre-registered) operationalization in `experiments/exit_test_breadth_benchmark.py`; report the exit test only as an empirical diagnostic under stated design choices, do not treat the proposed breadth benchmark as settled, and do not make a normative recommendation about removing institutional correction.
 
 Relevant artifacts:
 
@@ -62,7 +58,7 @@ Artifact: `outputs/external_claims_source_audit_2026-07-17.md`.
 
 ## 4. Fuzzy-link adjudication
 
-Review `experiments/results/entity_resolution_adjudication_template.csv`. For each
+Review `experiments/results/entity_resolution_adjudication_template.csv`, working the materiality-ranked order in `experiments/results/entity_resolution_prioritized_queue.csv` first (tiers T1–T3, women-linked, = 9 links). For each
 of the 440 links, enter `accept` or `reject`, an evidence reference, reviewer, UTC
 timestamp, and notes. Then run:
 

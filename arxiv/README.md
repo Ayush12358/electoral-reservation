@@ -14,7 +14,7 @@ Package contents:
 
 - `main.tex`: manuscript source
 - `references.bib`: machine-readable bibliography registry
-- `main.bbl`: self-contained rendered bibliography (42 entries)
+- `main.bbl`: self-contained rendered bibliography (45 entries)
 - `measurement_model_concepts.png`: local figure
 - `arxiv_metadata.txt`: ASCII-safe submission metadata
 
