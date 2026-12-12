@@ -6,7 +6,7 @@ Intended compiler: PDFLaTeX
 
 Primary category: `stat.AP`
 
-Working Paper, Version 0.1 -- July 2026
+Working Paper, Version 0.1.1 -- December 2026
 
 Replication repository: https://github.com/Ayush12358/electoral-reservation
 

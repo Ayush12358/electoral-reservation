@@ -6,6 +6,7 @@ import re
 import shutil
 import subprocess
 import zipfile
+from datetime import datetime
 from pathlib import Path
 
 
@@ -20,6 +21,61 @@ ZIP = ROOT / "release" / "electoral_reservation_arxiv_v0.1.zip"
 
 TITLE = "Electoral Capability, Party Gatekeeping, and the Exit Threshold for Institutional Correction"
 REPOSITORY = "https://github.com/Ayush12358/electoral-reservation"
+
+
+def _citation_version_date() -> tuple[str | None, str | None]:
+    """Fallback version/date from CITATION.cff (version, date-released)."""
+    citation = ROOT / "CITATION.cff"
+    if not citation.is_file():
+        return None, None
+    text = citation.read_text(encoding="utf-8")
+    version_match = re.search(r'^version:\s*"?([^"\n]+)"?', text, re.MULTILINE)
+    date_match = re.search(r'^date-released:\s*"?([^"\n]+)"?', text, re.MULTILINE)
+    version = version_match.group(1).strip() if version_match else None
+    date_label = None
+    if date_match:
+        raw_date = date_match.group(1).strip()
+        try:
+            date_label = datetime.strptime(raw_date, "%Y-%m-%d").strftime("%B %Y")
+        except ValueError:
+            date_label = raw_date
+    return version, date_label
+
+
+def working_paper_version_line(separator: str = "--") -> str:
+    """Derive the 'Working Paper, Version X -- Month YYYY' line.
+
+    Primary source is PAPER.md front matter (**Version:** / **Date:**).
+    PAPER.md currently carries a **Date:** field but no **Version:** field,
+    so when no version is present there the CITATION.cff version/date-released
+    pair is used instead, keeping version and date coherent as a pair.
+    """
+    front_matter = "\n".join(PAPER.read_text(encoding="utf-8").splitlines()[:40])
+    version_match = re.search(
+        r"\*\*Version:\*\*\s*v?([0-9]+\.[0-9]+(?:\.[0-9]+)?)", front_matter
+    )
+    date_match = re.search(r"\*\*Date:\*\*\s*(.+)", front_matter)
+    paper_date = None
+    if date_match:
+        paper_date = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", date_match.group(1))
+        paper_date = paper_date.replace("**", "").strip().strip("*").strip() or None
+    citation_version, citation_date = _citation_version_date()
+    if version_match:
+        version = version_match.group(1)
+        date_label = paper_date or citation_date
+    elif citation_version:
+        version = citation_version
+        date_label = citation_date or paper_date
+    else:
+        version = None
+        date_label = paper_date
+    if version and date_label:
+        return f"Working Paper, Version {version} {separator} {date_label}"
+    if version:
+        return f"Working Paper, Version {version}"
+    if date_label:
+        return f"Working Paper {separator} {date_label}"
+    return "Working Paper"
 
 
 def run_pandoc() -> None:
@@ -38,7 +94,7 @@ def run_pandoc() -> None:
             "--metadata",
             "author=Ayush Maurya",
             "--metadata",
-            "date=Working Paper, Version 0.1 -- July 2026",
+            f"date={working_paper_version_line('--')}",
             "-o",
             str(TEX),
         ],
@@ -122,7 +178,8 @@ def clean_tex(tex: str) -> str:
         tex,
     )
     tex = tex.replace("\\usepackage{svg}\n", "")
-    tex = tex.replace("Working Paper, Version 0.1 -\\/- July 2026", "Working Paper, Version 0.1 --- July 2026")
+    escaped_version_line = working_paper_version_line("--").replace("--", r"-\/-")
+    tex = tex.replace(escaped_version_line, working_paper_version_line("---"))
     tex = tex.replace("\\usepackage{fancyvrb}", "\\usepackage{fancyvrb}\n\\usepackage{fvextra}", 1)
     tex = tex.replace(
         "\\pandocbounded{\\includesvg[keepaspectratio]{outputs/measurement_model_concepts.svg}}",
@@ -226,10 +283,10 @@ def write_metadata() -> None:
         f"Title: {TITLE}\n"
         "Author: Ayush Maurya\n"
         "Primary category: stat.AP\n"
-        "Version: Working Paper, Version 0.1 -- July 2026\n\n"
+        f"Version: {working_paper_version_line('--')}\n\n"
         f"Abstract:\n{ascii_abstract}\n\n"
         "Suggested comments:\n"
-        "Working paper. 27 pages, 1 figure, and 20 tables. Code, data documentation, and reproducibility materials are available "
+        "Working paper. Code, data documentation, and reproducibility materials are available "
         f"at {REPOSITORY}.\n\n"
         "License selection: Choose deliberately in the arXiv submission form; no selection is "
         "encoded in this package.\n"
@@ -246,7 +303,7 @@ Intended compiler: PDFLaTeX
 
 Primary category: `stat.AP`
 
-Working Paper, Version 0.1 -- July 2026
+{working_paper_version_line()}
 
 Replication repository: {REPOSITORY}
 

@@ -23,6 +23,8 @@ Audits the major quantitative claims introduced or relied on by the current revi
 | Convergent cabinet-appointment association | `convergent_validation_summary.csv` | OR = 1.022 | verified |
 | Exit-test breadth ratio 2019 (proposed operationalization) | `exit_test_breadth_year_metrics.csv` | 0.812 | verified |
 | Committee-appointment convergent association (feasibility-limited) | `committee_validation_summary.csv` | OR = 1.019 | verified |
+| Core clustered-SE robustness (PCxYEAR) | `clustered_se_summary.csv` | SE 0.407 | verified |
+| Cabinet top-rank events (descriptive) | `cabinet_rank_summary.csv` | 48 (5 women) | verified |
 
 ## Remaining audit scope
 
