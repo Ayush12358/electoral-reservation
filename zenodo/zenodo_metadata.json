@@ -2,15 +2,15 @@
   "metadata": {
     "upload_type": "publication",
     "publication_type": "workingpaper",
-    "publication_date": "2026-07-26",
+    "publication_date": "2026-12-12",
     "title": "Electoral Capability, Party Gatekeeping, and the Exit Threshold for Institutional Correction",
     "creators": [
       {
         "name": "Maurya, Ayush"
       }
     ],
-    "description": "<p>Working Paper, Version 0.1. This study develops and validates a computational measurement framework for decomposing representation shortfalls into candidacy representation, seat quality, and vote-conversion stages. It applies a party-normalized electoral-contribution residual to Indian parliamentary and state-assembly elections and documents the limits of the measure as a descriptive, non-causal proxy.</p><p>Code, documentation, and reproducibility materials: <a href=\"https://github.com/Ayush12358/electoral-reservation\">https://github.com/Ayush12358/electoral-reservation</a>.</p>",
-    "version": "0.1.0",
+    "description": "<p>Working Paper, Version 0.1.1. This study develops and validates a computational measurement framework for decomposing representation shortfalls into candidacy representation, seat quality, and vote-conversion stages. It applies a party-normalized electoral-contribution residual to Indian parliamentary and state-assembly elections and documents the limits of the measure as a descriptive, non-causal proxy.</p><p>Code, documentation, and reproducibility materials: <a href=\"https://github.com/Ayush12358/electoral-reservation\">https://github.com/Ayush12358/electoral-reservation</a>.</p>",
+    "version": "0.1.1",
     "language": "eng",
     "access_right": "closed",
     "keywords": [

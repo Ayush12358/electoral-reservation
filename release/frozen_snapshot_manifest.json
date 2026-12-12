@@ -1,8 +1,8 @@
 {
-  "created_at_utc": "2026-12-11T11:29:49Z",
+  "created_at_utc": "2026-12-12T18:57:35Z",
   "archive": "release/electoral_reservation_frozen_2026-07-17.tar.gz",
-  "archive_sha256": "d29fe776d90da686a0abf46ad3dbcb9494166ea54b47732a6cdb3bcc0c4e4668",
-  "n_members": 103,
+  "archive_sha256": "a5a6a2e545c2580551b6228a68e1a15aff27c6247891101e43724f8b7fc99f07",
+  "n_members": 108,
   "verified_with": "python scripts/build_release.py and experiments/verify_release.py",
   "included_top_level_artifacts": [
     "PAPER.md",

@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ZENODO = ROOT / "zenodo"
 RELEASE = ROOT / "release"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 
 PAPER_SOURCE = ROOT / "arxiv" / "main.pdf"
 TEX_SOURCE = RELEASE / "electoral_reservation_arxiv_v0.1.zip"
@@ -59,11 +59,11 @@ def main() -> None:
         "metadata": {
             "upload_type": "publication",
             "publication_type": "workingpaper",
-            "publication_date": "2026-07-26",
+            "publication_date": "2026-12-12",
             "title": TITLE,
             "creators": [{"name": "Maurya, Ayush"}],
             "description": (
-                "<p>Working Paper, Version 0.1. This study develops and validates a "
+                "<p>Working Paper, Version 0.1.1. This study develops and validates a "
                 "computational measurement framework for decomposing representation "
                 "shortfalls into candidacy representation, seat quality, and vote-conversion "
                 "stages. It applies a party-normalized electoral-contribution residual to "

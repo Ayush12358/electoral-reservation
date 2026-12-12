@@ -4,7 +4,7 @@ Record type: Publication
 
 Publication type: Working paper
 
-Version: 0.1.0
+Version: 0.1.1
 
 Creator: Maurya, Ayush
 
@@ -20,9 +20,9 @@ Publication/working-paper record; that deposit has not been made and has no DOI.
 
 ## Upload these files individually
 
-- `electoral_capability_working_paper_v0.1.0.pdf` — preservation and reader copy
-- `electoral_capability_latex_source_v0.1.0.zip` — self-contained LaTeX source
-- `electoral_reservation_replication_v0.1.0.tar.gz` — code and generated reproducibility artifacts; raw data excluded
+- `electoral_capability_working_paper_v0.1.1.pdf` — preservation and reader copy
+- `electoral_capability_latex_source_v0.1.1.zip` — self-contained LaTeX source
+- `electoral_reservation_replication_v0.1.1.tar.gz` — code and generated reproducibility artifacts; raw data excluded
 - `SHA256SUMS.txt` — integrity checks
 
 Use `zenodo_metadata.json` to populate the Zenodo form or legacy deposit API.
