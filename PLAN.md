@@ -8,9 +8,9 @@ current manuscript and reproducibility package are the authoritative baseline.
 
 | Priority | Remaining revision | Status |
 |---|---|---|
-| **P0** | Add convergent validation beyond the subsequent-election criterion | Open: cabinet, leadership, committee, or expert-outcome data are not available locally |
-| **P0** | Complete exit-test calibration and define distributional breadth | Partial: threshold/persistence sensitivity is complete; a legal or decision-theoretic derivation and a within-group breadth benchmark remain open |
-| **P1** | Complete the external claim/source aggregation audit | Partial: major numerical and official-source audits are complete; broader aggregation remains open |
+| **P0** | Add convergent validation beyond the subsequent-election criterion | Partial: cabinet-appointment convergent validation implemented (`experiments/convergent_validation.py`, winner-conditional, preliminary); committee/leadership/expert outcomes remain open |
+| **P0** | Complete exit-test calibration and define distributional breadth | Partial: threshold/persistence sensitivity complete (100 combinations); proposed decision-theoretic rationale drafted for PAPER §3.4 (not a legal derivation); within-group breadth benchmark remains open — breadth reported unobserved, never as a pass |
+| **P1** | Complete the external claim/source aggregation audit | Partial: 38 claim clusters audited (27 original + 11 extension rows, 2 still open); remaining §2.1/§2.5 and TCPD-AID dynamics gaps tracked in `outputs/external_claims_source_audit_2026-07-17.md` |
 | **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 440-link review queue and consumer are ready; human decisions remain |
 | **P2** | Deposit the frozen package as a separate Zenodo Publication record and obtain a paper DOI (existing DOI `10.5281/zenodo.21591947` is the GitHub software archive, not a paper DOI) | Open: local archive and deposition metadata are ready |
 
@@ -18,10 +18,7 @@ current manuscript and reproducibility package are the authoritative baseline.
 
 The TCPD subsequent-election vote-share and winning analyses provide a criterion
 outcome distinct from 2009 renomination, but they are selected among recontesters
-and provide little incremental signal. Add at least one outcome that is related to
-candidate contribution but not mechanically derived from the residual or future
-nomination, preferably cabinet appointment, parliamentary leadership, committee
-assignment, or an independent expert assessment.
+and provide little incremental signal. Cabinet appointment (TCPD Indian Council of Ministers, joined on stable candidate identifiers) is now analyzed in `experiments/convergent_validation.py` among source-election winners; committee, leadership, and expert-assessment outcomes remain open.
 
 For any added outcome:
 
@@ -37,10 +34,7 @@ and state that validation remains preliminary.
 ## 2. Exit-test calibration and breadth
 
 The threshold/persistence sensitivity artifact already tests 100 parity and
-persistence combinations. The remaining work is to supply either a defensible
-legal or decision-theoretic derivation of the primary values, or a pre-specified
-institutional calibration that explains why the five conditions are jointly
-required.
+persistence combinations. A proposed decision-theoretic rationale is drafted in PAPER.md §3.4; a defensible legal derivation and the within-group breadth benchmark remain open.
 
 The distributional-breadth condition also needs an observable within-group
 attribute and benchmark. Until that exists, report the exit test only as an

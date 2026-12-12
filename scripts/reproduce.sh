@@ -38,6 +38,7 @@ if [[ "$RUN_EXTENDED" == "1" ]]; then
   "$PYTHON_BIN" experiments/tcpd_expected_vote_sensitivity.py
   "$PYTHON_BIN" experiments/extended_loksabha_analysis.py
   "$PYTHON_BIN" experiments/tcpd_future_performance_validation.py
+  "$PYTHON_BIN" experiments/convergent_validation.py
   "$PYTHON_BIN" experiments/exit_test_sensitivity.py
   "$PYTHON_BIN" experiments/vidhansabha_replication.py
   "$PYTHON_BIN" experiments/manuscript_consistency_audit.py

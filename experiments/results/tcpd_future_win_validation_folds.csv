@@ -8,4 +8,4 @@ fold,n_test,auc,model
 2,515,0.8404630391350335,baseline_plus_capability
 3,514,0.848653357800886,baseline_plus_capability
 4,514,0.8214826593972435,baseline_plus_capability
-5,514,0.862161919309911,baseline_plus_capability
+5,514,0.8621259771767456,baseline_plus_capability

@@ -50,6 +50,16 @@
       "path": "data/TCPD_GE_All_States_2026-7-26.csv.gz",
       "bytes": 3279603,
       "sha256": "0cd0c701d9a229b6c638e90db49be40463dc532957433e770942942087e2039d"
+    },
+    {
+      "path": "data/raw/cabinet_data_release.csv",
+      "bytes": 1178222,
+      "sha256": "91636fe4452c721df187caa93ee4586ce8ac1707806209e6efc2bd8c6a63cb96"
+    },
+    {
+      "path": "data/raw/TCPD_Indian_Cabinet_1990_2021.csv",
+      "bytes": 514167,
+      "sha256": "5acc295d0d318c2e4e19f23362aa6a9a0a1afcc9ee66ab2bf32dcc448daf17e9"
     }
   ]
 }

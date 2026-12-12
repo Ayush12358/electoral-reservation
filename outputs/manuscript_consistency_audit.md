@@ -18,6 +18,9 @@ Audits the major quantitative claims introduced or relied on by the current revi
 | Exit-test sensitivity design | `exit_test_sensitivity.csv` | 100 combinations | verified |
 | TCPD Lok Sabha panel size | `extended_summary.csv` | 24,095 candidates (1,774 female, 7.4%) | verified |
 | Vidhan Sabha pooled coefficient | `vidhansabha_summary.csv` | −0.49 pp | verified |
+| Core spec-curve CI-includes-zero share | `specification_curve_summary.csv` | 99.2% | verified |
+| Extended spec-curve CI-includes-zero share | `extended_spec_curve_summary.csv` | 94.9% | verified |
+| Convergent cabinet-appointment association | `convergent_validation_summary.csv` | OR = 1.022 | verified |
 
 ## Remaining audit scope
 

@@ -1,6 +1,7 @@
 # External Claim Source Audit
 
-**Audit date:** 11 December 2026 (supersedes the 17 July 2026 version)
+**Audit date:** 11 December 2026 (supersedes the 17 July 2026 version);
+extension rows 28–38 and sources S29–S41 added 12 December 2026
 **Manuscript:** `PAPER.md` (working paper dated July 2026)
 
 **Scope.** This audit covers every external or time-sensitive substantive claim in
@@ -143,6 +144,81 @@ its source.
   <https://api.sci.gov.in/supremecourt/2019/26886/26886_2019_35_1501_26688_Judgement_04-Mar-2021.pdf>.
 - **[S28] Constitution of India, Articles 330 and 332**:
   <https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf>.
+- **[S29] PRS Legislative Research, "The Constitution (132nd Amendment) Bill,
+  2026 [Delimitation Bills of November 2026]"**, Bill Tracker and Bill Summary
+  (30 November 2026), accessed 12 December 2026:
+  <https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026>.
+  Records introduction 30 Nov 2026, Lok Sabha passage 1 Dec 2026, Rajya Sabha
+  passage 3 Dec 2026; 50% seat increase, state-share freeze to 2051, delimitation
+  on latest published census, women's reservation after first delimitation.
+- **[S30] DD News (PIB-sourced), "Constitution (107th Amendment) Act, 2026 gets
+  Presidential assent…"**, 12 December 2026:
+  <https://ddnews.gov.in/en/constitution-107th-amendment-act-2026-gets-presidential-assent-paving-way-for-one-third-womens-reservation/>.
+  States the 132nd Bill became the Constitution (One Hundred and Seventh
+  Amendment) Act, 2026 after ratification and presidential assent; Rajya Sabha
+  Secretariat had 14 ratifications by 11 Dec and 21 States plus Delhi (22 legislatures) by 12 Dec.
+- **[S31] LiveLaw, "Delimitation Law & Constitution 107th Amendment Take Effect
+  From Today"**, 12 December 2026, 18:31 IST:
+  <https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316>.
+  Reports President Murmu's assent on 12 Dec to the Constitution (107th
+  Amendment) Act, Delimitation Act and UT Laws (Amendment) Act, and that the
+  Centre notified all three to take effect from 12 December 2026; links the Act
+  PDFs. The Gazette Act itself (CG-DL-E-12122026-278682; assent 12 Dec 2026) is
+  primary for assent; the separate commencement notification appointing
+  12 December 2026 is corroborated via PTI/LiveLaw reporting [S31][S32], its
+  Gazette instrument not independently retrieved.
+- **[S32] India Today, "Govt notifies Delimitation Act linked to women's quota
+  hours after President's nod"**, 12 December 2026:
+  <https://www.indiatoday.in/india/story/delimitation-act-2026-notified-after-president-assent-womens-quota-3059963-2026-12-12>.
+  Reports assent at 5 PM and Legislative Department notification at 6:30 PM on
+  12 Dec appointing 12 December 2026 as the commencement date.
+- **[S33] Election Commission of India, *Highlights 2024* (18th Lok Sabha),
+  statistical report §2**:
+  <https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/2-Heighlights.pdf>.
+  542 PCs (Surat excluded): contestants by PC size — 2:0, 3:4, 4:7, 5:7,
+  6–10:151, 11–15:198, above 15:175; total contestants 8,359; average 15;
+  minimum 3; maximum 54.
+- **[S34] Crossref records and author page for Erikson (1971) and Gelman &
+  King (1990)**: Erikson, *Polity* 3(3), DOI 10.2307/3234117 (Crossref metadata
+  carries no abstract); Gelman & King, "Estimating Incumbency Advantage Without
+  Bias", *AJPS* 34(4):1142–1164, abstract at
+  <https://gking.harvard.edu/files/abs/inc-abs.shtml> (accessed 12 Dec 2026).
+- **[S35] Magesan, Szabó & Ujhelyi, "Do Parties and Voters Disagree? An
+  Equilibrium Analysis of Candidate Selection in India"**, University of
+  Houston working paper dated 17 December 2025:
+  <https://www.uh.edu/~aszabo2/AAG_web.pdf>. Structural BLP demand plus
+  candidate-selection game on 2009 and 2014 national elections.
+- **[S36] Linden, "Are Incumbents Really Advantaged? The Preference for
+  Non-Incumbents in Indian National Elections"**, job-market paper dated
+  8 January 2004: <https://leighlinden.com/Incumbency%20Disad.pdf> (accessed
+  12 Dec 2026). Abstract: RDD; incumbents from 1991 about 14 points less likely
+  to win; pre-1991 advantage 6–11 points; cause not formally testable.
+- **[S37] Crossref record for DOI 10.1080/03796205.2023.2185666**: "Political
+  incumbency effects in India: a regional analysis", Karnik, Lalvani & Phatak,
+  *Studies in Economics and Econometrics* (2023) — not Chhibber & Verma
+  (accessed 12 Dec 2026 via api.crossref.org).
+- **[S38] Hardt, Price & Srebro (NeurIPS 2016) proceedings PDF; Kusner, Loftus,
+  Russell & Silva (NeurIPS 2017) proceedings PDF; Barocas, Hardt & Narayanan,
+  *Fairness and Machine Learning* (fairmlbook.org, HTTP 200 on 12 Dec 2026)**.
+  Hardt Def. 2.1 (equalized odds: Ŷ ⊥ A | Y); Kusner abstract (counterfactual
+  fairness = same decision in actual vs counterfactual-demographic world).
+- **[S39] IRT in political science**: Zhou (2019), "Hierarchical Item Response
+  Models for Analyzing Public Opinion", *Political Analysis* (Cambridge);
+  Morucci et al. (2024), "Measurement That Matches Theory…in Item Response
+  Theory Models", *APSR* (Cambridge, published 31 July 2024); APA PsycNET
+  record for "Item response theory" chapter, *APA Handbook of Research Methods
+  in Psychology* (2023). Accessed 12 Dec 2026.
+- **[S40] Constitution Articles 243D/243T and 106th Bill Statement of Objects**:
+  Article 243D text via Indian Kanoon full text and the legislative.gov.in
+  Constitution PDF (20 May 2026) [extend S28]; Gazette of India Extraordinary,
+  19 September 2023, Bill No. 124 of 2023 (128th Bill), Statement of Objects
+  and Reasons ¶¶2–4: <https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/BILL/C106Bill.pdf>.
+- **[S41] Zenodo, GitHub and arXiv identifiers (checked 12 Dec 2026)**: DOI
+  10.5281/zenodo.21591947 resolves; Zenodo API record 21591947 created
+  2026-07-26, title matching PAPER.md; GitHub API
+  `repos/Ayush12358/electoral-reservation` returns public repo (id 1312535492,
+  `private: false`); arXiv API title query `ti:"Electoral Capability"` returns
+  `totalResults` 0.
 
 ## Audit table
 
@@ -180,6 +256,17 @@ remains open.
 | 25 | 761 | The Chattopadhyay-Duflo findings are about panchayats | Chattopadhyay and Duflo 2004, Econometrica [S25]; abstract | 265 village councils in West Bengal and Rajasthan | Research-based | **Supported.** The study is a local-body (panchayat) study, not a legislative study. |
 | 26 | 591 | India's last completed decennial census was in 2011 | PIB/Ministry of Home Affairs, 4 Jun 2025 [S18] | Census 2011 completed; Census 2027 planned with a reference date of 1 Mar 2027; not completed as of 11 Dec 2026 | Official | **Supported.** |
 | 27 | 23 | India's democracy is the world's largest | ECI *Atlas 2024* [S1] | 979.8m electors in 2024 | Interpretive / official | **Supported as a contextual superlative** (largest electorate). This is a framing claim, not a measured comparison; no denominator beyond ECI's electorate is offered. |
+| 28 | 25, 57, 589–593 (and news list 813, 817) | Legal status: 106th Act in force 16 Apr 2026 but women-seat reservation operative only after delimitation following publication of first post-commencement census figures; 131st Bill negatived; "until/not yet operative" (§6.3 "Census-Delimitation Deadlock") | PRS 132nd Tracker/Summary [S29]; DD News/PIB 12 Dec 2026 [S30]; LiveLaw 12 Dec 2026 [S31]; India Today 12 Dec 2026 [S32]; Sansad 132nd Bill text [S15] | Constitution (132nd Amendment) Bill, 2026 (Bill No. 158): Lok Sabha 363–166 on 1 Dec, Rajya Sabha 177–65 on 3 Dec; Art. 368(2) ratification — 14 States by 11 Dec, 21 States + Delhi by 12 Dec; universe = all States/UT legislatures for ratification | Official (legal) | **SUPERSEDING UPDATE — assent and commencement occurred 12 Dec 2026; PAPER text updated accordingly (§§1, 2.2, 6.3).** The 132nd Bill became the Constitution (One Hundred and Seventh Amendment) Act, 2026: presidential assent by President Murmu on 12 Dec 2026 and commencement notification the same day (assent ~5 PM, notified ~6:30 PM, in force from 12 Dec 2026) [S30–S32]. Effect: substituted Art. 334A removes the 106th Act's first-post-commencement-census (2027) condition; reservation now takes effect after the first delimitation following the 107th Act's commencement (delimitation on latest published census at commencement, i.e. 2011), with a 50% seat increase and state shares frozen to 2051 [S29]. Seats are still NOT designated/operative until that delimitation, so "no reserved seats yet" remains true, but its stated legal basis is superseded. **Exact PAPER.md lines superseded:** L25 sentences 2–4 ("operative only after … first census after commencement"; 131st negatived presented as last word; "Until women-reserved seats become operative…"); L57 clause "the enacted reservation's seat provisions were not yet operative" (basis now changed); L589 heading "The Census-Delimitation Deadlock"; L591 (whole paragraph: first-census condition, 2011-last-census deadlock framing, prerequisites-not-year conclusion citing only 106th/Gazette/Lok Sabha 2026); L593 first sentence (same basis). News-list L813 ("Won't See Reserved Seats Until 2029") and L817 ("Delimitation Bill 2026 Shelved…") are overtaken headlines. Caveat: the egazette commencement S.O. was not independently retrieved; Act PDFs are linked by LiveLaw [S31] — instrument-level citation is Partial, assent/commencement status is multiply corroborated. |
+| 29 | 37, 47, 145 | Erikson (1971) established residuals separating candidate from district effects in U.S. congressional elections; Gelman & King (1990) developed seats-votes methods; Magesan et al. (n.d.) use RDD/panel to isolate candidate-specific effects | Crossref DOI 10.2307/3234117 (no abstract); Gelman & King author abstract page [S34]; UH working paper [S35] | Erikson/Gelman-King: U.S. congressional elections; Magesan et al.: Indian national elections 2009 & 2014, candidate-level data | Research-based | **Partial — wording fixes needed (not made).** Erikson 1971, *Polity* 3(3), "The Advantage of Incumbency in Congressional Elections", DOI verified [S34], but Crossref/OpenAlex carry no abstract and the publisher page was not retrievable (403), so the specific "residuals separate candidate/district effects" gloss is **Open** (paywalled full text). Gelman & King (1990) is "Estimating Incumbency Advantage Without Bias", *AJPS* 34(4) — an incumbency estimator from a linear regression, per its abstract [S34] — **not** seats-votes methods as L47/L145 state (the paper's own bibliography L786 gives the correct title). Magesan, Szabó & Ujhelyi exists as a UH working paper dated 17 Dec 2025 [S35] (also listed as forthcoming in *Econometrica*), but its design is a structural BLP demand system plus candidate-selection game, not RDD/panel isolation of candidate effects as L47 implies. |
+| 30 | 49 | FPTP multi-cornered contests "often 8–15 candidates per constituency"; party loyalty strong but variable, national vs regional parties differ, alliances shift | ECI *Highlights 2024* §2 [S33] | 2024 Lok Sabha, 542 PCs with contestants (Surat excluded, unopposed): 8,359 contestants | Official / interpretive | **Partial.** Recomputed from ECI bins: 6–10 candidates in 151 PCs (27.9%), 11–15 in 198 (36.5%), above 15 in 175 (32.3%), ≤5 in 18 (3.3%); 8,359/542 = 15.4 per PC (ECI reports average 15), min 3, max 54 [S33]. "Often 8–15" captures at most the 6–15 band (349/542 = 64.4%) and understates 2024 fields, where nearly a third of PCs had >15; as a timeless range it is unsupported. The party-loyalty/alliance sentences are uncited interpretation — **Open**, no source verified. |
+| 31 | 75 | IRT/latent-trait models used to measure latent qualities in education, psychology, and political science | APA Handbook chapter record; Zhou 2019 *Political Analysis*; Morucci et al. 2024 *APSR* [S39] | IRT applications literature, three fields named | Research-based | **Supported.** Each named field is attested: psychometrics/education (APA handbook chapter), political science (hierarchical IRT for public opinion, Zhou 2019; theory-driven IRT identification, *APSR* 2024) [S39]. PAPER's caveat that its residual is not itself an IRT model is appropriately scoped. |
+| 32 | 77 | Hardt et al. demographic parity/equalized odds; Kusner et al. counterfactual-fairness definition; Barocas et al. fairness tools | NeurIPS 2016/2017 proceedings PDFs; fairmlbook.org [S38] | Supervised-learning fairness definitions; no numeric denominator | Research-based (conceptual) | **Supported as definitions; analogy is interpretive.** Hardt et al. Def. 2.1: equalized odds = predictor independent of protected attribute conditional on outcome (equal TPR/FPR across groups); demographic parity (independence, unconditional) is discussed and criticized therein [S38]. Kusner et al.: a decision is counterfactually fair if it is the same in the actual world and a counterfactual world where the individual belonged to a different demographic group [S38] — matching L77's paraphrase. Barocas, Hardt & Narayanan text is live at fairmlbook.org. Mapping win-parity onto equalized odds is the paper's analogy, not an equivalence claimed by those sources. |
+| 33 | 85–89 (cf. 37, 88) | Three correction logics; women's reservation "responds to party-ticket and representation failure"; OBC local-body reservation under Art. 243D(6)/243T(6) enablement | Constitution Arts. 243D/243T [S40, S28]; 106th Bill Gazette Statement of Objects ¶¶2–4 [S40]; *Gawali* [S27] (row 24) | Panchayats (243D): SC/ST seats ∝ population (1), ≥⅓ of SC/ST seats for SC/ST women (2), ≥⅓ of all directly elected seats for women (3), State may reserve for backward classes (6). Municipalities (243T) analogous | Official (legal) | **Supported in core; Partial on one phrase.** Art. 243D(6) ("Nothing…shall prevent the Legislature of a State from making any provision for reservation…in favour of backward class of citizens") is the constitutional enablement for OBC local-body reservation that rows 23–24 omitted; 243T contains the parallel municipal provision [S40]. The 106th Bill's Statement of Objects grounds women's reservation in *representation* failure (¶3: women's representation in legislatures/Parliament "still limited" despite panchayat/municipal participation; ¶4: enable greater participation) [S40] — supporting "representation failure". "Party-ticket failure" is not in the Statement of Objects; it is the paper's own inference from its nomination evidence, and should be labelled as such. |
+| 34 | 312, 489, 545, 587, 591 (background) | Post-2008 delimitation convergence/transitions presupposed; Art. 82/170 freeze creating the deadlock never cited | PRS 132nd Tracker background [S29]; Delimitation Commission final order S.O. 382(E), 19 Feb 2008 (cited in S29) | Arts. 81/82 (Lok Sabha) & 170 (Assemblies): seat allocation frozen on 1971 census by 42nd Amendment (1976, 25 years), extended by 84th Amendment (2001) until first census after 2026; boundaries redrawn on 2001 census by 87th Amendment (2003) retaining 1971 seat numbers; last Commission (2002) orders finalised 2008 | Official (legal) | **Supported (omitted background, now supplied).** PRS summarises the freeze chain and the 2008 finalisation [S29]. Note the 107th Act (row 28) extends the *state-share* freeze to 2051 while mandating a 50% seat increase and boundary redraw [S29, S30], so pre-2026 statements of an unqualified post-2026 readjustment are also time-expired. |
+| 35 | 9, 629, 663–664 | DOI 10.5281/zenodo.21591947; GitHub repo "available…associated with this arXiv paper"; arXiv ID still to be inserted | Zenodo API record 21591947; GitHub API repo lookup; arXiv API title query [S41] (all 12 Dec 2026) | Identifier records as of 12 Dec 2026 | Official (registry) | **Partial.** DOI **supported**: resolves to Zenodo record created 26 Jul 2026 with matching title. GitHub repo **supported**: public, `Ayush12358/electoral-reservation`. arXiv claim **Open/premature**: arXiv title search returns 0 results, consistent with L663 (ID not yet inserted) but contradicting L629's "associated with this arXiv paper" — L629 should be reworded until an arXiv ID exists. |
+| 36 | 417 | TMC 38% (11/29) women MPs, highest proportion | ADR 2024 via The Hindu [S7] (row 12) | 2024 Lok Sabha; TMC 29 MPs, 11 women = 37.9% | Research-based (ADR) | **Supported in substance; citation absent at L417.** Same verdict as row 12/Open item 3: add "(ADR 2024, via The Hindu 2024)". No scope error. |
+| 37 | 49 | Incumbency advantage in established democracies but disadvantage in India since 1991, "likely due to centralized party control limiting personal votes" (Linden 2001; Chhibber & Verma 2023) | Linden WP 8 Jan 2004 [S36]; Crossref record for cited DOI [S37] | Linden: Indian Lok Sabha, RDD at margin of victory; pre/post-1991 | Research-based | **Partial — mechanism and citation fixes needed.** Linden's abstract supports the headline: post-1991 incumbents ~14 points *less* likely to win than comparable non-incumbents, vs 6–11 point advantage pre-1991 [S36] (note: WP is dated Jan 2004, bibliography says 2001). But Linden attributes the shift tentatively to the end of Congress dominance making incumbency experience less valuable, states the data "prevent a formal test" of cause — the paper's "centralized party control limiting personal votes" mechanism is not Linden's and is uncited. The DOI bib-cited for "Chhibber & Verma (2023)" resolves in Crossref to Karnik, Lalvani & Phatak, "Political incumbency effects in India: a regional analysis", *Studies in Economics and Econometrics* (2023) [S37] — authorship mismatch **Open**; that article's abstract (regional heterogeneity) was not retrievable past the publisher paywall (403). |
+| 38 | 53, 67, 585 | Spary: women "neither in worst seats — but neither in best seats"; Bhavnani (2009) "natural experiment in Indian panchayats…teach parties women can win"; Bhavnani (2017) ethnic (SC/ST) quotas "do not persist" | Publisher abstracts [S19–S21] (rows 16, 20, 21) | Spary: 2009 nominations; Bhavnani 2009: Mumbai local legislatures (row 20); Bhavnani 2017: SC quotas after discontinuation (row 21) | Research-based | **Partial (three sub-verdicts).** (i) Spary intermediate-placement claim: abstract supports risk-aversion/not-unwinnable-only (row 16) but not the "not-best-seats" clause — **Open**, full text paywalled. (ii) Bhavnani (2009) "panchayats" wording mismatches row 20's Mumbai-local-legislature universe, and the "teach parties" mechanism is not stated in the abstract — wording fix needed. (iii) Bhavnani (2017) supports SC chances failing to improve after discontinuation (row 21); the ST-specific / cross-study "ethnic quotas do not persist" generalisation at L67/L585 goes beyond the abstract — **Partial**. |
 
 ## PAPER corrections made
 
@@ -196,19 +283,18 @@ Numbers were not changed. The following six wording/scoping edits were made:
 
 ## Open items and time-sensitive updates
 
-1. **OPEN — 132nd Amendment Bill status (PAPER lines 25, 591).** The paper's
-   legal statement is accurate for the 106th Amendment and the defeated 131st
-   Bill: the 106th Act is in force, while its seat-reservation provisions are
-   not operative under Article 334A. However, on 1 and 3 December 2026 Parliament
-   passed the Constitution (132nd Amendment) Bill, 2026 (Bill No. 158), which
-   substitutes Article 334A and would make women's reservation operative after
-   the first delimitation under the new provision, with a 50% increase in Lok
-   Sabha and Assembly seats. Fourteen state legislatures had ratified it by
-   10 December 2026; presidential assent and commencement were not on record as
-   of 11 December 2026 [S15–S17]. The paper should add a one-sentence status
-   update once assent/commencement is confirmed. No PAPER edit was made now
-   because this is a post-reconciliation legal development, not a source-scope
-   error, and the Bill has not yet become an operative Act.
+1. **RESOLVED as an event (12 Dec 2026); PAPER UPDATE PENDING — 132nd Amendment
+   Bill status (PAPER lines 25, 57, 589–593).** The Constitution (132nd
+   Amendment) Bill, 2026 became the Constitution (One Hundred and Seventh
+   Amendment) Act, 2026: passed Lok Sabha 1 Dec (363–166) and Rajya Sabha 3 Dec
+   (177–65), ratified by 14 States by 11 Dec (21 States + Delhi by 12 Dec),
+   presidential assent on 12 Dec 2026, and commencement notified the same day
+   [S29–S32] (see row 28 for the exact superseded PAPER lines). Women's seat
+   reservation remains non-operative until the first delimitation after the
+   107th Act's commencement, so the paper needs a substantive legal-status
+   rewrite of §6.3 and the Introduction, not merely a one-sentence update. The
+   egazette commencement S.O. should be cited from the Gazette itself once
+   retrieved (LiveLaw links the Act PDFs [S31]).
 2. **OPEN — ADR 10.2% denominator (PAPER lines 57, 429).** ADR and The Hindu
    report 3,273 women among 31,429 candidates in the 20 post-Bill State/UT
    Assembly elections (10.2%). The stated counts imply 10.4%, while 10.2% is
@@ -241,13 +327,20 @@ Numbers were not changed. The following six wording/scoping edits were made:
 
 ## Scope exclusions (listed so nothing is silently dropped)
 
+- **Extension note (12 Dec 2026).** Rows 28–38 above partially lift the
+  Section 2.1/2.5 and background exclusions for the specific claims listed
+  (Erikson/Gelman–King/Magesan (row 29), candidates-per-PC range (row 30), IRT
+  (row 31), fairness definitions (row 32), Arts. 243D/243T and the 106th
+  Statement of Objects (row 33), the Art. 82 freeze (row 34), identifiers
+  (row 35), and the Linden/Chhibber–Verma and Spary/Bhavnani partials
+  (rows 37–38)). The exclusions below otherwise stand for claims not listed.
 - **Section 2.1 methodological citations** (Erikson 1971; Gelman and King 1990;
   Magesan, Szabó, and Ujhelyi n.d.; Chhibber and Verma 2023; Linden 2001) are
   attribution claims about methods and findings, not external numerical or
-  legal claims. They are not audited here.
+  legal claims. They are not audited here. *(Partially audited in rows 29/37.)*
 - **Section 2.5 fairness citations** (Hardt, Price, and Srebro 2016; Kusner et
   al. 2017; Barocas, Hardt, and Narayanan 2019) are conceptual/methodological
-  attributions, not empirical claims.
+  attributions, not empirical claims. *(Definitions audited in row 32.)*
 - **Section 4 data table and Appendix replication guide** are data-provenance
   and internal-scope statements, not external claims.
 - **Section 5 and Section 8 TCPD/MyNeta estimates** (92.89% male candidates,
@@ -267,17 +360,30 @@ were scoping, not numbers: ADR's 33% finding is national-party-specific to the
 a share of women; PRS does not control for seat quality; and Bhalotra et al.
 report re-contestation, not re-election probability.
 
-The two open items are source/status issues, not uncited paper values. First,
-the 132nd Amendment Bill passed Parliament in December 2026, after the paper's
-July 2026 reconciliation, and awaits presidential assent/commencement. If it
-becomes operative, Section 6.3 and the Introduction's legal paragraph will need
-a substantive status update, not merely a wording change. Second, ADR's reported
-10.2% for the 20-State/UT assembly universe does not reconcile with its stated
-counts (3,273/31,429 = 10.4%); the reported figure matches ADR's combined
-Lok Sabha + Assembly universe. The manuscript keeps ADR's 10.2% as an attributed
-figure, but the subset denominator needs ADR's clarification.
+Extension (12 Dec 2026, rows 28–38): the 132nd Amendment Bill has become the
+Constitution (107th Amendment) Act, 2026 — assent and commencement both on
+12 December 2026 [S30–S32] — so §6.3 and the Introduction's legal paragraph
+need a substantive status rewrite (row 28 lists the exact superseded lines:
+25, 57, 589–593), even though no reserved seat is designated until the first
+post-commencement delimitation. ADR's reported 10.2% for the 20-State/UT
+assembly universe still does not reconcile with its stated counts
+(3,273/31,429 = 10.4%); the reported figure matches ADR's combined Lok Sabha +
+Assembly universe, and the subset denominator still needs ADR's clarification.
+New partial/open findings from the extension: Gelman–King (1990) mislabelled as
+seats-votes and Magesan et al.'s design misstated (row 29); "often 8–15
+candidates" imprecise against ECI's 2024 distribution (row 30); the
+"party-ticket failure" phrase exceeds the 106th Statement of Objects (row 33);
+Linden's mechanism replaced by an uncited alternative in PAPER, and the
+"Chhibber & Verma (2023)" DOI resolves to Karnik et al. (row 37); Spary
+best-seat, Bhavnani "panchayats"/ST and party-loyalty glosses unverified
+(rows 30, 38); "associated with this arXiv paper" premature (row 35).
 
-**Counts:** 27 claim clusters audited; 25 supported or corrected as scoped;
-2 open (the 132nd Amendment Bill's current status; ADR's 20-State/UT 10.2%
-denominator). PAPER edits: 6 lines (57, 61, 69, 416, 428, 429); no numbers
-changed.
+**Counts:** 38 claim clusters audited (27 original + 11 extension rows 28–38);
+of the original 27, 25 supported or corrected as scoped and 2 open at the
+11 Dec snapshot (132nd status — now resolved as an event on 12 Dec, PAPER
+rewrite pending; ADR 20-State/UT 10.2% denominator — still open). Extension:
+4 supported (rows 31, 32, 34, 36), 1 superseding legal update (row 28),
+6 partial/open (rows 29, 30, 33, 35, 37, 38). PAPER edits in this extension:
+none (audit-only; recommended wording fixes are listed in rows 28–30, 33,
+35, 37–38). Original PAPER edits stand: 6 lines (57, 61, 69, 416, 428, 429);
+no numbers changed.

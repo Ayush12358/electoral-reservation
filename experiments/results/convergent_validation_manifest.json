@@ -1,0 +1,188 @@
+{
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/tcpd/cabinet_data-1/master/cabinet_data_release.csv",
+      "path": "data/raw/cabinet_data_release.csv",
+      "bytes": 1178222,
+      "sha256": "91636fe4452c721df187caa93ee4586ce8ac1707806209e6efc2bd8c6a63cb96",
+      "rows": 3548
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tcpd/cabinet_data/master/TCPD_Indian_Cabinet_1990_2021.csv",
+      "path": "data/raw/TCPD_Indian_Cabinet_1990_2021.csv",
+      "bytes": 514167,
+      "sha256": "5acc295d0d318c2e4e19f23362aa6a9a0a1afcc9ee66ab2bf32dcc448daf17e9",
+      "rows": 1697
+    }
+  ],
+  "definitions": {
+    "source_ls_by_year": {
+      "2004": 14,
+      "2009": 15,
+      "2014": 16,
+      "2019": 17
+    },
+    "minister_in_source_term": "any deduped cabinet spell with ls_number == source LS (direct ls_pid, or master_match enrichment)",
+    "minister_by_next_term": "any spell with ls_number in {source LS, source LS + 1}",
+    "enrichment_rule": "master Lok Sabha spells exact-matched to GE on clean_key(name)+clean_key(constituency)+year+clean_key(party); ambiguous (>1 GE pid) dropped; only pids absent from ls_pid join",
+    "winner_rule": "GE Position==1 on pid+Year (any row if pid+Year duplicated in GE)",
+    "main_models": "statsmodels Logit HC1 and OLS LPM HC1 on source-term winners: outcome ~ CAPABILITY + FEMALE + YEAR dummies (2004 ref); baseline drops CAPABILITY",
+    "auc_note": "AUCs are in-sample (fitted on the same winner sample), not cross-validated",
+    "primary_house_note": "direct ls_pid spells include Rajya Sabha spells (person-level pid join, pre-specified); master enrichment is Lok Sabha only"
+  },
+  "match_rates": {
+    "validation_rows": 2572,
+    "validation_unique_pids": 1858,
+    "direct_unique_pids": 168,
+    "direct_row_rate": 0.12830482115085537,
+    "any_row_rate": 0.1504665629860031,
+    "ge_pid_year_matched_rows": 2572,
+    "ge_match_rate": 1.0,
+    "winner_rows": 1013,
+    "winner_rate_among_ge_matched": 0.3938569206842924,
+    "winner_source_term_events": 145,
+    "winner_by_next_events": 182,
+    "row_source_counts": {
+      "none": 2359,
+      "direct": 180,
+      "master_match": 33
+    },
+    "master_ls_spells_considered": 1089,
+    "master_spells_exact_matched_unrestricted": 530,
+    "master_spells_exact_matched_restricted": 88,
+    "master_spells_ambiguous_dropped": 0,
+    "enriched_person_ls_rows": 36,
+    "enriched_unique_pids": 28
+  },
+  "selection_table_year_x_female": [
+    {
+      "Year": 2004,
+      "FEMALE": 0,
+      "n": 717,
+      "n_direct_ever": 106,
+      "n_enriched_ever": 18,
+      "n_winner": 300,
+      "n_ge_matched": 717,
+      "source_term_events": 37,
+      "by_next_events": 55,
+      "direct_match_rate": 0.14783821478382148,
+      "any_match_rate": 0.17294281729428174,
+      "winner_match_rate_among_ge_matched": 0.41841004184100417
+    },
+    {
+      "Year": 2004,
+      "FEMALE": 1,
+      "n": 61,
+      "n_direct_ever": 13,
+      "n_enriched_ever": 1,
+      "n_winner": 28,
+      "n_ge_matched": 61,
+      "source_term_events": 6,
+      "by_next_events": 12,
+      "direct_match_rate": 0.21311475409836064,
+      "any_match_rate": 0.22950819672131148,
+      "winner_match_rate_among_ge_matched": 0.45901639344262296
+    },
+    {
+      "Year": 2009,
+      "FEMALE": 0,
+      "n": 912,
+      "n_direct_ever": 106,
+      "n_enriched_ever": 20,
+      "n_winner": 329,
+      "n_ge_matched": 912,
+      "source_term_events": 47,
+      "by_next_events": 77,
+      "direct_match_rate": 0.1162280701754386,
+      "any_match_rate": 0.13815789473684212,
+      "winner_match_rate_among_ge_matched": 0.3607456140350877
+    },
+    {
+      "Year": 2009,
+      "FEMALE": 1,
+      "n": 73,
+      "n_direct_ever": 13,
+      "n_enriched_ever": 1,
+      "n_winner": 45,
+      "n_ge_matched": 73,
+      "source_term_events": 7,
+      "by_next_events": 11,
+      "direct_match_rate": 0.1780821917808219,
+      "any_match_rate": 0.1917808219178082,
+      "winner_match_rate_among_ge_matched": 0.6164383561643836
+    },
+    {
+      "Year": 2014,
+      "FEMALE": 0,
+      "n": 730,
+      "n_direct_ever": 84,
+      "n_enriched_ever": 16,
+      "n_winner": 268,
+      "n_ge_matched": 730,
+      "source_term_events": 45,
+      "by_next_events": 53,
+      "direct_match_rate": 0.11506849315068493,
+      "any_match_rate": 0.136986301369863,
+      "winner_match_rate_among_ge_matched": 0.36712328767123287
+    },
+    {
+      "Year": 2014,
+      "FEMALE": 1,
+      "n": 79,
+      "n_direct_ever": 8,
+      "n_enriched_ever": 1,
+      "n_winner": 43,
+      "n_ge_matched": 79,
+      "source_term_events": 3,
+      "by_next_events": 5,
+      "direct_match_rate": 0.10126582278481013,
+      "any_match_rate": 0.11392405063291139,
+      "winner_match_rate_among_ge_matched": 0.5443037974683544
+    }
+  ],
+  "headline_winner_models": {
+    "minister_in_source_term": {
+      "logit_coef": 0.021939309451538744,
+      "logit_se": 0.007761088231841934,
+      "logit_p": 0.00470106648141734,
+      "logit_or": 1.0221817458170965,
+      "ols_coef": 0.0027831786795964077,
+      "ols_se": 0.001014087346691391,
+      "ols_p": 0.0060600249227350435,
+      "auc_baseline_in_sample": 0.5212061020181153,
+      "auc_capability_in_sample": 0.5776696329254728,
+      "n": 1013,
+      "events": 145,
+      "female_events": 16
+    },
+    "minister_by_next_term": {
+      "logit_coef": 0.01862890112533406,
+      "logit_se": 0.006881530619386373,
+      "logit_p": 0.0067876495331114055,
+      "logit_or": 1.0188035016238275,
+      "ols_coef": 0.00281653604180777,
+      "ols_se": 0.00105971943203997,
+      "ols_p": 0.00786495287498078,
+      "auc_baseline_in_sample": 0.5294131259835231,
+      "auc_capability_in_sample": 0.5694086298779439,
+      "n": 1013,
+      "events": 182,
+      "female_events": 22
+    }
+  },
+  "female_minister_matches_rows": 37,
+  "female_minister_matches_unique_pids": 22,
+  "provenance_file": "data/provenance_checksums.json"
+}

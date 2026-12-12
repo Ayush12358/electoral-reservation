@@ -1,5 +1,17 @@
 {
   "random_seed": 42,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
   "implemented_plan_items": [
     "entity-resolution diagnostics with conservative fuzzy candidates for manual review",
     "formal measurement-model audit",

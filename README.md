@@ -16,9 +16,9 @@ The arXiv identifier will be added here after submission.
 - [Compiled PDF](arxiv/main.pdf)
 - [Archived software/replication release (v0.1.0)](https://doi.org/10.5281/zenodo.21591947)
 - [arXiv source package](release/electoral_reservation_arxiv_v0.1.zip)
-- [Zenodo submission package](release/zenodo_submission_v0.1.0.zip)
+- [Zenodo submission package](release/zenodo_submission_v0.1.1.zip)
 
-Current version: **Working Paper, Version 0.1 — July 2026**.
+Current version: **Working Paper, Version 0.1.1 — December 2026**.
 Software-archive version DOI: [`10.5281/zenodo.21591947`](https://doi.org/10.5281/zenodo.21591947) — the GitHub v0.1.0 software/reproducibility archive, not a paper DOI.
 Software-archive all-versions DOI: [`10.5281/zenodo.21591946`](https://doi.org/10.5281/zenodo.21591946).
 
@@ -112,7 +112,7 @@ These files prepare a separate, future Publication/working-paper deposit; that
 deposit has not been made and has no paper DOI.
 The resulting `zenodo/` directory contains the working-paper PDF, LaTeX source,
 raw-data-free replication archive, checksums, metadata, and upload instructions.
-`release/zenodo_submission_v0.1.0.zip` is a convenience bundle; upload the files
+`release/zenodo_submission_v0.1.1.zip` is a convenience bundle; upload the files
 inside it individually so Zenodo can preview the PDF. Publication and license
 selection remain manual, author-controlled actions.
 
@@ -142,6 +142,7 @@ python experiments/tcpd_pipeline.py
 python experiments/tcpd_expected_vote_sensitivity.py
 python experiments/extended_loksabha_analysis.py
 python experiments/tcpd_future_performance_validation.py
+python experiments/convergent_validation.py
 python experiments/exit_test_sensitivity.py
 python experiments/vidhansabha_replication.py
 python experiments/manuscript_consistency_audit.py

@@ -1,5 +1,17 @@
 {
   "seed": 42,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
   "n_boot": 100,
   "stratification": "by YEAR with constituency-block resampling before recomputing vote shares and expected shares",
   "scope": "full pipeline over the raw election table; MyNeta controls held fixed as the external linkage source",
@@ -8,13 +20,13 @@
     "Bootstrap resamples preserve constituency structure within each year, but still treat MyNeta as fixed external control data."
   ],
   "observed": {
-    "female_coef": -0.6152577052660493,
-    "female_se": 0.4036824714388996,
-    "female_p": 0.1274804841352082,
+    "female_coef": -0.6152577052661233,
+    "female_se": 0.40368247143894825,
+    "female_p": 0.1274804841352083,
     "winnable_gap": -0.1642514978809082,
-    "calibration_slope": 0.8772052004021308,
-    "calibration_intercept": 0.20664557818424548,
-    "calibration_r2": 0.8104887013292824,
+    "calibration_slope": 0.8772052004021289,
+    "calibration_intercept": 0.2066455781842783,
+    "calibration_r2": 0.810488701329283,
     "n_matched": 7639,
     "match_rate_overall": 0.644967916244512,
     "match_rate_female": 0.657997399219766,

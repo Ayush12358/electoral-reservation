@@ -72,6 +72,22 @@ def main():
     require_close("Vidhan Sabha pooled female coefficient", float(vidhan["overall_female_coef"]), -0.4922)
     checks.append(("Vidhan Sabha pooled coefficient", "vidhansabha_summary.csv", "−0.49 pp", "−0.49 pp" in paper))
 
+    spec_summary = pd.read_csv(RESULTS / "specification_curve_summary.csv").iloc[0]
+    # Shares are counts over n_specs; tolerance must exceed one-spec quantum (1/n).
+    require_close("Core spec-curve share p<0.05", float(spec_summary["share_p_lt_0_05"]), 0.0081018518518518, tolerance=3 / 1728)
+    core_ci_pct = f"{float(spec_summary['share_ci_includes_zero']) * 100:.1f}%"
+    checks.append(("Core spec-curve CI-includes-zero share", "specification_curve_summary.csv", core_ci_pct, f"{core_ci_pct} of confidence intervals include zero" in paper))
+
+    ext_spec_summary = pd.read_csv(RESULTS / "extended_spec_curve_summary.csv").iloc[0]
+    require_close("Extended spec-curve share p<0.05", float(ext_spec_summary["share_p_lt_0_05"]), 0.0506756756756756, tolerance=3 / 888)
+    ext_ci_pct = f"{float(ext_spec_summary['share_ci_includes_zero']) * 100:.1f}%"
+    checks.append(("Extended spec-curve CI-includes-zero share", "extended_spec_curve_summary.csv", ext_ci_pct, f"{ext_ci_pct} of CIs including zero" in paper))
+
+    conv = pd.read_csv(RESULTS / "convergent_validation_summary.csv")
+    conv_cap = conv.loc[(conv["outcome"] == "minister_in_source_term") & (conv["model"] == "logit") & (conv["term"] == "CAPABILITY")].iloc[0]
+    require_close("Convergent cabinet-appointment OR", float(conv_cap["odds_ratio"]), 1.0221817458170965, tolerance=0.002)
+    checks.append(("Convergent cabinet-appointment association", "convergent_validation_summary.csv", "OR = 1.022", "OR = 1.022, HC1 SE (coef) = 0.008, p = 0.005" in paper))
+
     failed_text = [label for label, _, _, present in checks if not present]
     if failed_text:
         raise AssertionError("Manuscript text missing audited claim(s): " + ", ".join(failed_text))
