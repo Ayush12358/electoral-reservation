@@ -98,6 +98,11 @@ def main():
     require_close("Committee-appointment capability OR", float(comm_cap["odds_ratio"]), 1.0188556317, tolerance=0.002)
     checks.append(("Committee-appointment convergent association (feasibility-limited)", "committee_validation_summary.csv", "OR = 1.019", "OR = 1.019, 95% CI [1.006, 1.032], p = 0.003" in paper))
 
+    comm_sens = pd.read_csv(RESULTS / "committee_validation_sensitivity_summary.csv")
+    comm_sens_cap = comm_sens.loc[(comm_sens["outcome"] == "any_member") & (comm_sens["model"] == "logit") & (comm_sens["term"] == "capability")].iloc[0]
+    require_close("Committee name-only sensitivity capability OR", float(comm_sens_cap["odds_ratio"]), 1.0156313976, tolerance=0.002)
+    checks.append(("Committee name-only sensitivity association (post-hoc)", "committee_validation_sensitivity_summary.csv", "OR = 1.016", "OR = 1.016, 95% CI [1.003, 1.028], p = 0.015" in paper))
+
     clustered = pd.read_csv(RESULTS / "clustered_se_summary.csv")
     clus_core = clustered.loc[(clustered["spec"] == "core") & (clustered["covariance"] == "cluster_PCxYEAR")].iloc[0]
     require_close("Core clustered (PCxYEAR) SE", float(clus_core["se"]), 0.4073292791, tolerance=0.002)

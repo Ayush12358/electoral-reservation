@@ -1,0 +1,1715 @@
+{
+  "post_hoc": true,
+  "pre_specified": false,
+  "analysis_type": "POST-HOC sensitivity (name-only join); NOT pre-specified",
+  "rationale": "Exact name+constituency join matched 47.7% of the 677-winner panel, below the 50% pre-set feasibility threshold, so the headline was declared feasibility-limited INFEASIBLE-AS-SPECIFIED. This post-hoc sensitivity asks whether the capability association is sensitive to dropping the constituency requirement (and the directory requirement) from the join. It does not replace the feasibility-limited headline and its p-values are not pre-specified confirmatory evidence.",
+  "does_not_replace_headline": true,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
+  "sources": [
+    {
+      "kind": "committee_members",
+      "path": "data/raw/committee_members_sansad.json",
+      "bytes": 9171413,
+      "sha256": "265ad4de4482d2b586bfcdc72578724b90995d4e760b3a2db16dc11ad9615deb",
+      "records": 12680,
+      "requests": [
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=1&size=100",
+          "page": 1,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62916,
+          "sha256": "e9beb9976095e928495b49e8ef0672b81bcad4741222cbbca9daecf35e7ffce5",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=2&size=100",
+          "page": 2,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64815,
+          "sha256": "4bbaba8bf31ccc7f43de712e8d37f10d43845b361253b5d999a3ffe38545c667",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=3&size=100",
+          "page": 3,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63799,
+          "sha256": "edeee7cee04658a6b64a81abdf7aed4f63504d9f6fce3e9c93120c5a7310ba06",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=4&size=100",
+          "page": 4,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63225,
+          "sha256": "b1a14f3da7f0d2fbbcc1299e24d911db47dbcb05d369cb086862d02896284cea",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=5&size=100",
+          "page": 5,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 65677,
+          "sha256": "495b52236585668177e7df5e164e78f59cee5593e9ff56fe12b08bc0d271f170",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=6&size=100",
+          "page": 6,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 65009,
+          "sha256": "b4c8e5b49278798cac93c5487ed6f2023994c4388c92a8f14250df4755f4e0cd",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=7&size=100",
+          "page": 7,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63572,
+          "sha256": "25b0dbdadc1600cc39ff2c92079a0cc00bbc759144934fa4dfcf90e64650ce84",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=8&size=100",
+          "page": 8,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 61906,
+          "sha256": "d6541e2e1471e2ec073dcc0153e33b687b950383bbb9a96b64ebf4fcd0bec729",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=9&size=100",
+          "page": 9,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64637,
+          "sha256": "aa17fe688dc825985ccfeb2e9330437fd2caf9df89e6d72e6eda418ee0524a2e",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=10&size=100",
+          "page": 10,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 65579,
+          "sha256": "bea50c80a16db5ad97eaf9efef07389e25ad6b7cf08d9754384d180e5b8e283e",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=11&size=100",
+          "page": 11,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63969,
+          "sha256": "304ea763afb391ec1f42750a2980329edb238e1d8be26215bbdb351cd93626bd",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=12&size=100",
+          "page": 12,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 65100,
+          "sha256": "b33c50d0e61de969c53037ce28ab5d272c3ae745d0740735b7358ccf361cd43f",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=13&size=100",
+          "page": 13,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63973,
+          "sha256": "3520d29bd3aa165b0887ab12ebb263dde89cb95884d5ab875f19c954723db9d4",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=14&size=100",
+          "page": 14,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63133,
+          "sha256": "f1714bb01dcfd0ce48cdbdbf511575340eb5c9d68434d36ed3493270f8e6e1d8",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=15&size=100",
+          "page": 15,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64352,
+          "sha256": "cb231e4f11c9d6433308e523fc1d5928157cfb8bc553898295fc87aae0deae38",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=16&size=100",
+          "page": 16,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 65538,
+          "sha256": "efb4560ddcb978d31f3e1503acde18620854b7140f27c757c68f6dc93576cce2",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=17&size=100",
+          "page": 17,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62654,
+          "sha256": "7221dc24c4096ace3f0ad97906ef76a307329f9bd515f91fafa86adf936bc666",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=18&size=100",
+          "page": 18,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64412,
+          "sha256": "781948b486c81ef6059007f2e317bae3617486056cc57f9918f9093f7e786e7d",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=19&size=100",
+          "page": 19,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62725,
+          "sha256": "d99a75aa43e2c5af634d5da941478be7ce04292acb0f2a2ac3034c1c4402afc3",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=20&size=100",
+          "page": 20,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62093,
+          "sha256": "cc9308f36d777e8bfb0ee145ecc2e5d54af24e6bab19d6bfcf6cd13035f89808",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=21&size=100",
+          "page": 21,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62787,
+          "sha256": "332dc38a2b0fae3f7611a70ded990d573f20e2e64341f558ff66aaa63830e04e",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=22&size=100",
+          "page": 22,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64447,
+          "sha256": "864584f847e6c753f4e4f5ff52dfa8f87a70adc1cfbf123a7c90914c31babe18",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=23&size=100",
+          "page": 23,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64134,
+          "sha256": "2d718aabbc246f10d15bc1704a304146170d03b415063bea87479464f3137e9e",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=24&size=100",
+          "page": 24,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62382,
+          "sha256": "a91f169bc026cd18713521d8115bbe9343db09faf7d783b3d9eb4d62116845a0",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=25&size=100",
+          "page": 25,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63415,
+          "sha256": "e68c4d43b6b0268bd4c6aa24240b8fdb40af2579714e71d25262f58bfc4d905d",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=26&size=100",
+          "page": 26,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64833,
+          "sha256": "ee5e05a26ba877785d9eb7d72ed30c72a65aae5b9b8ace224f157be0bc9ece47",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=27&size=100",
+          "page": 27,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62990,
+          "sha256": "06831463696a871e52ae150e2c1cc5eb68281e2395b09c723d652ac3c75b8049",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=28&size=100",
+          "page": 28,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62771,
+          "sha256": "92e0fe05dfb56e5997038f7ca3632a39733ca63ec5de9f8100cc23c5c39227c4",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=29&size=100",
+          "page": 29,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64271,
+          "sha256": "51707f28ffd66813de9da7b45a2c962ee6b2bf054db3161d5fbc8c51dc230973",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=30&size=100",
+          "page": 30,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63222,
+          "sha256": "40ccad854566c2a4c2df7a4985e385cb1ea3e59f64b494948cdf9a312f1878e9",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=31&size=100",
+          "page": 31,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 61451,
+          "sha256": "0b0faa7654fa89e6b468067873f9be1a0aeab2105818c221bc377fd1b70d7c66",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=32&size=100",
+          "page": 32,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 64951,
+          "sha256": "7a26188587f86591f0574ee9513901f1737d7d78294dcfb1c924b299eccdc45c",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=33&size=100",
+          "page": 33,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63891,
+          "sha256": "443f993195a09a10041fbd2e49017b4346524dbdeef266823714b388eb452890",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=34&size=100",
+          "page": 34,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62032,
+          "sha256": "67ce135db9fbf5d70b88a7e38858b94c6714b993e14256d9e2cc473be7572cd7",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=35&size=100",
+          "page": 35,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 62756,
+          "sha256": "25d8fff4e7a56528f4bcd41dda998e03c8f820de7c847d33cf9ad8a380f0a121",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=36&size=100",
+          "page": 36,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 63935,
+          "sha256": "18ac5a970442a6fdc96cd5310eba641bd79500017c672a87cc69d0c6ba5101e3",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=37&size=100",
+          "page": 37,
+          "total_pages": 38,
+          "records": 100,
+          "bytes": 66137,
+          "sha256": "bc3e1b5030a9385697179be7867703a018d5fd10bfc3ebebce8aa2077131d30c",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Member&locale=en&page=38&size=100",
+          "page": 38,
+          "total_pages": 38,
+          "records": 19,
+          "bytes": 11943,
+          "sha256": "e3eeafb05ced6697ffbcca1c25bb911985c9eb358384b6eea6d125205c60184f",
+          "total_elements": 3719
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Chairperson&locale=en&page=1&size=100",
+          "page": 1,
+          "total_pages": 3,
+          "records": 100,
+          "bytes": 62228,
+          "sha256": "09246cb270a8e16be4cf91a9366545522c853c6639c647ab85481f6b6a01451e",
+          "total_elements": 212
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Chairperson&locale=en&page=2&size=100",
+          "page": 2,
+          "total_pages": 3,
+          "records": 100,
+          "bytes": 64967,
+          "sha256": "d0515fdb790d8d89406a65284331eb65b7d48521f5e82b9d944e66af0b5d6fe1",
+          "total_elements": 212
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=15&status=Chairperson&locale=en&page=3&size=100",
+          "page": 3,
+          "total_pages": 3,
+          "records": 12,
+          "bytes": 7263,
+          "sha256": "64cbc8d9fc79e8d62bfc5761d30febfd8e03d2aec40f70bc028142e2f712a957",
+          "total_elements": 212
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=1&size=100",
+          "page": 1,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65038,
+          "sha256": "dc398eded6ece52b0257e8d407c2d905229190f3ef6d31cccd7fad1b2994ee65",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=2&size=100",
+          "page": 2,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 64045,
+          "sha256": "e3d7c2002a2ea9b13b5f4c39bbf5ef8ba95a24f94e7277d14459544bb4f5c04b",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=3&size=100",
+          "page": 3,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65937,
+          "sha256": "19af28c92a66240070401ec15c90b08c1bca50576e73c333cb1af892dad27e84",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=4&size=100",
+          "page": 4,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 67324,
+          "sha256": "a75bb11ee09766ab2bf357b9cede7dcd4fafd3da5591e73e6eb6fa3010e8853f",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=5&size=100",
+          "page": 5,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65560,
+          "sha256": "e1fe9d2f2aca50b9e91ebb291110fb274a165c1be258c4c505c5c191c4e28297",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=6&size=100",
+          "page": 6,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65825,
+          "sha256": "dc05717d230aa3aa9318ba312a5f147e6108a41e6c45b879e02240356d0fa8e5",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=7&size=100",
+          "page": 7,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65404,
+          "sha256": "a1988470ed0cd3d517e0e0a9f56e1b4c195b2393c672b18461f684d1b11c6560",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=8&size=100",
+          "page": 8,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 64577,
+          "sha256": "7189a67df9dc2ae11ef06dd03d481e2af7e7d8ddc52ab8146346acf1e797da5e",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=9&size=100",
+          "page": 9,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66414,
+          "sha256": "b1bab2b4e93363cd6b959a879adb6ef7f9e4019deece4e2a33c0900027ac7583",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=10&size=100",
+          "page": 10,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65169,
+          "sha256": "15813938d5aa6af6bda002983c653bdd014ce530b464dec05e6ebe9305f0dadd",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=11&size=100",
+          "page": 11,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 63601,
+          "sha256": "6a49d3f8cdbfc05c829cd55ed10b3dd339f022ac02ddb13aca8315449318f7a1",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=12&size=100",
+          "page": 12,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 63972,
+          "sha256": "2104fdf903fc2ab461d1041230606c5792e318e1a330eaf8b05906f4e3cc3947",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=13&size=100",
+          "page": 13,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 63740,
+          "sha256": "ff924f3ffa28e4b1b129c48fbed26344af98692cb8d321ecc6690c9062c1cb0f",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=14&size=100",
+          "page": 14,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66413,
+          "sha256": "4aab89231abde580be34d91abfd82ff237dcb5e37b0a2296304bcd0c0fd8b300",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=15&size=100",
+          "page": 15,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65444,
+          "sha256": "73d3ccfe9a62a720e613f42d464aaa08d5c6b3ab657203b6c50f516a32b0cf55",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=16&size=100",
+          "page": 16,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66287,
+          "sha256": "a14e4843ed26b9b0c4cf37bc2e7d2b34ac8343d79da7e05506e86cece1156a4a",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=17&size=100",
+          "page": 17,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 67414,
+          "sha256": "0d6357941485308f119aeea321852ea7e0c38c61c7575d47f5d5f457ca5e01ed",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=18&size=100",
+          "page": 18,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65060,
+          "sha256": "5b6f9f649c90f9dd52cc12244819268007acd3cb56cb8b80ea6de626c0755e8c",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=19&size=100",
+          "page": 19,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65448,
+          "sha256": "b98fbc84924db3cadbfaed5bc6c65a6725069540359abfbcab7cbf8cc583d3a7",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=20&size=100",
+          "page": 20,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 63113,
+          "sha256": "d83614625aefa0e1373d03b9a3dd8153f85f6ceb99ad6d4957f86e3f4ae3c943",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=21&size=100",
+          "page": 21,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66125,
+          "sha256": "32418f32e98f2da596423f28127cd32089578f8aea501854e388e15c14f5b0f8",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=22&size=100",
+          "page": 22,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 64143,
+          "sha256": "a097303737605ae431b586fe808df25033c38d4375d3ff7c948a3585295710f9",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=23&size=100",
+          "page": 23,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66437,
+          "sha256": "b74059f45cf25c83f15fefec5214b529876defb24301b8b51a88440bcbbd1c26",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=24&size=100",
+          "page": 24,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66946,
+          "sha256": "31856630203884b8aa468b0053adc8b5fef0f778dbe2d6d75e1adbd886ed5d63",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=25&size=100",
+          "page": 25,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65693,
+          "sha256": "e4df9939d8f12b059dcdf5772d85374c5f29591295c123faecf5bee0c59db1f2",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=26&size=100",
+          "page": 26,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 64932,
+          "sha256": "f6abb9f0678ef57487c78327ce20b38115f47a4dc0bbe3bf704ffdc3a10af43e",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=27&size=100",
+          "page": 27,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65925,
+          "sha256": "b7d8522c9a2fcdf5f2d3a8c478c5c7bd4b975c2a164c66b9e4b743a3e41c3cae",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=28&size=100",
+          "page": 28,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66064,
+          "sha256": "1b123f07310496e6f7d90d7390c58a996f9b70ab52f939d694572fb50bb81765",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=29&size=100",
+          "page": 29,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65665,
+          "sha256": "402cd0dcf615b83b83753e76f2d9311b574d4ecd065dc64e2878eca10cc91a17",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=30&size=100",
+          "page": 30,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 63719,
+          "sha256": "5319d424a7f628bfbf746b29d1a7e8e1d2271b286851759c89503edebb5efdd1",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=31&size=100",
+          "page": 31,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65638,
+          "sha256": "7a513df3f45628803e5961387a71c9aaece5aea167d64d259663657f3c2a2962",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=32&size=100",
+          "page": 32,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 64338,
+          "sha256": "a33f14dde9d53432acbc84c37bab609e73649bf56cd8a821ca2d16d64f066c90",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=33&size=100",
+          "page": 33,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65178,
+          "sha256": "ae012888547508264f12a8844420eb4af6ea198ef91f9dfc4845e9dfd1e2219e",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=34&size=100",
+          "page": 34,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65812,
+          "sha256": "ba602ba5afc2332284d8ddaf3b28f0fe841ea35202aced48981536cf966dd4bc",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=35&size=100",
+          "page": 35,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65860,
+          "sha256": "e3404aa14c9e79bf957cfaf26609a651cf5ddfd807e4d88234955d776bc21e7d",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=36&size=100",
+          "page": 36,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66320,
+          "sha256": "ff6cacbe3b13a0546a2b910742554369583f3405101b4764b63c17b9005b6ddd",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=37&size=100",
+          "page": 37,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65307,
+          "sha256": "2b2a5365bb875df9e48eafcc186d6230a2c1b64858d1082283ea96e558db556e",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=38&size=100",
+          "page": 38,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 66352,
+          "sha256": "08ecef8529521909a50258c00acff00af2b74eb68322da70347e67808a29225f",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=39&size=100",
+          "page": 39,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 67554,
+          "sha256": "e024ac1becea6373dca9ef9f9ab74b43352ebb528c8be1b7f0c7286becea8a1c",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=40&size=100",
+          "page": 40,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 65403,
+          "sha256": "ff074d8459df66f9025a010172eba0c8550a0c1c9da6da686b75f46a9e3310f0",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=41&size=100",
+          "page": 41,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 68382,
+          "sha256": "ecb02a2098aa7032ab9571b3c3a938d139f98bec11271c584dcd968e639c2f7c",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=42&size=100",
+          "page": 42,
+          "total_pages": 43,
+          "records": 100,
+          "bytes": 67766,
+          "sha256": "a618830ee5db56d7b5c9581995a7c37b77856d011845cc46aea631282137b249",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Member&locale=en&page=43&size=100",
+          "page": 43,
+          "total_pages": 43,
+          "records": 96,
+          "bytes": 63852,
+          "sha256": "c2a2618a3a315f87e8be7225b9db9ac82973b7560d42b0633b101ee295019587",
+          "total_elements": 4296
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Chairperson&locale=en&page=1&size=100",
+          "page": 1,
+          "total_pages": 3,
+          "records": 100,
+          "bytes": 63345,
+          "sha256": "f9239ade287f7d3d23eeef5a1e069931cd51f7950915010658c756b8514e78bf",
+          "total_elements": 214
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Chairperson&locale=en&page=2&size=100",
+          "page": 2,
+          "total_pages": 3,
+          "records": 100,
+          "bytes": 64413,
+          "sha256": "73d4d14ef875c09ed0ab99719e7bd976763b34ca5dc33ffeadabdb7560a4e01f",
+          "total_elements": 214
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=16&status=Chairperson&locale=en&page=3&size=100",
+          "page": 3,
+          "total_pages": 3,
+          "records": 14,
+          "bytes": 9963,
+          "sha256": "8390d85707d87f3a1c91f1b332f8795c7ae42494b0b9c5172459a64b982ab77f",
+          "total_elements": 214
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=1&size=100",
+          "page": 1,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64009,
+          "sha256": "9e27cd9277393b5f658908d631d6b6a611395278ea17001a55814fc8c41ca8e7",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=2&size=100",
+          "page": 2,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 62654,
+          "sha256": "f111bc05abd94acb6b0e9684b5ea2646058d318440197957010c3d90d54d041f",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=3&size=100",
+          "page": 3,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64758,
+          "sha256": "2ea2036267734ca0812f146f4b35ed3089f41f30eb3f5f82d8b2d3ce8693d8a2",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=4&size=100",
+          "page": 4,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64479,
+          "sha256": "4b74872cd8dd9f4b4dcc760a5639504011be996b1daa70da81a45f86ea6e22d2",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=5&size=100",
+          "page": 5,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65556,
+          "sha256": "bac6f0d72708cc9e13db4f95170802d61790388332263b3bdcbe975fa501bee2",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=6&size=100",
+          "page": 6,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64985,
+          "sha256": "cc5ad261060e891c7c601065aac2562df4fadf125650e4be89e42c30ba285a1d",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=7&size=100",
+          "page": 7,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64304,
+          "sha256": "80d0ae43adb71daf54ff392498b05fe49acf727f2707a0220317af077e4fd778",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=8&size=100",
+          "page": 8,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65615,
+          "sha256": "5b3ff710bea4138a1f99f6d44ee57a519de34eea87ee9705223c600a694c26cf",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=9&size=100",
+          "page": 9,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63413,
+          "sha256": "19c60450c1105c660b63742c2dd1bf3d9ff10a0c957c0125a1f4e07194abb669",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=10&size=100",
+          "page": 10,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65275,
+          "sha256": "ab06d2778d3d9c9a05855a3731522395605847f84b76b927d09c6fdef918811e",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=11&size=100",
+          "page": 11,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 62495,
+          "sha256": "89f83ea85b127effead3b588653cb9da74f8d853bea17e857d36fdaa518eb7b6",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=12&size=100",
+          "page": 12,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63778,
+          "sha256": "f62d30bd9af5883a1bd044b384788988124482ebc88e3ebb3f17d5655e06aaa8",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=13&size=100",
+          "page": 13,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64492,
+          "sha256": "64877c4a425105817fd8b3cf497db85660cfe7f9db1afc70ea47fabfb960db24",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=14&size=100",
+          "page": 14,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 66518,
+          "sha256": "ead54badce4a36b02da4c72d3b7224f313b370aaf373b976d9276f6a57afee0a",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=15&size=100",
+          "page": 15,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63562,
+          "sha256": "e3e45fddfee7e7ef8ad6a0a7fa9931b99c452a85c9fef83b234be34d6682eaab",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=16&size=100",
+          "page": 16,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63838,
+          "sha256": "1138b3ba814ed2a6f48d9fc9aad2602c815b9ff5e0e387ed8e7b7c53b3bbcaa9",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=17&size=100",
+          "page": 17,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64154,
+          "sha256": "9f948f2d2a4729d02ca350b35273f6e5d3ceb355507b86116f594772aaabd2a1",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=18&size=100",
+          "page": 18,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64892,
+          "sha256": "7305dfd94dc64a3ff625bd675473492252cb1d46a6d9e30c81941cd27bb3b0b1",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=19&size=100",
+          "page": 19,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 62580,
+          "sha256": "df8685cd399a312171a188d0c02f89e940e86a6222ab72cdda471f1f480949f7",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=20&size=100",
+          "page": 20,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64346,
+          "sha256": "b416afd23784e56baa9973cad46a205bb5636338ae12860d9d413aeb23979cbc",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=21&size=100",
+          "page": 21,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65539,
+          "sha256": "dc32bc960b7fac031a8b198b72caa56a9bf442ca4da3580f5337a143efdd2f00",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=22&size=100",
+          "page": 22,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 62833,
+          "sha256": "92242ebfbcd7afb990ade5051e9163c59f4e1669bf26d9d8522d49b85f8079d2",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=23&size=100",
+          "page": 23,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64661,
+          "sha256": "70c67509d04895fe5db1189dd9613f631316e3b957802dca2233ffabc98f1857",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=24&size=100",
+          "page": 24,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64958,
+          "sha256": "212aee8e4627cf5cdbf9529f929d58fcdde47d2e0cb0c43b0b0248faf39897a1",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=25&size=100",
+          "page": 25,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65336,
+          "sha256": "d986210bab49609dde26e185a388c737f314059f4690cbd9306ae6be5db4f287",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=26&size=100",
+          "page": 26,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65700,
+          "sha256": "b338ffc2f36605d91c930a7c662e59f6de3b304ab272df704cc462ef017f4ba5",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=27&size=100",
+          "page": 27,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64314,
+          "sha256": "6d14ca8b6552b6adcd00b85acee7acf0988ae43960411eb4b9e6d2c9b3dc134e",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=28&size=100",
+          "page": 28,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64718,
+          "sha256": "b6027613fd2ba3310cd21ac0ffb3e06055e7c04dba4de5f9d9e71cb14b717438",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=29&size=100",
+          "page": 29,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64105,
+          "sha256": "cc79383af8cd59f7ad742af0b2d07c1d47289950c3410be50d4e2c37c9201e81",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=30&size=100",
+          "page": 30,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 62852,
+          "sha256": "0c6467968cc9111c63b7a5642629be505e92ecce7ada6d1c3f96d26b9b37c84a",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=31&size=100",
+          "page": 31,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64233,
+          "sha256": "763d3538f97cd5dae3b2672caaf2bd71ebc3df2603dc56f601cf21f50dff5f66",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=32&size=100",
+          "page": 32,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 64954,
+          "sha256": "fa985332512bb6cc66bf716f58f7ff2db4999954cc243353e329de8c4b56fb71",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=33&size=100",
+          "page": 33,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 61898,
+          "sha256": "ce0fe829111c99aac10cbe5faa0db3079e010d402fc4ad1337a673a73e2f33dd",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=34&size=100",
+          "page": 34,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63071,
+          "sha256": "18ce08acd5d2044d5464ddd1e2afd53a795e891f4da6c680348ec5cd9fa95cb8",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=35&size=100",
+          "page": 35,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65929,
+          "sha256": "5b5f8d31bb273f198bf65a05eefb2407b1914396f0ed140580aed35c04d0acbd",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=36&size=100",
+          "page": 36,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 65761,
+          "sha256": "6082cf7466c54fccf5cbcd761bc65aebaa29c5397ca933170749584b7a961b84",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=37&size=100",
+          "page": 37,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 67004,
+          "sha256": "f2f91d1b4e68972165634a52d29c4d661d1d2ab570224c4c53f77ac5f628b4fa",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=38&size=100",
+          "page": 38,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63818,
+          "sha256": "ac9b957b7b3dfc7ec2bf166bda19f346c63610defd9891eb4b6ae3282be53247",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=39&size=100",
+          "page": 39,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 63906,
+          "sha256": "3c3868317614992ec67d8f107954d20657e15a7e6b9bfe58e021df33076f452a",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=40&size=100",
+          "page": 40,
+          "total_pages": 41,
+          "records": 100,
+          "bytes": 66499,
+          "sha256": "7b649b8bb5b8f14630b2c68afd10b050f075c431bd3274de56120cb37e9e10b5",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Member&locale=en&page=41&size=100",
+          "page": 41,
+          "total_pages": 41,
+          "records": 74,
+          "bytes": 48267,
+          "sha256": "0af28cf0629d09268c36385dfafe280c90af8fe119870ee7c56a8adbf86fccde",
+          "total_elements": 4074
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Chairperson&locale=en&page=1&size=100",
+          "page": 1,
+          "total_pages": 2,
+          "records": 100,
+          "bytes": 64025,
+          "sha256": "9e0fb21398ddfa2cbd3ed6cdba285d3ab366efdda156e32f970068d1c9917bbe",
+          "total_elements": 165
+        },
+        {
+          "url": "https://sansad.in/api_ls/committee/committeesMembers?loksabha=17&status=Chairperson&locale=en&page=2&size=100",
+          "page": 2,
+          "total_pages": 2,
+          "records": 65,
+          "bytes": 41403,
+          "sha256": "c736733c1d8d97ee791e87b0264db14996f0964a0e0e53b2606315401350a31d",
+          "total_elements": 165
+        }
+      ]
+    },
+    {
+      "kind": "member_directory",
+      "path": "data/raw/sansad_member_directory.json",
+      "bytes": 2238047,
+      "sha256": "aacf3cc95f5cd1ad7849e8b53645ac4b246eba256fca93a3714660744f1cf88c",
+      "records": 1689,
+      "requests": [
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=15&size=100&page=1&sitting=0&locale=en",
+          "page": 1,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 121525,
+          "sha256": "4571f6a3f44c9c9ab6123677d1e01f6b20cc7159c618c3b9f20b0901883b581b",
+          "total_elements": 557
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=15&size=100&page=2&sitting=0&locale=en",
+          "page": 2,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 122559,
+          "sha256": "d76a5e7c7059b59840cd2a39411eab276f4e112f8d8aa8418c921a3ed368df08",
+          "total_elements": 557
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=15&size=100&page=3&sitting=0&locale=en",
+          "page": 3,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 122696,
+          "sha256": "2a42f7d8b1e950426febf6ca8e3d226181fbd0ca560529f42c899f3c346c3f13",
+          "total_elements": 557
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=15&size=100&page=4&sitting=0&locale=en",
+          "page": 4,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 123211,
+          "sha256": "05c74222d37a767287517bfc610d91d2a34c280f357825a8778560820609b68f",
+          "total_elements": 557
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=15&size=100&page=5&sitting=0&locale=en",
+          "page": 5,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 121268,
+          "sha256": "c33aca3524b943bfcf1e3b08e4cf9300a008fbd7aacdf0a2cd7d456a77031ab4",
+          "total_elements": 557
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=15&size=100&page=6&sitting=0&locale=en",
+          "page": 6,
+          "total_pages": 6,
+          "records": 57,
+          "bytes": 69973,
+          "sha256": "a130527ffc341416015b45f9a5c4cf5f8dc9d1932a5323016011bd2eeb8c019c",
+          "total_elements": 557
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=16&size=100&page=1&sitting=0&locale=en",
+          "page": 1,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 123922,
+          "sha256": "ae6d19619dd4b6ad5571a0737f0a47fac1cf8ad8b7b033117e12d4acfc2cb6e4",
+          "total_elements": 573
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=16&size=100&page=2&sitting=0&locale=en",
+          "page": 2,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 123192,
+          "sha256": "6ec54aac0a50edb85727e7589582a2301163e88e37afa57e05ce8194299b739f",
+          "total_elements": 573
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=16&size=100&page=3&sitting=0&locale=en",
+          "page": 3,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 124531,
+          "sha256": "8d9bfb6e57599c6fd3da8e3536344855e222039da60898631c99c36d72c762aa",
+          "total_elements": 573
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=16&size=100&page=4&sitting=0&locale=en",
+          "page": 4,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 124243,
+          "sha256": "511f1f849658bee51d55570152cf7fe90ae52992248bb1247584f6c4fdaf2bb6",
+          "total_elements": 573
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=16&size=100&page=5&sitting=0&locale=en",
+          "page": 5,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 122393,
+          "sha256": "7fd9df9647d4f0aeb572b59d02e9c29ebc487f3dbd689b2081173357ab69bb07",
+          "total_elements": 573
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=16&size=100&page=6&sitting=0&locale=en",
+          "page": 6,
+          "total_pages": 6,
+          "records": 73,
+          "bytes": 89310,
+          "sha256": "a76183e39786ff100bee858f9e901f2981867766fe2a6ff5cf4f358efb4cd971",
+          "total_elements": 573
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=17&size=100&page=1&sitting=0&locale=en",
+          "page": 1,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 124447,
+          "sha256": "996a7c5fc65f947cdecdf31fb4cf9b3b6fb01fbc62395a2f6c6904f616e514ce",
+          "total_elements": 559
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=17&size=100&page=2&sitting=0&locale=en",
+          "page": 2,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 122474,
+          "sha256": "2c81607871ca33364dbf6100c60e6b88191ce3c848a3375d2d96078f0728a39e",
+          "total_elements": 559
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=17&size=100&page=3&sitting=0&locale=en",
+          "page": 3,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 124072,
+          "sha256": "f274936489c0f3c319aa40fb7d82560bf876bfcf1fddb19f3f2e91241e58ad1d",
+          "total_elements": 559
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=17&size=100&page=4&sitting=0&locale=en",
+          "page": 4,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 125369,
+          "sha256": "4be2b05ab72de0873b415befc3ab1ca681537fad4d63981a74dc2b1e7e3c49c1",
+          "total_elements": 559
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=17&size=100&page=5&sitting=0&locale=en",
+          "page": 5,
+          "total_pages": 6,
+          "records": 100,
+          "bytes": 123639,
+          "sha256": "fb10d4766b227077b8b8eb111e79e07d85321ee5f1a4e7001584cb3fce0652b7",
+          "total_elements": 559
+        },
+        {
+          "url": "https://sansad.in/api_ls/member?loksabha=17&size=100&page=6&sitting=0&locale=en",
+          "page": 6,
+          "total_pages": 6,
+          "records": 59,
+          "bytes": 72929,
+          "sha256": "6fc60866ae9952239a707889f2d6ea0bd2554670453520181e5ac70cf94105e0",
+          "total_elements": 559
+        }
+      ]
+    },
+    {
+      "kind": "validation_dataset",
+      "path": "experiments/results/tcpd_future_performance_validation_dataset.csv",
+      "bytes": 158938,
+      "sha256": "171e9a60d4bcd51e76e64c77816b4bd6fb2c8aa7327bc92149ec198692358e2f",
+      "rows": 2572
+    },
+    {
+      "kind": "tcpd_ge",
+      "path": "data/TCPD_GE_All_States_2026-7-26.csv.gz",
+      "bytes": 3279603,
+      "sha256": "0cd0c701d9a229b6c638e90db49be40463dc532957433e770942942087e2039d",
+      "ge_rows_terms": 25542,
+      "ge_winner_rows_terms": 1637
+    }
+  ],
+  "definitions": {
+    "join_rule_nameonly": "roster person-term (LS15:2009, LS16:2014; name_k non-blank) joined to GE winners on sansad_name_key == GE NAME_K within same election year only; no constituency, party or directory requirement",
+    "ambiguity_rule": "roster-side: name_key matching >1 distinct GE winner in term (distinct by TCPD pid if present/non-blank else constituency) = ambiguous, EXCLUDED from headline sensitivity, no first-match picked; winner-side: GE winner matched by >1 distinct roster person-term likewise excluded and counted",
+    "caveat_unmatched_winners_coded_zero": "Unmatched winners coded 0 memberships: validation winners with no headline name-only match (including ambiguous and winner-side-multi-roster exclusions) are coded any_member=0, n_committees=0, chairperson=0, so non-matching is indistinguishable from genuinely holding no committee membership in the source term. This coding is inherited from the original exact-join analysis.",
+    "frame": "677 validation winners elected 2009+2014 (GE Position==1 on pid+Year) from tcpd_future_performance_validation_dataset.csv",
+    "models": "committee_validation.fit_models: Logit HC1 any_member ~ capability + female + year FE; OLS HC1 n_committees same; Logit chairperson same if events>=20 else counts only",
+    "female_stratified": "female-only any_member logit (capability + year FE, HC1) run in manifest only if female events>=20",
+    "inherited_caveats": "Inherited from committee_validation.py and shared with the exact-join headline: frame dedup keeps the first validation row per (pid, Year), although a small number of pid-years have multiple rows with differing CAPABILITY values; and roster person-terms are collapsed by (term, memberId) in build_roster, although memberId is not house-unique in the source API, so a small number of person-terms merge different parliamentarians with committee counts following the first-record name. Direction is under-ascertainment (false negatives), not inflation of matches."
+  },
+  "nameonly_roster_matching": {
+    "terms": {
+      "15": 2009,
+      "16": 2014
+    },
+    "eligible_roster_person_terms_name_nonblank": 1585,
+    "eligible_roster_by_term": {
+      "15": 799,
+      "16": 786
+    },
+    "roster_unmatched_to_ge_winners_nameonly": 1006,
+    "roster_ambiguous_gt1_distinct_ge_winner": 2,
+    "ambiguous_candidate_pid_years": [
+      "AEBR45938:2014",
+      "AEUP118046:2014"
+    ],
+    "n_ambiguous_candidate_pid_years": 2,
+    "ambiguous_detail": [
+      {
+        "name_key": "BHOLA SINGH",
+        "year": 2014,
+        "ls_term": 16,
+        "memberId": "4475",
+        "member_name_sansad": "Singh, Dr. Bhola",
+        "n_distinct_ge_winners": 2,
+        "candidate_winner_ids": [
+          "AEBR45938",
+          "AEUP118046"
+        ],
+        "candidate_constituencies": [
+          "BEGUSARAI",
+          "BULANDSHAHR"
+        ]
+      },
+      {
+        "name_key": "BHOLA SINGH",
+        "year": 2014,
+        "ls_term": 16,
+        "memberId": "4605",
+        "member_name_sansad": "Singh, Shri Bhola",
+        "n_distinct_ge_winners": 2,
+        "candidate_winner_ids": [
+          "AEBR45938",
+          "AEUP118046"
+        ],
+        "candidate_constituencies": [
+          "BEGUSARAI",
+          "BULANDSHAHR"
+        ]
+      }
+    ],
+    "candidate_matches_before_winner_side_exclusion": 577,
+    "winner_side_multi_roster_winners_excluded": 2,
+    "winner_side_multi_roster_pid_years": [
+      "GEKL5721:2014",
+      "GEUP11522:2014"
+    ],
+    "headline_matched_roster_to_ge_pairs": 573,
+    "headline_matched_blank_pid_rows_dropped": 0,
+    "directory_matched_among_headline_matches": 569
+  },
+  "exact_roster_matching": {
+    "roster_person_terms_without_directory": 908,
+    "roster_person_terms_directory_but_no_name_or_const_key": 0,
+    "roster_person_terms_unmatched_to_ge_winners": 658,
+    "roster_person_terms_ambiguous_dropped": 0,
+    "roster_person_terms_party_tiebreak_rescued": 0,
+    "roster_matched_person_terms": 799,
+    "ambiguous_candidate_pid_years": [],
+    "n_ambiguous_candidate_pid_years": 0
+  },
+  "roster_stats_full_terms_built": {
+    "committee_records_by_house_term": {
+      "15": {
+        "Lok Sabha": 12,
+        "Lok sabha": 2900,
+        "Rajya Sabha": 1019
+      },
+      "16": {
+        "Lok sabha": 3280,
+        "Rajya Sabha": 1230
+      },
+      "17": {
+        "Lok sabha": 3072,
+        "Rajya Sabha": 1167
+      }
+    },
+    "committee_records_total": 12680,
+    "roster_person_terms_total": 2365,
+    "roster_directory_matched_person_terms": 1457,
+    "directory_duplicate_mpsno_rows_dropped": 0,
+    "directory_coverage_by_term": {
+      "15": {
+        "directory_records": 557,
+        "directory_unique_mpsno": 557,
+        "roster_person_terms": 799,
+        "roster_records": 3931,
+        "roster_directory_matched_person_terms": 506,
+        "roster_directory_match_rate": 0.6332916145181476
+      },
+      "16": {
+        "directory_records": 573,
+        "directory_unique_mpsno": 573,
+        "roster_person_terms": 786,
+        "roster_records": 4510,
+        "roster_directory_matched_person_terms": 487,
+        "roster_directory_match_rate": 0.6195928753180662
+      },
+      "17": {
+        "directory_records": 559,
+        "directory_unique_mpsno": 559,
+        "roster_person_terms": 780,
+        "roster_records": 4239,
+        "roster_directory_matched_person_terms": 464,
+        "roster_directory_match_rate": 0.5948717948717949
+      }
+    }
+  },
+  "match_rates": {
+    "frame_n": 677,
+    "nameonly": {
+      "matched": 355,
+      "n": 677,
+      "rate_overall": 0.5243722304283605,
+      "rate_female": 0.5,
+      "n_female": 86,
+      "matched_female": 43,
+      "rate_male": 0.5279187817258884,
+      "n_male": 591,
+      "matched_male": 312,
+      "by_year": {
+        "2009": {
+          "matched": 205,
+          "n": 371,
+          "rate": 0.5525606469002695
+        },
+        "2014": {
+          "matched": 150,
+          "n": 306,
+          "rate": 0.49019607843137253
+        }
+      }
+    },
+    "exact": {
+      "matched": 323,
+      "n": 677,
+      "rate_overall": 0.4771048744460857,
+      "rate_female": 0.4418604651162791,
+      "n_female": 86,
+      "matched_female": 38,
+      "rate_male": 0.48223350253807107,
+      "n_male": 591,
+      "matched_male": 285,
+      "by_year": {
+        "2009": {
+          "matched": 186,
+          "n": 371,
+          "rate": 0.5013477088948787
+        },
+        "2014": {
+          "matched": 137,
+          "n": 306,
+          "rate": 0.4477124183006536
+        }
+      }
+    },
+    "nameonly_ambiguous_candidate_winners_in_frame": 1,
+    "nameonly_multi_roster_candidate_winners_in_frame": 1,
+    "nameonly_any_member_events": 355,
+    "nameonly_chairperson_events": 56,
+    "exact_any_member_events": 323,
+    "exact_chairperson_events": 51
+  },
+  "sanity_replication_exact_join": {
+    "exact_refit_any_member_capability": {
+      "coef": 0.01868006772396528,
+      "se": 0.0063094453661289174,
+      "p_value": 0.0030698927829893277,
+      "coef_ci_lo": 0.006313781946385783,
+      "coef_ci_hi": 0.03104635350154478,
+      "odds_ratio": 1.0188556316673263,
+      "or_ci_lo": 1.0063337558825178,
+      "or_ci_hi": 1.031533317959587
+    },
+    "exact_refit_n": 677,
+    "exact_refit_events": 323,
+    "exact_match_rate": {
+      "matched": 323,
+      "n": 677,
+      "rate_overall": 0.4771048744460857,
+      "rate_female": 0.4418604651162791,
+      "n_female": 86,
+      "matched_female": 38,
+      "rate_male": 0.48223350253807107,
+      "n_male": 591,
+      "matched_male": 285,
+      "by_year": {
+        "2009": {
+          "matched": 186,
+          "n": 371,
+          "rate": 0.5013477088948787
+        },
+        "2014": {
+          "matched": 137,
+          "n": 306,
+          "rate": 0.4477124183006536
+        }
+      }
+    },
+    "original_any_member_capability": {
+      "coef": 0.0186800677239652,
+      "se": 0.0063094453661289,
+      "p_value": 0.0030698927829893,
+      "odds_ratio": 1.0188556316673263,
+      "or_ci_lo": 1.0063337558825178,
+      "or_ci_hi": 1.031533317959587,
+      "n": 677,
+      "events": 323
+    },
+    "abs_diff_coef": 8.326672684688674e-17,
+    "abs_diff_odds_ratio": 0.0,
+    "abs_diff_p": 2.7755575615628914e-17,
+    "replicates_headline_OR_1.019": true,
+    "verdict": "MATCH"
+  },
+  "headline_nameonly_models": {
+    "any_member": {
+      "n": 677,
+      "events_gt0": 355,
+      "female_events": 43,
+      "model_run": true,
+      "capability": {
+        "coef": 0.015510485651234421,
+        "se": 0.0063547874983152395,
+        "p_value": 0.014656554179913047,
+        "coef_ci_lo": 0.0030553309268864914,
+        "coef_ci_hi": 0.02796564037558235,
+        "odds_ratio": 1.0156313975590947,
+        "or_ci_lo": 1.0030600032076658,
+        "or_ci_hi": 1.0283603497390024
+      },
+      "female": {
+        "coef": -0.11095412676659565,
+        "se": 0.23219100707091628,
+        "p_value": 0.6327519002946667,
+        "coef_ci_lo": -0.566040141749337,
+        "coef_ci_hi": 0.3441318882161457,
+        "odds_ratio": 0.8949798036047913,
+        "or_ci_lo": 0.5677692789866284,
+        "or_ci_hi": 1.4107646864763443
+      }
+    },
+    "n_committees": {
+      "n": 677,
+      "events_gt0": 355,
+      "female_events": 132,
+      "model_run": true,
+      "capability": {
+        "coef": 0.008635265043195978,
+        "se": 0.00578579209529871,
+        "p_value": 0.1355694601002332,
+        "coef_ci_lo": -0.0027046791750740626,
+        "coef_ci_hi": 0.019975209261466016,
+        "odds_ratio": null,
+        "or_ci_lo": null,
+        "or_ci_hi": null
+      },
+      "female": {
+        "coef": 0.06306203011341568,
+        "se": 0.22296812682441608,
+        "p_value": 0.7773073115707116,
+        "coef_ci_lo": -0.3739474716098742,
+        "coef_ci_hi": 0.5000715318367055,
+        "odds_ratio": null,
+        "or_ci_lo": null,
+        "or_ci_hi": null
+      }
+    },
+    "chairperson": {
+      "n": 677,
+      "events_gt0": 56,
+      "female_events": 9,
+      "model_run": true,
+      "capability": {
+        "coef": -0.013054065463590786,
+        "se": 0.010900041875277343,
+        "p_value": 0.2310665116892081,
+        "coef_ci_lo": -0.03441775513762687,
+        "coef_ci_hi": 0.008309624210445296,
+        "odds_ratio": 0.9870307693015588,
+        "or_ci_lo": 0.9661677987565347,
+        "or_ci_hi": 1.0083442449664208
+      },
+      "female": {
+        "coef": 0.3114076350489016,
+        "se": 0.3850834643462331,
+        "p_value": 0.4187017166800452,
+        "coef_ci_lo": -0.4433420920649988,
+        "coef_ci_hi": 1.066157362162802,
+        "odds_ratio": 1.3653456705134992,
+        "or_ci_lo": 0.641887584875022,
+        "or_ci_hi": 2.9041982489082065
+      }
+    }
+  },
+  "female_stratified_any_member": {
+    "n_female": 86,
+    "any_member_events_female": 43,
+    "events_sufficient_ge20": true,
+    "capability": {
+      "coef": 0.013996747770993967,
+      "se": 0.016813163196872007,
+      "p_value": 0.40513384519811735,
+      "coef_ci_lo": -0.018956446821000082,
+      "coef_ci_hi": 0.046949942362988016,
+      "odds_ratio": 1.0140951608634323,
+      "or_ci_lo": 0.9812220966538038,
+      "or_ci_hi": 1.0480695438817338
+    }
+  }
+}

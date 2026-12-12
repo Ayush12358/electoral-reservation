@@ -42,6 +42,7 @@ if [[ "$RUN_EXTENDED" == "1" ]]; then
   "$PYTHON_BIN" experiments/tcpd_future_performance_validation.py
   "$PYTHON_BIN" experiments/convergent_validation.py
   "$PYTHON_BIN" experiments/committee_validation.py
+  "$PYTHON_BIN" experiments/committee_validation_sensitivity.py
   "$PYTHON_BIN" experiments/cabinet_rank_validation.py
   "$PYTHON_BIN" experiments/exit_test_sensitivity.py
   "$PYTHON_BIN" experiments/exit_test_breadth_benchmark.py

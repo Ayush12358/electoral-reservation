@@ -1,0 +1,678 @@
+pid,year,ls_term,female,capability,committee_matched,any_member,n_committees,chairperson,matched_member_id,member_name_sansad,candidate_ge,constituency_sansad,party_ge,n_committee_records,directory_matched_roster,nameonly_ambiguous_candidate,nameonly_multi_roster_candidate,exact_matched,n_distinct_ge_winners_same_name_term
+GEAN42196,2009,15,0,8.259999999999998,True,1,3,0,371,"Ray, Shri Bishnu Pada",SHRI. BISHNU PADA RAY,Andaman and Nicobar Islands,BJP,6,True,False,False,False,1
+AEAP12570,2009,15,0,-1.93,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818298,2009,15,1,-11.75,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAP818419,2009,15,0,-7.211176470588235,True,1,2,0,4341,"Reddy, Shri Komatireddy Raj Gopal",KOMATIREDDY RAJ GOPAL REDDY,Bhongir,INC,5,True,False,False,True,1
+GEAP818264,2009,15,0,-13.131176470588237,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818700,2009,15,0,-10.25,True,1,3,0,4531,"Sivaprasad, Dr. Naramalli",NARAMALLI SIVAPRASAD,Chittoor,TDP,5,True,False,False,True,1
+GEAP818294,2009,15,0,-18.090000000000003,True,1,6,0,3763,"Rao, Shri Rayapati Sambasiva",RAYAPATI SAMBASIVA RAO,Narasaraopet,INC,9,True,False,False,False,1
+AEAP11944,2009,15,0,-5.689999999999998,True,1,3,0,4529,"Nimmala, Shri Kristappa",KRISTAPPA NIMMALA,Hindupur,TDP,4,True,False,False,True,1
+AEAP15616,2009,15,0,3.75,True,1,2,0,4091,"Owaisi, Shri Asaduddin",ASADUDDIN OWAISI,Hyderabad,AIMIM,4,True,False,False,True,1
+AEAP818418,2009,15,0,-19.77117647058824,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAP818420,2009,15,0,5.399999999999999,True,1,6,0,4323,"Rao, Shri Nama Nageswara",NAMA NAGESWARA RAO,Khammam,TDP,10,True,False,False,True,1
+AEAP12036,2009,15,0,-9.03,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818573,2009,15,0,-5.400000000000006,True,1,4,0,4527,"Rao, Shri Konakalla Narayana",KONAKALLA NARAYANA RAO,Machilipatnam,TDP,5,True,False,False,True,1
+GEAP818466,2009,15,0,-12.321176470588236,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAP81490,2009,15,0,26.840000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP568,2009,15,0,-19.70117647058824,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818325,2009,15,0,-10.68117647058824,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818342,2009,15,0,-6.131176470588237,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAP13490,2009,15,0,-12.61117647058824,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP292,2009,15,0,-23.18,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818322,2009,15,0,-11.79,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818380,2009,15,0,-17.211176470588235,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818364,2009,15,0,-10.910000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP380,2009,15,0,-12.54117647058824,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818345,2009,15,1,-3.3999999999999986,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818262,2009,15,0,-11.551176470588238,True,1,4,1,3001,"Chinta Mohan, Dr.",CHINTA MOHAN,Tirupati,INC,6,True,False,False,True,1
+GEAP818373,2009,15,1,-11.551176470588238,True,1,5,1,4218,"Botcha , Dr. (Smt.) Jhansi Lakshmi",JHANSI LAKSHMI BOTCHA,Vizianagaram,INC,10,True,False,False,True,1
+GEAP818456,2009,15,0,-13.43117647058824,True,1,3,0,4320,"Siricilla, Shri Rajaiah",RAJAIAH SIRICILLA,Warangal,INC,4,True,False,False,True,1
+AEAP10288,2009,15,0,-13.01117647058824,True,1,2,1,4523,"Shetkar, Shri Suresh Kumar",SURESH KUMAR SHETKAR,Zahirabad,INC,7,True,False,False,True,1
+GEAR79975,2009,15,0,30.230000000000004,True,1,2,0,4367,"Ering, Shri Ninong",NINONG ERING,Arunachal East,INC,2,True,False,False,True,1
+GEAR81301,2009,15,0,25.69,True,1,4,0,4366,"Takam Sanjoy, Shri",TAKAM SANJOY,Arunachal West,INC,9,True,False,False,True,1
+GEAP84290,2009,15,0,9.790000000000004,True,1,5,0,2084,"Engti, Shri Biren Singh",BIREN SINGH ENGTI,Autonomous District,INC,14,True,False,False,True,1
+GEAS23863,2009,15,0,0.75,True,1,2,0,4572,"Hussain, Shri Ismail",ISMAIL HUSSAIN,Barpeta,INC,5,True,False,False,True,1
+GEAS42894,2009,15,0,20.85,True,1,5,0,139,"Ghatowar, Shri Paban Singh",PABAN SINGH GHATOWAR,Dibrugarh,INC,9,True,False,False,True,1
+GEAS69952,2009,15,1,11.61,True,1,2,0,69,"Chakravarty, Smt. Bijoya",BIJOYA CHAKRAVARTY,Guwahati,BJP,5,True,False,False,False,1
+AEAS196704,2009,15,0,13.920000000000002,True,1,4,1,149,"Handique, Shri Bijoy Krishna",BIJOY KRISHNA HANDIQUE,Jorhat,INC,8,True,False,False,True,1
+GEAS74753,2009,15,0,-9.920000000000002,True,1,3,0,4029,"Suklabaidya, Shri Lalit  Mohan",LALIT MOHAN SUKLABAIDYA,Karimganj,INC,6,True,False,False,True,1
+GEAS64720,2009,15,1,4.6399999999999935,True,1,3,0,274,"Narah, Smt. Ranee",RANEE NARAH,Lakhimpur,INC,5,True,False,False,True,1
+AEAS194161,2009,15,0,-9.590000000000003,True,1,4,0,4437,"Deka, Shri Ramen",RAMEN DEKA,Mangaldoi,BJP,7,True,False,False,True,1
+GEAS64700,2009,15,0,-5.490000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAS195471,2009,15,0,-1.6099999999999994,True,1,3,0,3568,"Purkayastha, Shri Kabindra",KABINDRA PURKAYASTHA,Silchar,BJP,6,True,False,False,True,1
+GEAS912,2009,15,0,11.3,True,1,1,0,4438,"Toppo, Shri Joseph",JOSEPH TOPPO,Tezpur,AGP,1,True,False,False,True,1
+GEBR73703,2009,15,0,5.5,True,1,2,0,4459,"Singh, Shri Pradeep Kumar",PRADEEP KUMAR SINGH,Araria,BJP,4,True,False,False,True,1
+GEBR1989,2009,15,1,19.500000000000004,True,1,3,0,4234,"Singh, Smt. Meena",MEENA SINGH,Arrah,JD(U),4,True,False,False,True,1
+GEBR52497,2009,15,0,6.649999999999999,True,1,2,0,3928,"Singh, Shri Sushil Kumar",SUSHIL KUMAR SINGH,Aurangabad,JD(U),5,True,False,False,True,1
+GEBR80195,2009,15,0,-9.28,True,1,7,0,152,"Hussain, Shri Syed Shahnawaz",SYED SHAHNAWAZ HUSSAIN,Bhagalpur,BJP,15,True,False,False,True,1
+GEBR2029,2009,15,0,0.7100000000000009,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR70138,2009,15,0,6.579999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR79654,2009,15,0,2.68,True,1,1,0,4474,"Manjhi, Shri Hari",HARI MANJHI,Gaya,BJP,5,True,False,False,True,1
+GEBR23555,2009,15,0,13.459999999999996,True,1,9,0,3489,"Das, Shri Ram Sundar",RAM SUNDAR DAS,Hajipur,JD(U),14,True,False,False,True,1
+GEBR1212,2009,15,0,-0.4699999999999988,True,1,2,0,4457,"Mandal, Shri  Mangani Lal",MANGANI LAL MANDAL,Jhanjharpur,JD(U),5,True,False,False,True,1
+GEBR2057,2009,15,0,-2.2323999999999984,True,1,3,0,4472,"Singh, Shri Mahabali",MAHABALI SINGH,Karakat,JD(U),7,True,False,False,True,1
+GEBR42291,2009,15,0,-3.780000000000001,True,1,1,0,90,"Choudhary, Shri Nikhil Kumar",NIKHIL KUMAR CHOUDHARY,Katihar,BJP,3,True,False,False,True,1
+GEBR42356,2009,15,0,-0.1328571428571429,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR53005,2009,15,0,4.949999999999996,True,1,1,0,527,"Yadav, Shri Dinesh Chandra",DINESH CHANDRA YADAV,Madhepura,JD(U),1,True,False,False,False,1
+GEBR1302,2009,15,0,-8.357500000000002,True,1,1,0,4460,"Haque, Shri Mohammad Asrarul",MOHAMMAD ASRARUL HAQUE,Kishanganj,INC,1,True,False,False,True,1
+GEBR42656,2009,15,0,15.800000000000004,True,1,3,1,532,"Yadav, Shri Sharad",SHARAD YADAV,Madhepura,JD(U),6,True,False,False,True,1
+GEBR23593,2009,15,0,-5.199999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR74109,2009,15,0,21.1376,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR1861,2009,15,0,0.0,True,1,3,0,4467,"Kumar, Shri Kaushalendra",KAUSHALENDRA KUMAR,Nalanda,JD(U),6,True,False,False,True,1
+AEBR45938,2009,15,0,-20.51,True,1,3,0,4475,"Singh, Dr. Bhola",BHOLA SINGH,Begusarai,BJP,8,True,False,False,False,1
+GEBR80762,2009,15,0,2.1581250000000054,True,1,3,0,4455,"Jaiswal, Dr. Sanjay",DR. SANJAY JAISWAL,Paschim Champaran,BJP,4,True,False,False,True,1
+GEBR1953,2009,15,0,6.497599999999999,True,1,4,1,4469,"Yadav,  Prof. Ranjan Prasad",RANJAN PRASAD YADAV,Pataliputra,JD(U),7,True,False,False,True,1
+GEBR1901,2009,15,0,20.898125,True,1,1,0,4468,"Sinha, Shri Shatrughan",SHATRUGHAN SINHA,Asansol,BJP,1,True,False,False,False,1
+GEBR65524,2009,15,0,15.098125000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR22819,2009,15,0,5.338125000000005,True,1,3,0,451,"Singh, Shri Radha Mohan",RADHA MOHAN SINGH,Purvi Champaran,BJP,8,True,False,False,True,1
+GEBR80352,2009,15,0,8.439999999999998,True,1,4,0,4465,"Hazari, Shri Maheshwar",MAHESHWAR HAZARI,Samastipur,JD(U),6,True,False,False,True,1
+GEBR36696,2009,15,1,-27.669999999999995,True,1,5,1,3066,"Kumar, Smt. Meira",MEIRA KUMAR,Sasaram,INC,10,True,False,False,True,1
+GEBR64555,2009,15,1,6.379999999999996,True,1,3,0,3901,"Rama Devi, Smt.",RAMA DEVI,Sheohar,BJP,9,True,False,False,True,1
+GEBR1172,2009,15,0,7.329999999999998,True,1,3,0,4456,"Roy, Dr. Arjun",ARJUN ROY,Sitamarhi,JD(U),8,True,False,False,True,1
+GEBR74914,2009,15,0,35.92333333333333,True,1,6,0,4462,"Yadav, Shri Om Prakash",OM PRAKASH YADAV,Siwan,IND,10,True,False,False,True,1
+GEBR1639,2009,15,1,-4.442399999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR100074,2009,15,0,-2.75,True,1,3,0,430,"Singh, Dr. Raghuvansh Prasad",RAGHUVANSH PRASAD SINGH,Vaishali,RJD,4,True,False,False,True,1
+GEBR1056,2009,15,0,10.037599999999998,True,1,4,1,4454,"Mahto, Shri Baidyanath Prasad",BAIDYANATH PRASAD MAHTO,Valmiki Nagar,JD(U),10,True,False,False,True,1
+GECH46335,2009,15,0,-5.190000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+AECG367,2009,15,1,-18.97,False,0,0,0,,,,,,0,False,False,False,False,1
+GECG2231,2009,15,1,-6.906363636363636,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMP7188,2009,15,0,2.561818181818189,True,1,3,0,222,"Mahant, Dr. Charan Das",CHARAN DAS MAHANT,Korba,INC,3,True,False,False,True,1
+GECG2462,2009,15,0,9.43,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMP19631,2009,15,0,-3.3100000000000023,True,1,1,0,389,"Sai, Shri Vishnu Deo",VISHNU DEO SAI,Raigarh,BJP,1,True,False,False,True,1
+AEMP7232,2009,15,0,-5.350000000000001,True,1,5,0,33,"Bais, Shri Ramesh",RAMESH BAIS,Raipur,BJP,14,True,False,False,True,1
+GECG8400,2009,15,0,5.470000000000006,True,1,1,0,4359,"Yadav, Shri Madhusudan",MADHUSUDAN YADAV,Rajnandgaon,BJP,2,True,False,False,True,1
+GEDN2532,2009,15,0,30.87,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDD2557,2009,15,0,17.069999999999993,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL74460,2009,15,0,-11.5,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL74454,2009,15,0,4.189999999999998,True,1,4,0,4076,"Dikshit, Shri Sandeep",SANDEEP DIKSHIT,East Delhi,INC,10,True,False,False,True,1
+GEDL74378,2009,15,0,7.550000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL30545,2009,15,0,3.5157142857142816,True,1,3,1,2963,"Agarwal, Shri Jai Prakash",JAI PRAKASH AGARWAL,North East Delhi,INC,7,True,False,False,True,1
+GEDL43606,2009,15,1,1.3257142857142838,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL81040,2009,15,0,2.3600000000000065,True,1,1,0,4336,"Kumar, Shri Ramesh",RAMESH KUMAR,South Delhi,INC,4,True,False,False,True,1
+GEDL80773,2009,15,0,-1.1942857142857193,True,1,1,0,4335,"Mishra, Shri Mahabal",MAHABAL MISHRA,West Delhi,INC,2,True,False,False,True,1
+GEGA43669,2009,15,0,-0.4350000000000094,True,1,3,0,273,"Naik, Shri Shripad Yesso",SHRIPAD YESSO NAIK,North Goa,BJP,9,True,False,False,True,1
+GEGJ2824,2009,15,0,7.416538461538465,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3029,2009,15,0,1.25,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ8806,2009,15,0,-0.4799999999999969,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ11352,2009,15,0,2.2331999999999965,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ4779,2009,15,0,-5.693461538461534,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ63746,2009,15,0,8.350000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ75707,2009,15,1,1.2631999999999977,True,1,3,0,4255,"Taviad, Dr. (Smt.) Prabha Kishor",DR. PRABHA KISHOR TAVIAD,Dahod,INC,5,True,False,False,True,1
+GEDL35837,2009,15,0,-6.149999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ9523,2009,15,0,0.1599999999999966,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ53905,2009,15,0,1.4931999999999943,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ2698,2009,15,1,1.116538461538468,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3274,2009,15,0,8.696538461538466,True,1,2,0,4452,"Patil, Shri C. R.",C. R. PATIL,Navsari,BJP,4,True,False,False,True,1
+AEGJ12357,2009,15,0,-0.6934615384615341,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ5155,2009,15,0,4.32,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ101142,2009,15,0,1.7132000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3253,2009,15,1,-4.239999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ37222,2009,15,0,1.4399999999999975,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ75757,2009,15,0,0.5731999999999999,True,1,3,0,4040,"Patel, Shri Kishanbhai Vestabhai",KISHANBHAI VESTABHAI PATEL,Valsad,INC,4,True,False,False,True,1
+GEHR3627,2009,15,1,-7.214999999999996,True,1,5,0,4254,"Choudhry, Smt. Shruti",SHRUTI CHOUDHRY,Bhiwani-Mahendragarh,INC,10,True,False,False,True,1
+GEHR44130,2009,15,0,-1.0399999999999991,True,1,2,0,52,"Bhadana, Shri Avtar Singh",AVTAR SINGH BHADANA,Faridabad,INC,4,True,False,False,True,1
+GEHR54154,2009,15,0,-1.3800000000000026,True,1,2,0,3785,"Sharma, Dr. Arvind Kumar",ARVIND KUMAR SHARMA,Rohtak,INC,3,True,False,False,False,1
+GEHR75778,2009,15,0,2.8200000000000003,True,1,2,0,4041,"Jindal, Shri Naveen",NAVEEN JINDAL,Kurukshetra,INC,3,True,False,False,True,1
+GEHR82252,2009,15,0,21.010000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEHR3396,2009,15,0,0.8400000000000034,True,1,5,0,4289,"Tanwar, Shri Ashok",ASHOK TANWAR,Sirsa,INC,8,True,False,False,True,1
+GEHP82354,2009,15,0,25.85,True,1,2,0,4249,"Thakur, Shri Anurag Singh",ANURAG SINGH THAKUR,Hamirpur,BJP,3,True,False,False,True,1
+GEHP3841,2009,15,0,6.445,True,1,3,0,4298,"Kashyap, Shri Virender",VIRENDER KASHYAP,Shimla,BJP,7,True,False,False,True,1
+AEJK104412,2009,15,0,22.9,True,1,3,0,4334,"Beg, (Dr.) Mirza  Mehboob",MIRZA MEHBOOB BEG,Anantnag,JKN,4,True,False,False,True,1
+AEJK102358,2009,15,0,7.8799999999999955,False,0,0,0,,,,,,0,False,False,False,False,1
+GEJK73183,2009,15,0,6.390000000000001,True,1,3,0,4047,"Sharma, Shri Madan Lal",MADAN LAL SHARMA,Jammu,INC,5,True,False,False,True,1
+GEJK31038,2009,15,0,1.7000000000000028,False,0,0,0,,,,,,0,False,False,False,False,1
+AEBR24517,2009,15,0,6.950000000000003,True,1,1,0,4326,"Singh, Shri Pashupati Nath",PASHUPATI NATH SINGH,Dhanbad,BJP,5,True,False,False,True,1
+GEBR26342,2009,15,0,-20.8,True,1,1,0,2917,"Soren, Shri Shibu",SHIBU SOREN,Dumka,JMM,2,True,False,False,True,1
+GEBR100073,2009,15,0,9.640000000000004,True,1,2,0,285,"Pandey, Shri Ravindra Kumar",RAVINDRA KUMAR PANDEY,Giridih,BJP,7,True,False,False,True,1
+GEJH4075,2009,15,0,-17.899999999999995,True,1,1,0,4324,"Dubey, Shri Nishikant",NISHIKANT DUBEY,Godda,BJP,3,True,False,False,True,1
+GEBR22312,2009,15,0,7.18,False,0,0,0,,,,,,0,False,False,False,False,1
+AEBR42732,2009,15,0,-0.9599999999999972,True,1,2,0,4329,"Bhagat, Shri Sudarshan",SUDARSHAN BHAGAT,Lohardaga,BJP,6,True,False,False,True,1
+GEJH82429,2009,15,0,-16.749999999999996,True,1,3,1,4330,"Baitha, Shri Kameshwar",KAMESHWAR BAITHA,Palamu,JMM,5,True,False,False,False,1
+GEBR30232,2009,15,0,2.0600000000000023,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA127774,2009,15,0,-4.839999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA2757,2009,15,0,-0.8487500000000026,True,1,2,0,4321,"Mohan, Shri P. C.",P. C. MOHAN,Bangalore Central,BJP,6,True,False,False,True,1
+GEKA3026,2009,15,0,24.79142857142857,True,1,4,0,3711,"Kumaraswamy, Shri H.D.",H.D.KUMARASWAMY,Mandya,JD(S),5,True,False,False,False,1
+GEKA15636,2009,15,0,-0.0999999999999943,True,1,7,1,20,"Ananth Kumar, Shri",ANANTH KUMAR,Bangalore South,BJP,17,True,False,False,True,1
+GEKA16562,2009,15,0,4.969999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA127739,2009,15,0,9.549999999999995,True,1,3,0,4312,"Singh, Shri N.Dharam",N.DHARAM SINGH,Bidar,INC,5,True,False,False,True,1
+AEKA3535,2009,15,0,3.890000000000001,True,1,3,0,170,"Jigajinagi, Shri Ramesh Chandappa",RAMESH CHANDAPPA JIGAJINAGI,Bijapur,BJP,5,True,False,False,True,1
+GEKA5258,2009,15,0,6.039999999999999,True,1,2,0,4342,"Dhruvanarayana, Shri R.",R.DHRUVANARAYANA,Chamarajanagar,INC,3,True,False,False,True,1
+AEKA106234,2009,15,0,3.19689655172413,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA16573,2009,15,0,5.18,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA412,2009,15,0,18.13,True,1,2,0,4317,"Swamy, Shri Janardhana",JANARDHANA SWAMY,Chitradurga,BJP,6,True,False,False,True,1
+GEKA16757,2009,15,0,8.151249999999997,True,1,2,0,4316,"Kateel, Shri Nalin Kumar",NALIN KUMAR KATEEL,Dakshina Kannada,BJP,2,True,False,False,True,1
+GEKA16486,2009,15,0,5.661250000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA16556,2009,15,0,14.96125,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA105733,2009,15,0,7.700000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA107680,2009,15,0,-0.0799999999999983,True,1,2,0,3960,"Devegowda, Shri H.D.",H. D. DEVEGOWDA,Hassan,JD(S),3,True,False,False,True,1
+GEKA16666,2009,15,0,8.32125,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA15239,2009,15,0,-5.229999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA19163,2009,15,0,5.169999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA8028,2009,15,0,1.7100000000000009,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA7194,2009,15,0,7.081250000000004,True,1,2,0,3979,"Gowda, Shri D.V. Sadananda",D.V.SADANANDA GOWDA,Bangalore North,BJP,4,True,False,False,False,1
+GEKA15761,2009,15,0,3.6212500000000034,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKL103910,2009,15,0,13.353529411764704,True,1,3,0,4567,"Venugopal, Shri K. C.",K.C VENUGOPAL,Alappuzha,INC,4,True,False,False,True,1
+GEKL81337,2009,15,0,-0.4438461538461524,True,1,2,0,4563,"Biju, Shri P. K.",P.K BIJU,Alathur,CPM,2,True,False,False,True,1
+GEKL5820,2009,15,0,-1.823846153846155,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKL100826,2009,15,0,12.063529411764703,True,1,2,0,4564,"Dhanapalan, Shri K. P.",K.P. DHANAPALAN,Chalakudy,INC,2,True,False,False,True,1
+GEKL31495,2009,15,0,7.640000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL905605,2009,15,0,11.843529411764706,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL75292,2009,15,0,-2.990000000000002,True,1,7,1,4178,"Karunakaran, Shri P.",P KARUNAKARAN,Kasaragod,CPM,12,True,False,False,True,1
+GEKL5721,2009,15,0,21.99,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL5504,2009,15,0,4.653529411764708,True,1,2,0,4560,"Raghavan, Shri M. K.",M.K. RAGHAVAN,Kozhikode,INC,3,True,False,False,True,1
+GEKL40497,2009,15,0,11.153529411764708,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL5582,2009,15,0,-4.38384615384615,True,1,5,0,4562,"Rajesh, Shri M. B.",M.B. RAJESH,Palakkad,CPM,6,True,False,False,True,1
+GEKL75394,2009,15,0,12.943529411764708,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL5860,2009,15,0,6.023529411764706,True,1,2,0,4569,"Tharoor, Dr. Shashi",SHASHI THAROOR,Thiruvananthapuram,INC,5,True,False,False,True,1
+GEKL5627,2009,15,0,8.963529411764704,True,1,5,1,3477,"Chacko, Shri P.C.",P C CHACKO,Thrissur,INC,10,True,False,False,True,1
+GEKL26375,2009,15,0,10.553529411764709,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL73468,2009,15,0,11.593529411764706,True,1,2,0,4559,"Shanavas, Shri M. I.",M.I. SHANAVAS,Wayanad,INC,2,True,False,False,True,1
+GELD5870,2009,15,0,3.0900000000000034,True,1,3,0,4349,"Sayeed, Shri Hamdullah",HAMDULLAH SAYEED,Lakshadweep,INC,4,True,False,False,True,1
+GEMP6698,2009,15,1,0.0399999999999991,True,1,4,0,4522,"Dhurve, Smt. Jyoti",JYOTI DHURVE,Betul,BJP,12,True,False,False,True,1
+GEMP29983,2009,15,0,8.519999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP6487,2009,15,0,14.293793103448271,True,1,3,0,4517,"Verma, Shri Sajjan Singh",SAJJAN SINGH VERMA,Dewas,INC,9,True,False,False,True,1
+GEMP84107,2009,15,0,13.64,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR84109,2009,15,0,13.32,True,1,5,0,4516,"Singh, Shri Uday Pratap",UDAY PRATAP SINGH,Hoshangabad,INC,9,True,False,False,True,1
+GEMP37721,2009,15,1,-10.689999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP78923,2009,15,0,-0.25,True,1,2,0,3987,"Singh, Shri Rakesh",RAKESH SINGH,Jabalpur,BJP,3,True,False,False,True,1
+GEMP6662,2009,15,0,9.870000000000005,True,1,2,0,4232,"Yadav, Shri Arun Subhashchandra",ARUN SUBHASHCHANDRA YADAV,Khandwa,INC,4,True,False,False,True,1
+GEMP6541,2009,15,1,15.013793103448272,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP101232,2009,15,0,-11.310000000000002,True,1,2,1,4507,"Tomar, Shri Narendra Singh",NARENDRA SINGH TOMAR,Morena,BJP,5,True,False,False,True,1
+GEMP6477,2009,15,0,7.990000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP68900,2009,15,0,14.673793103448276,True,1,2,0,58,"Bhuria, Shri Kantilal",KANTILAL BHURIA,Ratlam,INC,5,True,False,False,True,1
+GEMP6177,2009,15,0,-1.2000000000000028,True,1,2,0,4511,"Patel, Shri Deoraj Singh",DEORAJ SINGH PATEL,Rewa,BSP,2,True,False,False,True,1
+AEMP15749,2009,15,0,-9.749999999999996,True,1,5,0,3986,"Singh, Shri Ganesh",GANESH SINGH,Satna,BJP,11,True,False,False,True,1
+GEMP101223,2009,15,1,6.390000000000001,True,1,3,0,4513,"Singh,   Rajesh Nandini",RAJESH NANDINI SINGH,Shahdol,INC,10,True,False,False,True,1
+AEMP100606,2009,15,0,7.439999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL56405,2009,15,1,13.61,True,1,5,1,3812,"Swaraj, Smt. Sushma",SUSHMA SWARAJ,Vidisha,BJP,7,True,False,False,True,1
+GEMH80209,2009,15,0,-1.991538461538468,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH79219,2009,15,0,-3.700000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH81305,2009,15,0,12.869999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH70725,2009,15,0,-17.369999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7823,2009,15,1,-4.570000000000007,True,1,6,0,4392,"Sule, Smt. Supriya",SUPRIYA SULE,Baramati,NCP,12,True,False,False,True,1
+GEMH7907,2009,15,0,8.869999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH46033,2009,15,0,0.7744444444444483,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH102655,2009,15,0,-7.140000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH57616,2009,15,0,-9.96,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH80269,2009,15,0,-0.3815384615384687,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH99743,2009,15,0,-1.6899999999999975,True,1,4,0,4374,"Wankhede, Shri Subhash Bapurao",SUBHASH BAPURAO WANKHEDE,Hingoli,SHS,6,True,False,False,True,1
+GEMH6754,2009,15,0,3.9000000000000057,True,1,1,0,4370,"Patil, Shri A.T. (Nana)",A.T. NANA PATIL,Jalgaon,BJP,3,True,False,False,True,1
+GEMH70718,2009,15,0,-4.869999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH82743,2009,15,0,-5.2263636363636365,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7675,2009,15,0,-1.8861538461538456,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7467,2009,15,0,-12.759999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7587,2009,15,1,-1.75,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7531,2009,15,0,-14.775555555555556,True,1,3,0,4393,"Patil, Shri Sanjay Dina",SANJAY DINA PATIL,Mumbai North East,NCP,4,True,False,False,True,1
+GEMH32042,2009,15,0,-15.680000000000009,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH79110,2009,15,0,-1.3461538461538467,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH27078,2009,15,0,-5.450000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH82848,2009,15,0,-18.980000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH110574,2009,15,0,-1.6799999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH57063,2009,15,0,9.663636363636364,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH32173,2009,15,0,0.1899999999999977,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH8101,2009,15,0,4.893846153846155,True,1,3,0,4396,"Rane, Dr. Nilesh Narayan",DR.NILESH NARAYAN RANE,Ratnagiri-Sindhudurg,INC,5,True,False,False,True,1
+GEMH82786,2009,15,0,4.719999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH96605,2009,15,0,23.51,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7857,2009,15,0,9.983636363636364,True,1,4,0,4385,"Rajaram, Shri Wakchaure Bhausaheb",WAKCHAURE BHAUSAHEB RAJARAM,Shirdi,SHS,9,True,False,False,True,1
+GEMH84264,2009,15,0,13.313636363636364,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH114681,2009,15,0,7.803846153846152,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH90331,2009,15,0,-6.25,True,1,4,0,4394,"Naik, Dr. Sanjeev Ganesh",DR.SANJEEV GANESH NAIK,Thane,NCP,9,True,False,False,True,1
+GEMH45985,2009,15,0,3.4200000000000017,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH70645,2009,15,1,1.5336363636363617,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMN198735,2009,15,0,2.5900000000000034,True,1,5,0,4055,"Meinya, Dr. Thokchom",DR. THOKCHOM MEINYA,Inner Manipur,INC,10,True,False,False,True,1
+AEMN5196799,2009,15,0,8.560000000000002,True,1,2,0,4351,"Baite, Shri Thangso",THANGSO BAITE,Outer Manipur,INC,5,True,False,False,True,1
+GEML8206,2009,15,0,-3.3299999999999983,True,1,1,0,4352,"Pala, Shri Vincent H.",VINCENT H PALA,Shillong,INC,1,True,False,False,True,1
+GEOD8279,2009,15,0,1.8200000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEOD8232,2009,15,0,2.9380952380952365,True,1,2,0,4361,"Bhoi, Shri Sanjay",SANJAY BHOI,Bargarh,INC,6,True,False,False,True,1
+GEOD8451,2009,15,0,-6.084999999999994,True,1,3,0,4425,"Mohapatra, Shri Sidhant",SIDHANT MOHAPATRA,Berhampur,BJD,7,True,False,False,True,1
+GEOD21074,2009,15,0,-7.609999999999999,True,1,6,1,411,"Sethi, Shri Arjun Charan",ARJUN CHARAN SETHI,Bhadrak,BJD,10,True,False,False,True,1
+GEOD66448,2009,15,0,5.0,True,1,2,0,299,"Patasani, Dr. (Prof.) Prasanna Kumar",PRASANNA KUMAR PATASANI,Bhubaneswar,BJD,3,True,False,False,True,1
+GEOD8307,2009,15,0,-8.574999999999996,True,1,2,0,4419,"Singh Deo, Shri Kalikesh Narayan",KALIKESH NARAYAN SINGH DEO,Bolangir,BJD,4,True,False,False,True,1
+GEOD66431,2009,15,0,-3.390000000000001,True,1,5,0,225,"Mahtab, Dr. Bhartruhari",BHARTRUHARI MAHTAB,Cuttack,BJD,12,True,False,False,True,1
+AEOD6821,2009,15,0,-7.060000000000002,True,1,1,0,3918,"Satpathy, Shri Tathagata",TATHAGATA SATPATHY,Dhenkanal,BJD,1,True,False,False,True,1
+GEOD38458,2009,15,0,-1.769999999999996,True,1,5,0,3264,"Das, Shri Bhakta Charan",BHAKTA CHARAN DAS,Kalahandi,INC,8,True,False,False,True,1
+GEOD79788,2009,15,0,-3.0700000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEOD79765,2009,15,0,-1.3419047619047646,False,0,0,0,,,,,,0,False,False,False,False,1
+GEOD58203,2009,15,0,-3.990000000000002,True,1,2,0,3724,"Misra, Shri Pinaki",PINAKI MISRA,Puri,BJD,4,True,False,False,True,1
+AEOD7645,2009,15,0,-8.269999999999996,True,1,4,0,4417,"Pradhan, Shri Amarnath",AMARNATH PRADHAN,Sambalpur,INC,10,True,False,False,True,1
+GEOD70941,2009,15,0,-4.009999999999998,True,1,4,1,4416,"Biswal, Shri Hemanand",HEMANAND BISWAL,Sundargarh,INC,8,True,False,False,True,1
+GEPB8672,2009,15,0,5.031818181818181,True,1,2,0,4429,"Singh, Shri Ravneet",RAVNEET SINGH,Ludhiana,INC,2,True,False,False,False,1
+GEPB8840,2009,15,1,7.022999999999996,True,1,3,0,4433,"Badal, Smt. Harsimrat Kaur",HARSIMRAT KAUR BADAL,Bathinda,SAD,9,True,False,False,True,1
+GEPB76432,2009,15,1,-4.100000000000001,True,1,4,0,4131,"Gulshan, Smt. Paramjit Kaur",PARAMJIT KAUR GULSHAN,Faridkot,SAD,11,True,False,False,True,1
+GEPB81197,2009,15,0,3.632999999999996,True,1,3,0,4432,"Ghubaya, Shri Sher Singh",SHER SINGH GHUBAYA,Firozpur,SAD,5,True,False,False,False,1
+AEPB5160,2009,15,0,1.8500000000000012,False,0,0,0,,,,,,0,False,False,False,False,1
+AEPB3924,2009,15,0,5.641818181818181,True,1,4,0,4428,"Kaypee, Shri Mohinder Singh",MOHINDER SINGH KAYPEE,Jalandhar,INC,10,True,False,False,True,1
+GEPB71022,2009,15,1,3.769999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEPB8883,2009,15,0,7.5000000000000036,True,1,2,0,4434,"Singla, Shri Vijay Inder",VIJAY INDER SINGLA,Sangrur,INC,8,True,False,False,True,1
+GERJ9336,2009,15,0,17.310000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+AERJ12765,2009,15,0,13.550000000000004,True,1,2,0,4403,"Singh, Shri Jitendra",JITENDRA SINGH,Alwar,INC,3,True,False,False,True,1
+GERJ9422,2009,15,0,18.72,True,1,5,0,4257,"Choudhary, Shri Harish",HARISH CHOUDHARY,Barmer,INC,9,True,False,False,True,1
+GERJ9581,2009,15,0,13.35,True,1,1,0,4414,"Joshi, Dr. C. P.",DR. C. P. JOSHI,Bhilwara,INC,1,True,False,False,True,1
+GERJ8974,2009,15,0,-5.140000000000001,True,1,2,0,4399,"Meghwal, Shri Arjun Ram",ARJUN RAM MEGHWAL,Bikaner,BJP,3,True,False,False,True,1
+GEBR84314,2009,15,1,14.65,True,1,6,1,517,"Vyas, Dr.(Kum.) Girija",(DR.)GIRIJA VYAS,Chittorgarh,INC,12,True,False,False,True,1
+AERJ82063,2009,15,0,6.490000000000002,True,1,4,0,4402,"Joshi, Dr. Mahesh",MAHESH JOSHI,Jaipur,INC,7,True,False,False,True,1
+GERJ9442,2009,15,0,-15.309999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ76577,2009,15,0,0.2911999999999963,True,1,1,0,4005,"Singh, Shri Dushyant",DUSHYANT SINGH,Jhalawar-Baran,BJP,1,True,False,False,True,1
+GEHP300432,2009,15,1,7.75,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ9597,2009,15,0,13.82,True,1,2,0,4415,"Singh, Shri Ijyaraj",IJYARAJ SINGH,Kota,INC,3,True,False,False,True,1
+GERJ9339,2009,15,1,20.75,True,1,3,0,4408,"Mirdha, Dr. (Smt.) Jyoti",DR. JYOTI MIRDHA,Nagaur,INC,6,True,False,False,True,1
+GERJ9248,2009,15,0,5.500799999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ9484,2009,15,0,11.730000000000004,True,1,4,0,4412,"Meena, Shri Raghuvir Singh",RAGHUVIR SINGH MEENA,Udaipur,INC,9,True,False,False,True,1
+GESK9639,2009,15,0,-6.540000000000006,True,1,3,0,4347,"Rai, Shri Prem Das",PREM DAS RAI,Sikkim,SDF,6,True,False,False,True,1
+AETN209506,2009,15,0,-9.531875,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN9843,2009,15,0,-11.361874999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN9647,2009,15,0,-15.591874999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN63981,2009,15,0,-22.875,False,0,0,0,,,,,,0,False,False,False,False,1
+AETN203001,2009,15,0,-16.416000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN10048,2009,15,0,-11.171875,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN84225,2009,15,0,-14.919999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN10387,2009,15,0,-21.215000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+AETN272324,2009,15,0,-17.206000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN33034,2009,15,0,11.240000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN8581,2009,15,0,-13.190000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+AETN197148,2009,15,0,-14.231874999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN80864,2009,15,0,-13.541874999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN50146,2009,15,0,-16.980000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN80953,2009,15,0,-11.18,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN270796,2009,15,0,-16.636000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN76777,2009,15,0,7.809696969696972,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN10685,2009,15,0,8.520000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+AETN207575,2009,15,0,-19.17,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN10917,2009,15,0,-19.156,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11688,2009,15,0,2.580000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP62508,2009,15,0,26.4,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP72407,2009,15,0,2.4200000000000017,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP113998,2009,15,0,7.205308641975307,True,1,2,0,4293,"Pandey, Shri Rakesh",RAKESH PANDEY,Ambedkar Nagar,BSP,5,True,False,False,True,1
+GEUP77584,2009,15,0,5.599999999999994,True,1,2,0,4074,"Gandhi, Shri Rahul",RAHUL GANDHI,Rae Bareli,INC,3,True,False,False,False,1
+GEUP33488,2009,15,1,7.4903896103896095,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP100180,2009,15,0,30.250000000000004,True,1,2,0,531,"Yadav, Shri Ramakant",RAMAKANT YADAV,Azamgarh,BJP,3,True,False,False,True,1
+GEUP78181,2009,15,0,-0.4781428571428527,True,1,9,0,4206,"Yadav, Shri Dharmendra",DHARMENDRA YADAV,Azamgarh,SP,11,True,False,False,False,1
+AEUP202253,2009,15,0,-14.879999999999995,True,1,2,1,14,"Singh, Shri Ajit",AJIT SINGH,Baghpat,RLD,4,True,False,False,True,1
+GEUP83233,2009,15,0,8.641857142857148,True,1,4,0,4233,"Shekhar, Shri Neeraj",NEERAJ SHEKHAR,Ballia,SP,5,True,False,False,True,1
+AEUP104757,2009,15,0,3.739999999999995,True,1,3,0,4331,"Patel, Shri R.K. Singh",R. K. SINGH PATEL,Banda,SP,3,True,False,False,True,1
+AEUP114951,2009,15,0,14.270000000000003,True,1,1,0,4303,"Paswan, Shri Kamlesh",KAMLESH PASWAN,Bansgaon,BJP,3,True,False,False,True,1
+GEUP14884,2009,15,0,30.86520547945205,True,1,4,0,4292,"Punia, Shri P.L.",P.L.PUNIA,Barabanki,INC,8,True,False,False,True,1
+AEUP112718,2009,15,0,8.059999999999999,True,1,4,0,4276,"Aron, Shri Praveen Singh",PRAVEEN SINGH ARON,Bareilly,INC,10,True,False,False,True,1
+GEUP11567,2009,15,0,3.161857142857152,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP36597,2009,15,0,-1.9599999999999973,True,1,4,0,4346,"Ramkishun, Shri",RAMKISHUN,Chandauli,SP,6,True,False,False,True,1
+GEUP11974,2009,15,0,38.21520547945205,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP149105,2009,15,0,17.925205479452053,True,1,6,1,4295,"Pal , Shri Jagdambika",JAGDAMBIKA PAL,Domariyaganj,INC,13,True,False,False,True,1
+GEUP12392,2009,15,0,-8.549999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP164721,2009,15,0,14.359999999999998,True,1,2,1,3059,"Khatri, Dr. Nirmal",NIRMAL KHATRI,Faizabad,INC,6,True,False,False,True,1
+GEUP41160,2009,15,0,1.66,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP116691,2009,15,0,9.62,True,1,3,0,4290,"Sachan, Shri Rakesh",RAKESH SACHAN,Fatehpur,SP,6,True,False,False,True,1
+GEUP81189,2009,15,1,5.3953086419753085,True,1,3,0,4275,"Upadhyay, Smt. Seema",SEEMA UPADHYAY,Fatehpur Sikri,BSP,8,True,False,False,True,1
+GEUP60741,2009,15,0,15.435205479452057,True,1,4,1,28,"Babbar, Shri Raj",Raj Babbar,Firozabad,INC,8,True,False,False,True,1
+AEUP156645,2009,15,0,20.10038961038961,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP72228,2009,15,0,3.809999999999999,True,1,14,1,4304,"Chauhan, Shri Dara Singh",DARA SINGH CHAUHAN,Ghosi,BSP,23,True,False,False,True,1
+AEUP114043,2009,15,0,20.97,True,1,1,1,509,"Verma, Shri Beni Prasad",BENI PRASAD VERMA,Gonda,INC,2,True,False,False,True,1
+GEUP67610,2009,15,0,2.539999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP84234,2009,15,1,12.200000000000005,True,1,4,0,2949,"Verma, Smt. Usha",USHA VERMA,Hardoi,SP,10,True,False,False,True,1
+GEUP12517,2009,15,0,6.440000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP57465,2009,15,0,12.61,True,1,1,0,4306,"Singh, Shri Dhananjay",DHANANJAY SINGH,Jaunpur,BSP,3,True,False,False,True,1
+AEUP101236,2009,15,0,16.560000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP48277,2009,15,0,-3.930000000000007,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP67940,2009,15,0,7.800000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP100191,2009,15,0,12.531857142857149,True,1,3,0,3870,"Kumar, Shri Shailendra",SHAILENDRA KUMAR,Kaushambi,SP,7,True,False,False,True,1
+GEUP11962,2009,15,0,23.34,True,1,1,0,4279,"Naqvi, Shri Zafar Ali",ZAFAR ALI NAQVI,Kheri,INC,3,True,False,False,True,1
+AEUP62463,2009,15,0,17.315205479452054,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP40108,2009,15,0,0.0599999999999987,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP33682,2009,15,0,14.759999999999998,True,1,3,0,3286,"Vardhan, Shri Harsh",HARSH VARDHAN,Maharajganj,INC,5,True,False,False,True,1
+AEUP101085,2009,15,0,-6.859999999999999,True,1,2,1,530,"Yadav, Shri Mulayam Singh",MULAYAM SINGH YADAV,Mainpuri,SP,6,True,False,False,True,1
+GEUP11663,2009,15,0,28.32,True,1,3,0,4273,"Chaudhary, Shri Jayant",JAYANT CHAUDHARY,Mathura,RLD,5,True,False,False,True,1
+GEUP77835,2009,15,0,8.660389610389608,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP77482,2009,15,0,-3.4200000000000017,True,1,2,1,4096,"Rawat, Shri Ashok Kumar",ASHOK KUMAR RAWAT,Misrikh,BSP,10,True,False,False,True,1
+GEUP2028521,2009,15,1,10.95,True,1,6,1,402,"Saroj, Smt. Sushila",SUSHILA  SAROJ,Mohanlalganj,SP,10,True,False,False,True,1
+GERJ11359,2009,15,0,26.275205479452055,True,1,1,0,4265,"Azharuddin, Shri Mohammed",MOHAMMED AZHARUDDIN,Moradabad,INC,3,True,False,False,True,1
+GEUP11257,2009,15,0,15.82,True,1,2,0,4262,"Rana, Shri Kadir",KADIR RANA,Muzaffarnagar,BSP,2,True,False,False,True,1
+GEUP11314,2009,15,0,4.31185714285715,True,1,6,0,4264,"Singh, Shri Yashvir",YASHVIR SINGH,Nagina,SP,6,True,False,False,True,1
+GEUP12693,2009,15,0,3.73,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11888,2009,15,0,12.340000000000003,True,1,1,0,4277,"Gandhi, Shri Feroze Varun",FEROZE VARUN GANDHI,Pilibhit,BJP,3,True,False,False,True,1
+GEUP60872,2009,15,1,-3.099999999999998,True,1,3,1,434,"Singh, Rajkumari Ratna",RAJKUMARI RATNA SINGH,Pratapgarh,INC,11,True,False,False,True,1
+GEKA16390,2009,15,1,13.480000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP77316,2009,15,1,2.3599999999999994,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP122309,2009,15,0,11.64,True,1,3,0,4310,"Lal, Shri Pakauri",PAKAURI LAL,Robertsganj,SP,6,True,False,False,True,1
+AEUP118609,2009,15,0,10.25,True,1,3,0,4260,"Rana, Shri Jagdish Singh",JAGDISH SINGH RANA,Saharanpur,BSP,7,True,False,False,True,1
+AEUP118782,2009,15,0,9.48,True,1,2,0,3657,"Barq, Shri Shafiqur Rahman",DR. SHAFIQUR RAHMAN BARQ,Sambhal,BSP,3,True,False,False,True,1
+GEUP83213,2009,15,0,1.5553086419753086,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP12024,2009,15,1,5.410000000000004,True,1,2,0,4281,"Jahan, Smt. Kaisar",KAISAR JAHAN,Sitapur,BSP,3,True,False,False,True,1
+GEUP12081,2009,15,1,37.33,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP62210,2009,15,0,6.91,True,1,3,1,172,"Joshi, Dr. Murli Manohar",DR. MURLI MANOHAR JOSHI,Kanpur,BJP,7,True,False,False,False,1
+GEUK13752,2009,15,0,-0.9199999999999946,True,1,1,0,4363,"Tamta, Shri Pradeep",PRADEEP TAMTA,Almora,INC,1,True,False,False,True,1
+GEUK78442,2009,15,0,4.9140000000000015,True,1,4,0,4073,"Baba, Shri K.C. Singh",K.C. SINGH BABA,Nainital,INC,11,True,False,False,False,1
+GEWB13878,2009,15,0,-4.480000000000004,True,1,4,0,4478,"Tirkey, Shri Manohar",MANOHAR TIRKEY,Alipurduars,RSP,6,True,False,False,True,1
+GEWB14458,2009,15,0,-22.98,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB83749,2009,15,0,-2.3100000000000023,True,1,4,0,4208,"Chowdhury, Shri Bansa Gopal",BANSA GOPAL CHOWDHURY,Asansol,CPM,7,True,False,False,True,1
+GEWB14053,2009,15,0,40.56135135135135,True,1,4,0,97,"Chowdhury, Shri Adhir Ranjan",ADHIR RANJAN CHOWDHURY,Baharampur,INC,10,True,False,False,True,1
+GEWB29271,2009,15,0,-12.410000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14196,2009,15,1,6.880000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14158,2009,15,0,14.29,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14208,2009,15,0,15.290000000000004,True,1,3,0,4490,"Islam, Shri Sk. Nurul",SK. NURUL ISLAM,Basirhat,AITC,6,True,False,False,True,1
+GEWB14716,2009,15,1,17.173448275862068,True,1,1,1,4506,"Roy, Smt. Satabdi",SATABDI ROY,Birbhum,AITC,5,True,False,False,True,1
+GEWB14621,2009,15,1,0.277812499999996,True,1,3,1,4193,"Bauri, Smt. Susmita",SUSMITA BAURI,Bishnupur,CPM,7,True,False,False,True,1
+GEWB40968,2009,15,0,-15.650000000000006,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14650,2009,15,0,-0.5321874999999991,True,1,2,0,4505,"Haque, Prof. Sk. Saidul",SK. SAIDUL HAQUE,Bardhaman-Durgapur,CPM,2,True,False,False,False,1
+GEWB14265,2009,15,0,20.43,True,1,1,0,4493,"Mitra, Shri Somendra Nath",SOMENDRA NATH MITRA,Diamond Harbour,AITC,1,True,False,False,True,1
+GEWB24570,2009,15,0,16.393448275862067,True,1,4,0,2554,"Ray, Prof. Sougata",SOUGATA RAY,Dum Dum,AITC,7,True,False,False,True,1
+AEWB105229,2009,15,1,13.699999999999996,True,1,8,0,4499,"De(Nag), Dr. (Smt.) Ratna",DR. RATNA DE (NAG),Hooghly,AITC,12,True,False,False,True,1
+GEWB13886,2009,15,0,-2.1099999999999994,True,1,2,0,4479,"Roy, Shri Mahendra Kumar",MAHENDRA KUMAR ROY,Jalpaiguri,CPM,7,True,False,False,True,1
+GEWB14538,2009,15,0,-7.1200000000000045,True,1,3,0,4503,"Baske, Dr. Pulin Bihari",PULIN BIHARI BASKE,Jhargram,CPM,10,True,False,False,True,1
+GEWB68421,2009,15,0,23.31344827586207,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB121915,2009,15,0,21.853448275862068,True,1,6,0,38,"Bandyopadhyay, Shri Sudip",SUDIP BANDYOPADHYAY,Kolkata Uttar,AITC,10,True,False,False,True,1
+GEWB14087,2009,15,0,11.783448275862067,True,1,5,1,4484,"Paul, Shri Tapas",TAPAS PAUL,Krishnanagar,AITC,8,True,False,False,True,1
+AEWB107862,2009,15,0,37.10135135135136,True,1,2,0,4212,"Choudhury, Shri Abu Hasem Khan",ABU HASEM KHAN CHOUDHURY,Maldaha Dakshin,INC,4,True,False,False,True,1
+GEWB13998,2009,15,1,31.431351351351356,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14253,2009,15,0,14.420000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB83769,2009,15,0,-7.95333333333334,True,1,4,0,563,"Panda, Shri Prabodh",PRABODH PANDA,Medinipur,CPI,10,True,False,False,True,1
+GEWB49330,2009,15,0,1.3500000000000014,True,1,1,0,4196,"Hossain, Shri Abdul Mannan",ABDUL MANNAN HOSSAIN,,INC,5,False,False,False,False,1
+GEWB83741,2009,15,0,-4.859999999999999,True,1,4,0,4214,"Mahato, Shri Narahari",NARAHARI MAHATO,Purulia,AIFB,8,True,False,False,True,1
+GEWB13948,2009,15,1,4.310000000000002,True,1,1,0,4481,"Dasmunsi, Smt. Deepa",DEEPA DASMUNSI,Raiganj,INC,1,True,False,False,True,1
+GEWB14425,2009,15,0,22.033448275862067,True,1,6,1,4498,"Banerjee, Shri Kalyan",KALYAN BANERJEE,Sreerampur,AITC,13,True,False,False,False,1
+AEWB107140,2009,15,0,12.089999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB78798,2009,15,0,18.9,True,1,1,0,4497,"Ahmed, Shri Sultan",SULTAN AHMED,Uluberia,AITC,2,True,False,False,True,1
+AEAP12558,2014,16,0,11.967777777777776,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818611,2014,16,0,11.29,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818779,2014,16,0,7.757777777777775,True,1,2,0,4803,"Goud, Dr. Boora Narsaiah",DR. BOORA NARSAIAH GOUD,Bhongir,TRS,7,True,False,False,True,1
+GEAP818700,2014,16,0,8.029999999999994,True,1,2,0,4531,"Sivaprasad, Dr. Naramalli",NARAMALLI SIVAPRASAD,Chittoor,TDP,6,True,False,False,True,1
+GEAP818290,2014,16,0,16.57,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818929,2014,16,0,14.78,True,1,5,0,4770,"Galla, Shri Jayadev",JAYADEV GALLA,Guntur,TDP,10,True,False,False,True,1
+AEAP11944,2014,16,0,8.879999999999995,True,1,2,0,4529,"Nimmala, Shri Kristappa",KRISTAPPA NIMMALA,Hindupur,TDP,3,True,False,False,True,1
+AEAP15616,2014,16,0,10.759999999999998,True,1,1,0,4091,"Owaisi, Shri Asaduddin",ASADUDDIN OWAISI,Hyderabad,AIMIM,5,True,False,False,True,1
+GEAP818573,2014,16,0,12.28,True,1,4,0,4527,"Rao, Shri Konakalla Narayana",KONAKALLA NARAYANA RAO,Machilipatnam,TDP,13,True,False,False,True,1
+GEAP81631,2014,16,0,18.57,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818294,2014,16,0,6.5,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP271,2014,16,1,15.950000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP818923,2014,16,0,11.300000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAP818297,2014,16,0,13.47,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP308,2014,16,0,9.270000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAR81449,2014,16,0,1.759999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAP84290,2014,16,0,-1.9400000000000048,True,1,2,0,2084,"Engti, Shri Biren Singh",BIREN SINGH ENGTI,Autonomous District,INC,8,True,False,False,True,1
+AEAS188818,2014,16,0,22.637142857142862,True,1,1,0,4745,"Teli, Shri Rameswar",RAMESWAR TELI,Dibrugarh,BJP,3,True,False,False,True,1
+GEAS940,2014,16,0,-7.25,False,0,0,0,,,,,,0,False,False,False,False,1
+GEAS6900,2014,16,0,21.800000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+AEAS187980,2014,16,1,13.420000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR1974,2014,16,0,6.066666666666663,True,1,3,1,4653,"Singh, Shri Raj Kumar",RAJ KUMAR SINGH,Arrah,BJP,3,True,False,False,True,1
+GEBR52497,2014,16,0,1.4466666666666583,True,1,4,0,3928,"Singh, Shri Sushil Kumar",SUSHIL KUMAR SINGH,Aurangabad,BJP,11,True,False,False,True,1
+GEBR1783,2014,16,0,7.630000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR1747,2014,16,0,10.310000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR2002,2014,16,0,15.010000000000002,True,1,3,0,4650,"Choubey, Shri Ashwini Kumar",ASHWINI KUMAR CHOUBEY,Buxar,BJP,8,True,False,False,True,1
+GEBR70138,2014,16,0,-5.829999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR15227,2014,16,0,15.146666666666665,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR26326,2014,16,0,8.810000000000002,True,1,2,0,2664,"Anwar , Shri Tariq",TARIQ ANWAR,Katihar,NCP,6,True,False,False,True,1
+GEBR1726,2014,16,0,13.366666666666664,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR1409,2014,16,0,-13.31333333333334,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR1604,2014,16,0,17.26,True,1,3,0,4638,"Sigriwal, Shri Janardan Singh",JANARDAN SINGH \SIGRIWAL\,Maharajganj,BJP,10,True,False,False,True,1
+GEBR1494,2014,16,0,11.746666666666664,True,1,3,0,4715,"Nishad, Shri Ajay",AJAY NISHAD,Muzaffarpur,BJP,8,True,False,False,True,1
+GEBR1861,2014,16,0,-17.72,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR2136,2014,16,0,21.66,True,1,2,0,4641,"Singh, Shri Giriraj",GIRIRAJ SINGH,Begusarai,BJP,2,True,False,False,False,1
+GEBR80762,2014,16,0,4.869999999999997,True,1,5,1,4455,"Jaiswal, Dr. Sanjay",DR. SANJAY JAISWAL,Paschim Champaran,BJP,8,True,False,False,True,1
+GEBR81902,2014,16,0,1.4466666666666583,True,1,1,0,3832,"Yadav, Shri Ram Kripal",RAM KRIPAL YADAV,Pataliputra,BJP,1,True,False,False,True,1
+GEBR1901,2014,16,0,-2.229999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR1376,2014,16,0,2.9491999999999976,True,1,3,0,4792,"Kumar, Shri Santosh",SANTOSH KUMAR,Purnia,JD(U),8,True,False,False,True,1
+GEBR22819,2014,16,0,6.939999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR64747,2014,16,0,9.686666666666664,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR51675,2014,16,0,2.8500000000000014,True,1,7,1,385,"Rudy, Shri Rajiv Pratap",RAJIV PRATAP RUDY,Saran,BJP,10,True,False,False,True,1
+GEBR36697,2014,16,0,5.516666666666659,True,1,4,0,3361,"Paswan, Shri Chhedi",CHHEDI PASWAN,Sasaram,BJP,12,True,False,False,False,1
+GEBR64555,2014,16,1,3.390000000000001,True,1,3,0,3901,"Devi, Smt. Rama",RAMA DEVI,Sheohar,BJP,13,True,False,False,True,1
+GEBR74350,2014,16,1,13.139999999999995,True,1,2,0,4093,"Ranjan, Smt. Ranjeet",RANJEET RANJAN,Supaul,INC,7,True,False,False,True,1
+GEBR1631,2014,16,0,-0.7633333333333354,True,1,2,0,4625,"Rai, Shri Nityanand",NITYANAND RAI,Ujiarpur,BJP,5,True,False,False,True,1
+GECH15237,2014,16,1,12.490000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDN2532,2014,16,0,2.450000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDD2557,2014,16,0,-11.659999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL15277,2014,16,0,10.64,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL15341,2014,16,1,11.71,True,1,6,1,4717,"Lekhi, Smt. Meenakashi",MEENAKASHI LEKHI,New Delhi,BJP,14,True,False,False,True,1
+GEDL15283,2014,16,0,11.54,False,0,0,0,,,,,,0,False,False,False,False,1
+GEDL81069,2014,16,0,8.649999999999999,True,1,3,0,4854,"Bidhuri, Shri Ramesh",RAMESH BIDHURI,South Delhi,BJP,9,True,False,False,True,1
+GEDL84105,2014,16,0,13.094285714285718,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGA43669,2014,16,0,11.39,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGA2592,2014,16,0,6.159999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ2824,2014,16,0,9.36,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3029,2014,16,0,6.780000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3236,2014,16,0,10.86,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ4779,2014,16,0,10.270000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ13721,2014,16,1,25.67,True,1,1,0,4693,"Shiyal, Dr. Bharatiben Dhirubhai",DR. BHARATIBEN DHIRUBHAI SHIYAL,Bhavnagar,BJP,5,True,False,False,True,1
+AEGJ14432,2014,16,0,20.830000000000005,True,1,1,0,4857,"Bhabhor, Shri Jasvantsinh Sumanbhai",JASVANTSINH SUMANBHAI BHABHOR,Dahod,BJP,2,True,False,False,True,1
+AEGJ13530,2014,16,1,13.920000000000002,True,1,1,0,4751,"Maadam, Smt. Poonamben Hematbhai",POONAMBEN HEMATBHAI MAADAM,Jamnagar,BJP,5,True,False,False,True,1
+AEGJ13623,2014,16,0,7.759999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ2619,2014,16,0,8.899999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+AEGJ12436,2014,16,0,12.46,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3274,2014,16,0,14.829999999999998,True,1,2,0,4452,"Patil, Shri C. R.",C. R. PATIL,Navsari,BJP,6,True,False,False,True,1
+AEGJ6979,2014,16,0,15.259999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ2713,2014,16,0,3.4599999999999937,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3253,2014,16,1,23.340000000000003,True,1,2,0,4451,"Jardosh, Smt. Darshana Vikram",DARSHANA VIKRAM JARDOSH,Surat,BJP,5,True,False,False,True,1
+AEGJ100373,2014,16,0,15.390000000000008,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ82150,2014,16,1,14.530000000000008,False,0,0,0,,,,,,0,False,False,False,False,1
+GEGJ3303,2014,16,0,9.779999999999994,True,1,2,0,4818,"Patel, Dr. K. C.",DR. K.C.PATEL,Valsad,BJP,6,True,False,False,True,1
+GEHR69696,2014,16,0,14.72,True,1,3,0,183,"Kataria, Shri Rattan Lal",RATTAN LAL KATARIA,Ambala,BJP,15,True,False,False,True,1
+GEHR39911,2014,16,0,13.205999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+AEHR7443,2014,16,0,27.36,False,0,0,0,,,,,,0,False,False,False,False,1
+GEHR82252,2014,16,0,-23.050000000000004,True,1,3,0,4207,"Hooda, Shri Deepender Singh",DEEPENDER SINGH HOODA,Rohtak,INC,8,True,False,False,True,1
+GEHR3395,2014,16,0,0.8500000000000014,True,1,2,0,4732,"Rori, Shri Charanjeet Singh",CHARANJEET SINGH RORI,Sirsa,INLD,4,True,False,False,True,1
+GEHR3565,2014,16,0,10.309999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GEHP82354,2014,16,0,17.345,True,1,5,1,4249,"Thakur, Shri Anurag Singh",ANURAG SINGH THAKUR,Hamirpur,BJP,13,True,False,False,True,1
+GEHP3801,2014,16,0,4.109999999999999,True,1,1,0,4763,"Sharma, Shri Ram Swaroop",RAM SWAROOP SHARMA,Mandi,BJP,5,True,False,False,True,1
+AEJK103335,2014,16,1,8.509999999999998,True,1,2,0,4111,"Mufti, Ms. Mehbooba",MEHBOOBA MUFTI,Anantnag,JKPDP,4,True,False,False,True,1
+AEJK102894,2014,16,0,18.52,False,0,0,0,,,,,,0,False,False,False,False,1
+GEJK3946,2014,16,0,11.07,False,0,0,0,,,,,,0,False,False,False,False,1
+GEJH4116,2014,16,0,9.77416666666667,True,1,3,0,4750,"Singh, Shri Sunil Kumar",SUNIL KUMAR SINGH,Chatra,BJP,11,True,False,False,True,1
+AEBR24517,2014,16,0,15.479999999999997,True,1,4,0,4326,"Singh, Shri Pashupati Nath",PASHUPATI NATH SINGH,Dhanbad,BJP,10,True,False,False,True,1
+GEBR26342,2014,16,0,3.6699999999999946,True,1,1,0,2917,"Soren, Shri Shibu",SHIBU SOREN,Dumka,JMM,5,True,False,False,True,1
+GEJH4075,2014,16,0,12.499999999999996,True,1,7,0,4324,"Dubey, Dr. Nishikant",NISHIKANT DUBEY,Godda,BJP,14,True,False,False,True,1
+GEJH4492,2014,16,0,10.27,True,1,3,0,4768,"Sinha, Shri Jayant",JAYANT SINHA,Hazaribagh,BJP,3,True,False,False,True,1
+GEJH4349,2014,16,0,-1.0599999999999952,False,0,0,0,,,,,,0,False,False,False,False,1
+AEBR42732,2014,16,0,7.099999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEJH4460,2014,16,0,17.034166666666668,True,1,4,0,4731,"Ram, Shri Vishnu Dayal",VISHNU DAYAL RAM,Palamu,BJP,16,True,False,False,False,1
+GEJH4013,2014,16,0,15.150000000000002,True,1,2,0,4866,"Hansdak, Shri Vijay Kumar",VIJAY KUMAR HANSDAK,Rajmahal,JMM,9,True,False,False,True,1
+GEBR26614,2014,16,0,1.7000000000000028,True,1,3,1,78,"Choudhary, Shri Ram Tahal",RAM TAHAL CHOUDHARY,Ranchi,BJP,10,True,False,False,True,1
+GEBR73770,2014,16,0,9.299999999999995,True,1,1,0,140,"Giluwa, Shri Laxman",LAXMAN GILUWA,Singhbhum,BJP,5,True,False,False,True,1
+AEKA127774,2014,16,0,4.890000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA2757,2014,16,0,11.690000000000005,True,1,2,0,4321,"Mohan, Shri P. C.",P.C. MOHAN,Bangalore Central,BJP,10,True,False,False,True,1
+GEKA7194,2014,16,0,7.730000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA19,2014,16,0,27.37,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA16562,2014,16,0,0.4699999999999988,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA16977,2014,16,0,9.579999999999998,True,1,3,0,4632,"Khuba, Shri Bhagwanth",BHAGWANTH KHUBA,Bidar,BJP,6,True,False,False,True,1
+AEKA3535,2014,16,0,1.2399999999999949,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA5258,2014,16,0,12.11,True,1,2,0,4342,"Dhruvanarayana, Shri R.",R. DHRUVANARAYANA,Chamarajanagar,INC,8,True,False,False,True,1
+AEKA106234,2014,16,0,-6.269999999999996,True,1,2,1,4343,"Moily, Dr. M. Veerappa",M VEERAPPA MOILY,Chikkballapur,INC,6,True,False,False,True,1
+GEKA629,2014,16,0,0.1799999999999997,True,1,3,0,4924,"Hukkeri, Shri Prakash Babanna",PRAKASH BABANNA HUKKERI,Chikkodi,INC,7,True,False,False,True,1
+GEKA2147,2014,16,0,14.490000000000002,True,1,2,0,4846,"Chandrappa, Shri B.N.",B.N.CHANDRAPPA,Chitradurga,INC,7,True,False,False,True,1
+GEKA16757,2014,16,0,4.07,True,1,2,0,4316,"Kateel, Shri Nalin Kumar",NALIN KUMAR KATEEL,Dakshina Kannada,BJP,6,True,False,False,True,1
+GEKA16486,2014,16,0,-0.1300000000000025,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA16556,2014,16,0,-3.5899999999999963,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA105733,2014,16,0,5.380000000000003,True,1,5,1,4315,"Kharge, Shri Mallikarjun",MALLIKARJUN KHARGE,Gulbarga,INC,6,True,False,False,True,1
+AEKA107680,2014,16,0,-6.200000000000003,True,1,1,0,3960,"Devegowda, Shri H.D.",H.D. DEVEGOWDA,Hassan,JD(S),5,True,False,False,True,1
+GEKA16666,2014,16,0,1.4600000000000009,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA15239,2014,16,0,-0.0200000000000031,True,1,3,1,261,"Muniyappa, Dr. K.H.",K.H.MUNIYAPPA,Koppal,INC,9,True,False,False,False,1
+AEKA1390,2014,16,0,9.670000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA17148,2014,16,0,7.82,True,1,2,0,4708,"Simha, Shri Prathap",PRATHAP SIMHA,Mysore,BJP,2,True,False,False,True,1
+GEKA16967,2014,16,0,3.899999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+AEKA2772,2014,16,1,8.11,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA15761,2014,16,0,10.009999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL81337,2014,16,0,-2.3400000000000034,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL5820,2014,16,0,0.3000000000000042,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL5614,2014,16,0,40.19,True,1,1,0,4886,"Innocent, Shri",INNOCENT,Chalakudy,IND,5,True,False,False,True,1
+GEKL5675,2014,16,1,46.424,True,1,1,0,4686,"George, Shri (Adv.) Joice",ADV.JOICE GEORGE,Idukki,IND,1,True,False,False,True,1
+GEKL5436,2014,16,1,0.0300000000000011,True,1,1,0,4906,"Teacher, Smt. P.K. Sreemathi",P K SREEMATHI TEACHER,Kannur,CPM,5,True,False,False,True,1
+GEKL5504,2014,16,0,-0.7600000000000051,True,1,1,0,4560,"Raghavan, Shri M. K.",M .K RAGHAVAN,Kozhikode,INC,1,True,False,False,True,1
+GEKL40497,2014,16,0,-4.160000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKL5582,2014,16,0,2.549999999999997,True,1,1,0,4562,"Rajesh, Shri M. B.",M B RAJESH,Palakkad,CPM,5,True,False,False,True,1
+GEKL75394,2014,16,0,-9.939999999999998,True,1,2,0,4571,"Antony,  Shri Anto",ANTO ANTONY,Pathanamthitta,INC,10,True,False,False,True,1
+GEKL5860,2014,16,0,-10.189999999999998,True,1,3,1,4569,"Tharoor, Dr. Shashi",DR. SHASHI THAROOR,Thiruvananthapuram,INC,7,True,False,False,True,1
+GELD5866,2014,16,0,3.789999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP947348,2014,16,0,3.520000000000003,True,1,1,0,4652,"Bhagat, Shri Bodhsingh",BODHSINGH BHAGAT,Balaghat,BJP,1,True,False,False,True,1
+GEMP81426,2014,16,0,5.729999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP84107,2014,16,0,-10.660000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP101232,2014,16,0,1.5,False,0,0,0,,,,,,0,False,False,False,False,1
+GEBR84109,2014,16,0,19.86,True,1,2,1,4516,"Singh, Shri Uday Pratap",UDAY PRATAP SINGH,Hoshangabad,BJP,10,True,False,False,True,1
+GEMP78923,2014,16,0,2.0500000000000043,True,1,6,1,3987,"Singh, Shri Rakesh",RAKESH SINGH,Jabalpur,BJP,15,True,False,False,True,1
+AEMP8157,2014,16,0,14.559999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP56562,2014,16,0,10.130000000000004,True,1,3,1,207,"Kulaste, Shri Faggan Singh",FAGGAN SINGH KULASTE,Mandla,BJP,6,True,False,False,True,1
+GEMP6546,2014,16,0,15.36,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMP6483,2014,16,0,13.68,True,1,3,0,4702,"Nagar, Shri Rodmal",RODMAL NAGAR,Rajgarh,BJP,9,True,False,False,True,1
+GEMP81419,2014,16,0,26.91,True,1,3,0,4728,"Mishra, Shri Janardan",JANARDAN MISHRA,Rewa,BJP,9,True,False,False,True,1
+AEMP15749,2014,16,0,11.569999999999997,True,1,6,1,3986,"Singh, Shri Ganesh",GANESH SINGH,Satna,BJP,14,True,False,False,True,1
+GEMP6217,2014,16,1,7.989999999999995,True,1,3,0,4711,"Pathak, Smt. Riti",RITI PATHAK,Sidhi,BJP,13,True,False,False,True,1
+GEMH79219,2014,16,0,7.740000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH81305,2014,16,0,3.620000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH70725,2014,16,0,17.990000000000002,True,1,5,1,189,"Khaire, Shri Chandrakant Bhaurao",CHANDRAKANT BHAURAO KHAIRE,Aurangabad,SHS,12,True,False,False,True,1
+GEMH7823,2014,16,1,-17.559999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH82716,2014,16,1,19.47,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH6978,2014,16,0,35.21,True,1,1,0,4895,"Patole, Shri Nanabhau Falgunrao",NANABHAU FALGUNRAO PATOLE,Bhandara-Gondiya,BJP,1,True,False,False,True,1
+GEMH7307,2014,16,0,22.74,True,1,2,0,4658,"Patil, Shri Kapil Moreshwar",KAPIL MORESHWAR PATIL,Bhiwandi,BJP,7,True,False,False,True,1
+AEMH102655,2014,16,0,10.57,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH57616,2014,16,0,12.230000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH92726,2014,16,0,14.560000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH95744,2014,16,0,17.159999999999997,True,1,1,0,4748,"Nete, Shri Ashok Mahadeorao",ASHOK MAHADEORAO NETE,Gadchiroli-Chimur,BJP,5,True,False,False,True,1
+GEMH8150,2014,16,0,4.699999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH70718,2014,16,0,11.47,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7371,2014,16,0,14.490000000000002,True,1,1,0,4659,"Shinde, Dr. Shrikant Eknath",DR.SHRIKANT EKNATH SHINDE,Kalyan,SHS,1,True,False,False,True,1
+GEMH76170,2014,16,0,10.93,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH90951,2014,16,0,-7.220000000000006,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7645,2014,16,0,25.26,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7436,2014,16,0,33.75000000000001,True,1,6,0,4661,"Shetty, Shri Gopal Chinayya",GOPAL CHINAYYA SHETTY,Mumbai North,BJP,10,True,False,False,True,1
+AEMH90538,2014,16,1,34.82,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7479,2014,16,0,21.43,True,1,3,1,4922,"Kirtikar, Shri Gajanan Chandrakant",GAJANAN CHANDRAKANT KIRTIKAR,Mumbai North West,SHS,11,True,False,False,True,1
+AEMH92368,2014,16,0,19.21,True,1,2,0,4903,"Shewale, Shri Rahul Ramesh",RAHUL RAMESH SHEWALE,Mumbai South Central,SHS,6,True,False,False,True,1
+GEMH15523,2014,16,0,15.68,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH114679,2014,16,0,3.9399999999999977,True,1,2,0,2999,"Chavan, Shri Ashok Shankarrao",ASHOK SHANKARRAO CHAVAN,Nanded,INC,8,True,False,False,True,1
+GEMH15451,2014,16,1,26.31,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7295,2014,16,0,28.69,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH93745,2014,16,0,5.510000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH57063,2014,16,0,-13.78,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH80044,2014,16,0,10.93,True,1,2,0,4734,"Tumane, Shri Krupal Balaji",KRUPAL BALAJI TUMANE,Ramtek,SHS,10,True,False,False,True,1
+AEMH94916,2014,16,0,12.28,True,1,2,0,4765,"Raut, Shri Vinayak Bhaurao",VINAYAK BHAURAO RAUT,Ratnagiri-Sindhudurg,SHS,6,True,False,False,True,1
+GEMH6815,2014,16,1,14.32,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH8056,2014,16,0,23.4936,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH96605,2014,16,0,-11.72,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7863,2014,16,0,2.93,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH84264,2014,16,0,1.5200000000000031,False,0,0,0,,,,,,0,False,False,False,False,1
+GEMH7400,2014,16,0,22.879999999999995,False,0,0,0,,,,,,0,False,False,False,False,1
+AEMH88923,2014,16,0,19.630000000000003,True,1,1,0,4911,"Tadas, Shri Ramdas Chandrabhanji",RAMDAS CHANDRABHANJI TADAS,Wardha,BJP,5,True,False,False,True,1
+GEMH70645,2014,16,1,0.5100000000000051,False,0,0,0,,,,,,0,False,False,False,False,1
+GEML8206,2014,16,0,-14.579999999999998,True,1,1,0,4352,"Pala, Shri Vincent H.",VINCENT H. PALA,Shillong,INC,5,True,False,False,True,1
+GEOD8269,2014,16,0,-2.783888888888889,True,1,1,0,4795,"Jena, Shri Rabindra Kumar",RABINDRA KUMAR JENA,Balasore,BJD,1,True,False,False,True,1
+GEOD8307,2014,16,0,-3.75,True,1,3,0,4419,"Singh Deo, Shri Kalikesh Narayan",KALIKESH NARAYAN SINGH DEO,Bolangir,BJD,10,True,False,False,True,1
+GEOD66431,2014,16,0,-3.410000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEOD79788,2014,16,0,1.6099999999999994,False,0,0,0,,,,,,0,False,False,False,False,1
+GEOD15686,2014,16,0,1.4299999999999995,True,1,2,1,4796,"Majhi, Shri Balabhadra",BALABHADRA MAJHI,Nabarangpur,BJD,7,True,False,False,True,1
+GEOD58203,2014,16,0,2.3200000000000003,True,1,2,1,3724,"Misra, Shri Pinaki",PINAKI MISRA,Puri,BJD,6,True,False,False,True,1
+GEOD46646,2014,16,0,-1.3200000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+GEPB301366,2014,16,0,-5.350000000000001,True,1,1,0,3667,"Chandumajra, Shri Prem Singh",PREM SINGH CHANDUMAJRA,Anandpur Sahib,SAD,3,True,False,False,True,1
+GEPB8840,2014,16,1,-6.769999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+GEPB81197,2014,16,0,0.9610000000000056,True,1,3,0,4432,"Ghubaya, Shri Sher Singh",SHER SINGH GHUBAYA,Firozpur,SAD,14,True,False,False,True,1
+AEPB7060,2014,16,0,-8.799999999999997,True,1,2,0,4783,"Chaudhary, Shri Santokh Singh",SANTOKH SINGH CHAUDHARY,Jalandhar,INC,8,True,False,False,True,1
+GEPB8672,2014,16,0,-25.78,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ59156,2014,16,0,20.270000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ8974,2014,16,0,19.989999999999995,True,1,4,1,4399,"Meghwal, Shri Arjun Ram",ARJUN RAM MEGHWAL,Bikaner,BJP,9,True,False,False,True,1
+GERJ9507,2014,16,0,18.84,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ9000,2014,16,0,5.730000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ58627,2014,16,0,15.439999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ9129,2014,16,0,19.67,True,1,1,0,4656,"Bohara, Shri Ramcharan",RAMCHARAN BOHARA,Jaipur,BJP,3,True,False,False,True,1
+GERJ9103,2014,16,0,29.52,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ9442,2014,16,0,19.72,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ76577,2014,16,0,9.759999999999998,True,1,3,0,4005,"Singh, Shri Dushyant",DUSHYANT SINGH,Jhalawar-Baran,BJP,4,True,False,False,True,1
+GERJ9399,2014,16,0,27.520000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GERJ9247,2014,16,0,9.369999999999996,False,0,0,0,,,,,,0,False,False,False,False,1
+AERJ14631,2014,16,0,15.14,True,1,4,0,4716,"Birla, Shri Om",OM BIRLA,Kota,BJP,9,True,False,False,True,1
+GERJ9361,2014,16,0,38.56,True,1,5,0,4597,"Chaudhary, Shri P.P.",P P CHAUDHARY,Pali,BJP,6,True,False,False,True,1
+GERJ9047,2014,16,0,22.68,True,1,1,0,4709,"Saraswati, Shri Sumedhanand",SUMEDHANAND SARASWATI,Sikar,BJP,5,True,False,False,True,1
+GERJ9086,2014,16,0,5.780000000000001,True,1,2,0,4669,"Jaunapuria, Shri Sukhbir Singh",SUKHBIR SINGH JAUNAPURIA,Tonk-Sawai Madhopur,BJP,5,True,False,False,True,1
+GERJ9478,2014,16,0,22.82,True,1,1,0,4755,"Meena, Shri Arjunlal",ARJUNLAL MEENA,Udaipur,BJP,5,True,False,False,True,1
+GETN10154,2014,16,0,11.409999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN9800,2014,16,0,-1.8200000000000005,False,0,0,0,,,,,,0,False,False,False,False,1
+AETN187811,2014,16,0,12.97,True,1,2,0,4648,"Ramadoss, Dr. Anbumani",ANBUMANI RAMADOSS,Dharmapuri,PMK,7,True,False,False,True,1
+GETN15759,2014,16,1,3.960000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN11111,2014,16,0,4.399999999999999,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN33034,2014,16,0,5.530000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN10538,2014,16,0,1.5300000000000011,False,0,0,0,,,,,,0,False,False,False,False,1
+GETN76777,2014,16,0,6.75,False,0,0,0,,,,,,0,False,False,False,False,1
+GETR11158,2014,16,0,2.1200000000000045,True,1,3,0,4826,"Chaudhury, Shri Jitendra",JITENDRA CHAUDHURY,Tripura East,CPM,3,True,False,False,True,1
+GETR11123,2014,16,0,2.469999999999999,True,1,1,0,4822,"Datta, Shri Sankar Prasad",SANKAR PRASAD DATTA,Tripura West,CPM,5,True,False,False,True,1
+GEUP11688,2014,16,0,23.05,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP64049,2014,16,0,28.1,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP78267,2014,16,0,30.0,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP48662,2014,16,0,24.1,True,1,3,0,4173,"Gupta, Shri Shyama Charan",SHYAMA CHARAN GUPTA,Allahabad,BJP,10,True,False,False,True,1
+GEUP77584,2014,16,0,-25.06,True,1,1,0,4074,"Gandhi, Shri Rahul",RAHUL GANDHI,Rae Bareli,INC,5,True,False,False,False,1
+GEUP11445,2014,16,0,29.04097222222222,True,1,1,0,4607,"Tanwar, Shri Kanwar Singh",KANWAR SINGH TANWAR,Amroha,BJP,2,True,False,False,True,1
+AEUP67739,2014,16,0,10.44,True,1,1,0,4595,"Kumar, Shri Dharmendra",DHARMENDRA KUMAR,Aonla,BJP,5,True,False,False,True,1
+AEUP101085,2014,16,0,17.869999999999997,True,1,2,0,530,"Yadav, Shri Mulayam Singh",MULAYAM SINGH YADAV,Mainpuri,SP,6,True,False,False,True,1
+GEUP78181,2014,16,0,16.8,True,1,2,0,4206,"Yadav, Shri Dharmendra",DHARMENDRA YADAV,Azamgarh,SP,6,True,False,False,False,1
+GEUP11522,2014,16,0,22.950972222222223,False,0,0,0,,,,,,0,False,False,True,True,1
+AEUP109986,2014,16,1,32.34,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP114951,2014,16,0,13.259999999999998,True,1,3,0,4303,"Paswan, Shri Kamlesh",KAMLESH PASWAN,Bansgaon,BJP,8,True,False,False,True,1
+AEUP153597,2014,16,0,20.92,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP110423,2014,16,0,18.96,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP202822,2014,16,0,32.36,True,1,2,0,3608,"Singh, Shri Virendra",VIRENDRA SINGH,Ballia,BJP,10,True,False,False,False,1
+AEUP54247,2014,16,0,26.700972222222223,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP118046,2014,16,0,34.4,False,0,0,0,,,,,,0,False,True,False,True,2
+AEUP101169,2014,16,0,30.89,True,1,1,0,4917,"Pandey, Dr. Mahendra Nath",DR MAHENDRA NATH PANDEY,Chandauli,BJP,2,True,False,False,True,1
+GEUP11980,2014,16,1,30.64,True,1,1,0,2228,"Rekha,  Ms.",REKHA,,BJP,4,False,False,False,False,1
+AEUP149105,2014,16,0,11.130000000000004,True,1,8,0,4295,"Pal , Shri Jagdambika",JAGDAMBIKA PAL,Domariyaganj,BJP,12,True,False,False,True,1
+GEUP11778,2014,16,0,35.68,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP122849,2014,16,0,30.23,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP77635,2014,16,0,27.85,True,1,1,0,4752,"Singh, Shri Lallu",LALLU SINGH,Faizabad,BJP,5,True,False,False,True,1
+GEUP78162,2014,16,0,22.55,True,1,2,0,4666,"Rajput, Shri Mukesh",MUKESH RAJPUT,Farrukhabad,BJP,10,True,False,False,True,1
+GEUP12655,2014,16,1,29.33,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11730,2014,16,0,13.0,True,1,2,0,4779,"Yadav, Shri Akshay",AKSHAY YADAV,Firozabad,SP,7,True,False,False,True,1
+GEUP15874,2014,16,0,30.79097222222222,True,1,1,0,4642,"Sharma, Dr. Mahesh",DR.MAHESH  SHARMA,Gautam Buddha Nagar,BJP,1,True,False,False,True,1
+GEUP48550,2014,16,0,28.3,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP62882,2014,16,0,24.08,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP67554,2014,16,0,26.21,True,1,2,0,3926,"Singh, Shri Kirti Vardhan",KIRTI VARDHAN SINGH,Gonda,BJP,3,True,False,False,True,1
+GEUP12578,2014,16,0,10.244999999999996,True,1,3,0,4665,"Chandel, Kunwar Pushpendra Singh",KUNWAR PUSHPENDRA SINGH CHANDEL,Hamirpur,BJP,6,True,False,False,True,1
+GEUP84121,2014,16,0,33.0,True,1,3,0,3824,"Verma, Shri Bhanu Pratap Singh",BHANU PRATAP SINGH VERMA,Jalaun,BJP,15,True,False,False,True,1
+GEUP13381,2014,16,0,17.680000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP48277,2014,16,0,19.13,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP12412,2014,16,1,-1.6300000000000026,True,1,1,0,4580,"Yadav, Smt. Dimple",DIMPLE YADAV,Mainpuri,SP,5,True,False,False,False,1
+GEUP12675,2014,16,0,30.91,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11952,2014,16,0,13.979999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP13213,2014,16,1,10.540000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP156645,2014,16,0,19.340000000000003,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP13426,2014,16,0,23.559999999999995,True,1,1,0,4617,"Ram Charitra Nishad, Shri",RAM CHARITRA NISHAD,Machhlishahr,BJP,3,True,False,False,True,1
+GEUP48371,2014,16,0,24.03,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11651,2014,16,1,34.14097222222222,True,1,1,0,4619,"Hema Malini, Smt.",HEMA MALINI,Mathura,BJP,5,True,False,False,True,1
+GEUP77835,2014,16,0,15.97,False,0,0,0,,,,,,0,False,False,False,False,1
+AEUP107870,2014,16,0,28.90000000000001,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11363,2014,16,0,9.880000000000004,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11249,2014,16,0,39.78097222222222,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11322,2014,16,0,19.82097222222222,True,1,1,0,4657,"Singh, Dr. Yashwant",YASHWANT SINGH,Nagina,BJP,5,True,False,False,True,1
+GEUP33488,2014,16,1,1.9699999999999989,False,0,0,0,,,,,,0,False,False,False,False,1
+GEKA16390,2014,16,1,-8.430000000000007,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP11179,2014,16,0,27.43,True,1,2,0,4785,"Lakhanpal, Shri Raghav",RAGHAV LAKHANPAL,Saharanpur,BJP,6,True,False,False,True,1
+GEUP13320,2014,16,0,26.670972222222225,True,1,2,0,4879,"Kushawaha, Shri Ravindra",RAVINDRA KUSHAWAHA,Salempur,BJP,8,True,False,False,True,1
+GEUP12933,2014,16,0,27.4,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUP71828,2014,16,0,29.09,True,1,2,0,510,"Verma, Shri Rajesh",RAJESH VERMA,Sitapur,BJP,8,True,False,False,True,1
+GEUP11888,2014,16,0,36.24,True,1,3,0,4277,"Gandhi, Shri Feroze Varun",FEROZE VARUN GANDHI,Pilibhit,BJP,6,True,False,False,False,1
+GEUP49099,2014,16,0,37.53,False,0,0,0,,,,,,0,False,False,False,False,1
+GEUK13747,2014,16,0,12.700000000000005,True,1,1,0,4651,"Tamta, Shri Ajay",AJAY TAMTA,Almora,BJP,3,True,False,False,True,1
+AEUP138973,2014,16,0,24.390000000000004,True,1,4,1,4761,"Nishank, Dr. Ramesh Pokhriyal",RAMESH POKHRIYAL NISHANK,Hardwar,BJP,14,True,False,False,True,1
+GEUK83661,2014,16,1,21.57,True,1,2,0,4582,"Shah, Smt. Mala Rajya Laxmi",MALA RAJYA LAXMI SHAH,Tehri Garhwal,BJP,10,True,False,False,True,1
+GEWB13872,2014,16,0,0.4800000000000004,True,1,1,0,4908,"Tirkey, Shri Dasrath",DASRATH TIRKEY,Alipurduars,AITC,1,True,False,False,True,1
+GEWB14460,2014,16,1,7.502222222222215,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14679,2014,16,0,31.2,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14053,2014,16,0,-6.369999999999997,True,1,2,0,97,"Chowdhury, Shri Adhir Ranjan",ADHIR RANJAN CHOWDHURY,Baharampur,INC,6,True,False,False,True,1
+GEWB13972,2014,16,1,-5.259999999999998,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14596,2014,16,1,-8.37777777777778,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14196,2014,16,1,-9.560000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB121989,2014,16,0,1.4699999999999989,True,1,1,0,4868,"Mondal, Shri Sunil Kumar",SUNIL KUMAR MONDAL,Bardhaman Purba,AITC,5,True,False,False,True,1
+GEWB14158,2014,16,0,-3.6899999999999977,True,1,3,1,4487,"Trivedi, Shri Dinesh",DINESH TRIVEDI,Barrackpur,AITC,6,True,False,False,False,1
+GEWB14716,2014,16,1,-11.72,False,0,0,0,,,,,,0,False,False,False,False,1
+AEWB103839,2014,16,0,6.449999999999996,True,1,1,0,4875,"Saumitra, Shri Khan",KHAN SAUMITRA,Bishnupur,AITC,2,True,False,False,True,1
+GEWB14656,2014,16,1,-5.827777777777783,True,1,1,0,4899,"Sanghamita, Dr.(Smt.) Mamtaz",DR. MAMTAZ SANGHAMITA,Bardhaman-Durgapur,AITC,5,True,False,False,False,1
+GEWB13918,2014,16,0,-8.75,True,1,3,1,4793,"Ahluwalia, Shri S.S.",S.S.AHLUWALIA,Bardhaman-Durgapur,BJP,5,True,False,False,False,1
+GEWB14257,2014,16,0,-13.25,True,1,1,0,4843,"Banerjee, Shri Abhishek",ABHISHEK BANERJEE,Diamond Harbour,AITC,1,True,False,False,True,1
+GEWB24570,2014,16,0,-4.369999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14518,2014,16,0,9.239999999999997,False,0,0,0,,,,,,0,False,False,False,False,1
+AEWB105229,2014,16,1,-3.8299999999999983,True,1,6,0,4499,"De(Nag), Dr. (Smt.) Ratna",DR. RATNA DE (NAG),Hooghly,AITC,12,True,False,False,True,1
+GEWB14389,2014,16,0,-4.640000000000001,True,1,1,0,4583,"Banerjee, Shri Prasun",PRASUN BANERJEE,Howrah,AITC,5,True,False,False,True,1
+GEWB13900,2014,16,0,-9.47777777777778,True,1,1,0,4853,"Barman, Shri Bijoy Chandra",BIJOY CHANDRA BARMAN,Jalpaiguri,AITC,1,True,False,False,True,1
+GEWB83720,2014,16,0,-20.440000000000005,True,1,2,0,4581,"Mukherjee, Dr. Abhijit",ABHIJIT MUKHERJEE,Jangipur,INC,9,True,False,False,True,1
+GEWB14219,2014,16,1,-5.867777777777782,True,1,2,0,4871,"Mondal, Smt. Pratima",PRATIMA MONDAL,Jaynagar,AITC,10,True,False,False,False,1
+GEWB68421,2014,16,0,-1.5300000000000011,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB121915,2014,16,0,-16.54,True,1,9,1,38,"Bandyopadhyay, Shri Sudip",SUDIP BANDYOPADHYAY,Kolkata Uttar,AITC,24,True,False,False,True,1
+AEWB107862,2014,16,0,-18.64,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB13998,2014,16,1,-14.370000000000005,True,1,2,0,4483,"Noor, Smt. Mausam",MAUSAM NOOR,Maldaha Uttar,INC,10,True,False,False,True,1
+GEWB14253,2014,16,0,-4.359999999999999,True,1,3,0,4492,"Jatua, Shri Choudhury Mohan",CHOUDHURY MOHAN JATUA,Mathurapur,AITC,11,True,False,False,True,1
+GEWB14061,2014,16,0,-10.670000000000002,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14575,2014,16,0,-8.607777777777784,True,1,2,0,4881,"Mahato, Dr. Mriganka",DR. MRIGANKA MAHATO,Purulia,AITC,7,True,False,False,True,1
+GEWB73013,2014,16,0,-9.93,False,0,0,0,,,,,,0,False,False,False,False,1
+GEWB14425,2014,16,0,-12.78,True,1,7,0,4498,"Banerjee, Shri Kalyan",KALYAN BANERJEE,Sreerampur,AITC,17,True,False,False,False,1
