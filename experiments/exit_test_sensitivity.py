@@ -15,6 +15,8 @@ import pandas as pd
 
 from tcpd_pipeline import OUTPUT_DIR, add_tcpd_expected_vote_share, load_tcpd_ge
 
+from electoral_pipeline import environment_info
+
 
 YEARS = (2004, 2009, 2014, 2019)
 # ECI Atlas 2024 reports women as 48.6% of registered electors.  This is a
@@ -95,6 +97,7 @@ def main():
 
     manifest = {
         "strategy": "systematic sensitivity analysis",
+        "environment": environment_info(),
         "years": list(YEARS),
         "population_share_assumption": WOMEN_POPULATION_SHARE,
         "parity_bounds_tested": {"lower": list(LOWER_BOUNDS), "upper": list(UPPER_BOUNDS)},

@@ -36,6 +36,8 @@ from electoral_pipeline import (
     build_analysis_dataset,
     clean_key,
     compute_match_upper_bounds,
+    drop_redundant_columns,
+    environment_info,
     load_myneta,
     load_parliament,
 )
@@ -52,7 +54,10 @@ def safe_auc(y_true, y_score):
 
 def fit_ols_female(df, controls):
     cols = ["FEMALE"] + controls
-    X = sm.add_constant(df[cols].astype(float), has_constant="add")
+    X = sm.add_constant(
+        drop_redundant_columns(df[cols].astype(float), keep={"FEMALE"}),
+        has_constant="add",
+    )
     y = df["CAPABILITY"].astype(float)
     m = sm.OLS(y, X).fit(cov_type="HC3")
     ci = m.conf_int().loc["FEMALE"]
@@ -446,6 +451,7 @@ def placebo_tests(df):
 def write_manifest():
     manifest = {
         "random_seed": SEED,
+        "environment": environment_info(),
         "implemented_plan_items": [
             "entity-resolution diagnostics with conservative fuzzy candidates for manual review",
             "formal measurement-model audit",

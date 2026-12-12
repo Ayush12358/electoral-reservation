@@ -37,6 +37,8 @@ from sklearn.preprocessing import OneHotEncoder
 
 from tcpd_pipeline import OUTPUT_DIR, fit_ols_female, load_tcpd_ge
 
+from electoral_pipeline import environment_info
+
 SEED = 42
 rng = np.random.default_rng(SEED)
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -467,6 +469,7 @@ def evaluate_models(panel: pd.DataFrame):
 def write_manifest(panel: pd.DataFrame):
     manifest = {
         "seed": SEED,
+        "environment": environment_info(),
         "years_covered": sorted(panel["Year"].unique().tolist()),
         "target_years": TARGET_YEARS,
         "feature_columns": {

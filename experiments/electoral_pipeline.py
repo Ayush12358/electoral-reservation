@@ -10,7 +10,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from difflib import SequenceMatcher
+import importlib
 from pathlib import Path
+import platform
 import re
 from typing import Iterable
 
@@ -56,6 +58,60 @@ def clean_key(value: object) -> str:
 
 def name_similarity(a: object, b: object) -> float:
     return SequenceMatcher(None, clean_key(a), clean_key(b)).ratio()
+
+def drop_redundant_columns(frame: pd.DataFrame, keep: Iterable[str] = ()) -> pd.DataFrame:
+    """Drop columns linearly dependent on earlier columns (or the intercept).
+
+    Subset fits routinely create exact redundancies: single-year subsets
+    turn year dummies constant/zero, party filters fix party dummies, and
+    exhaustive dummy sets (e.g. professions) sum to the intercept. Feeding
+    such rank-deficient designs to statsmodels' pinv yields
+    platform-dependent garbage SEs (spurious singular values ~1e-12 sit at
+    the rcond cutoff), so dependencies are removed here first via
+    Gram-Schmidt with the intercept vector as the initial basis element —
+    exact dependencies leave residuals ~1e-15 relative, far below the
+    1e-10 threshold, and legitimate near-collinear columns are unaffected.
+    Columns named in ``keep`` are never dropped. Iteration is by position:
+    some frames carry duplicate column labels, where ``frame[col]`` would
+    return a DataFrame instead of a Series.
+    """
+    keep_set = set(keep)
+    n = len(frame)
+    basis: list[np.ndarray] = []
+    if n:
+        basis.append(np.full(n, 1.0 / np.sqrt(n)))
+    kept: list[int] = []
+    for pos, col in enumerate(frame.columns):
+        values = frame.iloc[:, pos].to_numpy(dtype=float)
+        residual = values.copy()
+        for _ in range(2):  # reorthogonalization pass for exactness
+            for q in basis:
+                residual = residual - q * float(q @ residual)
+        residual_norm = float(np.linalg.norm(residual))
+        dependent = not np.isfinite(residual_norm) or residual_norm <= 1e-10 * max(
+            1.0, float(np.linalg.norm(values))
+        )
+        if dependent and col not in keep_set:
+            continue
+        kept.append(pos)
+        if not dependent:
+            basis.append(residual / residual_norm)
+    return frame.iloc[:, kept]
+
+
+def environment_info() -> dict:
+    """Provenance record for result manifests: interpreter, platform, versions."""
+    packages = {}
+    for name in ("numpy", "pandas", "scipy", "statsmodels", "sklearn", "patsy"):
+        try:
+            packages[name] = importlib.import_module(name).__version__
+        except Exception:
+            packages[name] = None
+    return {
+        "python": platform.python_version(),
+        "platform": f"{platform.system()} {platform.machine()}",
+        "packages": packages,
+    }
 
 
 def load_parliament(years: Iterable[int] = (2004, 2009)) -> pd.DataFrame:

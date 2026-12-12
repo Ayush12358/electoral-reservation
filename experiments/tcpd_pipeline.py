@@ -15,6 +15,8 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 
+from electoral_pipeline import drop_redundant_columns
+
 DATA_DIR = Path("data")
 OUTPUT_DIR = Path("experiments/results")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -240,7 +242,8 @@ def fit_ols_female(df, controls, dep_var="CAPABILITY"):
         if c not in seen:
             seen.add(c)
             unique_cols.append(c)
-    X = sm.add_constant(df[unique_cols].astype(float), has_constant="add")
+    X_frame = drop_redundant_columns(df[unique_cols].astype(float), keep={"FEMALE"})
+    X = sm.add_constant(X_frame, has_constant="add")
     y = df[dep_var].astype(float)
     m = sm.OLS(y, X).fit(cov_type="HC3")
     coef = float(m.params["FEMALE"])

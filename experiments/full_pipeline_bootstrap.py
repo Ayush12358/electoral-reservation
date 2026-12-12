@@ -22,6 +22,7 @@ import statsmodels.api as sm
 from electoral_pipeline import (
     OUTPUT_DIR,
     add_expected_vote_share,
+    environment_info,
     exact_merge,
     load_myneta,
     load_parliament,
@@ -229,6 +230,7 @@ def main():
 
     manifest = {
         "seed": args.seed,
+        "environment": environment_info(),
         "n_boot": args.n_boot,
         "stratification": "by YEAR with constituency-block resampling before recomputing vote shares and expected shares",
         "scope": "full pipeline over the raw election table; MyNeta controls held fixed as the external linkage source",

@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 import statsmodels.api as sm
 
-from electoral_pipeline import OUTPUT_DIR, build_analysis_dataset
+from electoral_pipeline import OUTPUT_DIR, build_analysis_dataset, environment_info
 
 SEED = 42
 N_BOOT = 500
@@ -104,6 +104,7 @@ def main():
 
     manifest = {
         "seed": SEED,
+        "environment": environment_info(),
         "n_boot": N_BOOT,
         "stratification": "by YEAR within the matched analysis sample",
         "scope": "sampling uncertainty only; does not re-estimate the raw-election expected-vote-share stage",
