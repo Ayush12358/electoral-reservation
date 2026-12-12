@@ -8,17 +8,17 @@ current manuscript and reproducibility package are the authoritative baseline.
 
 | Priority | Remaining revision | Status |
 |---|---|---|
-| **P0** | Add convergent validation beyond the subsequent-election criterion | Partial: cabinet validation implemented (winner-conditional, preliminary); committee validation implemented but feasibility-limited — exact join matched 47.7% of winners, below the pre-set 50% threshold, so reported as corroborative (`experiments/committee_validation.py`); cabinet-rank leadership summarized descriptively only (48 top-rank events, 5 female; capability unrelated to top-rank office, p = 0.800); leadership/expert outcomes remain open as formal tests |
+| **P0** | Add convergent validation beyond the subsequent-election criterion | Partial: cabinet validation implemented (winner-conditional, preliminary); committee validation implemented but feasibility-limited — exact join matched 47.7% of winners, below the pre-set 50% threshold, so reported as corroborative (`experiments/committee_validation.py`); cabinet-rank leadership summarized descriptively only (48 top-rank events, 5 female; capability unrelated to top-rank office, p = 0.800); committee name-only-join post-hoc sensitivity implemented (match 52.4%, capability OR = 1.016, p = 0.015; not pre-specified, exact-join headline unchanged); leadership/expert outcomes remain open as formal tests |
 | **P0** | Complete exit-test calibration and define distributional breadth | Partial: threshold/persistence sensitivity complete (100 combinations); decision-theoretic rationale in PAPER §3.4 (not a legal derivation); within-group breadth now has a proposed operationalization (`experiments/exit_test_breadth_benchmark.py`: male-referenced entropy ratio, point-estimate pass in all cycles, bootstrap CIs include values below threshold) — memo (`outputs/exit_test_legal_derivation_memo.md`) finds no numeric legal derivation exists — procedural analogy plus Article 334/334A calendar sunsets only (107th retains 15-year cessation from 106th commencement) |
-| **P1** | Complete the external claim/source aggregation audit | Partial: 40 claim clusters audited (27 original + extension rows 28–40); Row 11 ADR counts recomputed from ADR state-wise table (subset 10.41%; ADR narrative 10.2% misassigned — erratum still owed by ADR); remaining Partial rows 29/30/33/35/37/38 concern paywalled glosses and interpretation labelling, tracked in `outputs/external_claims_source_audit_2026-07-17.md` |
-| **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 440-link queue now materiality-ranked (`experiments/fuzzy_link_prioritization.py`; women-first tiers T1–T3 = 9 links) and consumer ready; evidence dossiers prepared (T1–T4 detailed blocks, all-440 evidence CSV); human decisions remain |
+| **P1** | Complete the external claim/source aggregation audit | Partial: 40 claim clusters audited (27 original + extension rows 28–40); Row 11 ADR counts recomputed from ADR state-wise table (subset 10.41%; ADR narrative 10.2% misassigned — erratum still owed by ADR); rows 29/30/33/35/37/38 close-out appended 2026-12-12 (30/33/35 Supported; 29 Partial-abstract-verified at the Erikson paywall; 37 Linden year corrected 2001→2004; 38 Bhavnani (2009) disclaimer corrected to his tentative-evidence wording, Spary clause abstract-ceiling partial with PAPER wording already scoped), tracked in `outputs/external_claims_source_audit_2026-07-17.md` |
+| **P2** | Adjudicate fuzzy matches if they materially affect conclusions | Open: 440-link queue now materiality-ranked (`experiments/fuzzy_link_prioritization.py`; women-first tiers T1–T3 = 9 links) and consumer ready; evidence dossiers prepared (T1–T4 detailed blocks, all-440 evidence CSV) and author decision packets for the 9 T1–T3 links (`outputs/fuzzy_T1_T3_decision_packets.md`); human decisions remain |
 | **P2** | Deposit the frozen package as a separate Zenodo Publication record and obtain a paper DOI (existing DOI `10.5281/zenodo.21591947` is the GitHub software archive, not a paper DOI) | Open: local archive and deposition metadata are ready |
 
 ## 1. Convergent validation
 
 The TCPD subsequent-election vote-share and winning analyses provide a criterion
 outcome distinct from 2009 renomination, but they are selected among recontesters
-and provide little incremental signal. Cabinet appointment (TCPD Indian Council of Ministers, joined on stable candidate identifiers) is now analyzed in `experiments/convergent_validation.py` among source-election winners; Committee appointment is also analyzed (`experiments/committee_validation.py`) but its exact join matched only 47.7% of winners, below the pre-set feasibility threshold, so it is corroborative only; leadership and expert-assessment outcomes remain open.
+and provide little incremental signal. Cabinet appointment (TCPD Indian Council of Ministers, joined on stable candidate identifiers) is now analyzed in `experiments/convergent_validation.py` among source-election winners; Committee appointment is also analyzed (`experiments/committee_validation.py`) but its exact join matched only 47.7% of winners, below the pre-set feasibility threshold, so it is corroborative only. A post-hoc name-only-join sensitivity (`experiments/committee_validation_sensitivity.py`) raises the match to 52.4% with a similar capability association (OR = 1.016, p = 0.015) but does not replace the pre-specified exact-join headline; leadership and expert-assessment outcomes remain open.
 
 For any added outcome:
 
@@ -66,7 +66,7 @@ timestamp, and notes. Then run:
 python experiments/apply_entity_resolution_adjudication.py --require-complete
 ```
 
-The exact-match sample remains the main analysis until decisions are complete.
+Author decision packets for the 9 T1–T3 links (blank decision fields, no recommendations) are in `outputs/fuzzy_T1_T3_decision_packets.md`. The exact-match sample remains the main analysis until decisions are complete.
 After review, inspect `fuzzy_match_adjudicated_summary.csv`; change the main sample
 only if the adjudicated links materially alter the substantive conclusion.
 
