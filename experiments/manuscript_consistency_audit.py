@@ -98,6 +98,17 @@ def main():
     require_close("Committee-appointment capability OR", float(comm_cap["odds_ratio"]), 1.0188556317, tolerance=0.002)
     checks.append(("Committee-appointment convergent association (feasibility-limited)", "committee_validation_summary.csv", "OR = 1.019", "OR = 1.019, 95% CI [1.006, 1.032], p = 0.003" in paper))
 
+    clustered = pd.read_csv(RESULTS / "clustered_se_summary.csv")
+    clus_core = clustered.loc[(clustered["spec"] == "core") & (clustered["covariance"] == "cluster_PCxYEAR")].iloc[0]
+    require_close("Core clustered (PCxYEAR) SE", float(clus_core["se"]), 0.4073292791, tolerance=0.002)
+    checks.append(("Core clustered-SE robustness (PCxYEAR)", "clustered_se_summary.csv", "SE 0.407", "constituency×year clustering gives SE 0.407" in paper))
+
+    crank = pd.read_csv(RESULTS / "cabinet_rank_summary.csv")
+    crank_top = crank.loc[(crank["row_type"] == "event_count") & (crank["outcome"] == "top_rank_source")].iloc[0]
+    if int(crank_top["events"]) != 48 or int(crank_top["female_events"]) != 5:
+        raise AssertionError("Cabinet top-rank event counts differ from audited values")
+    checks.append(("Cabinet top-rank events (descriptive)", "cabinet_rank_summary.csv", "48 (5 women)", "48 (5 women) held top-rank office" in paper))
+
     failed_text = [label for label, _, _, present in checks if not present]
     if failed_text:
         raise AssertionError("Manuscript text missing audited claim(s): " + ", ".join(failed_text))

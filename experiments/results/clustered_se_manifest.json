@@ -1,0 +1,246 @@
+{
+  "strategy": "clustered-SE robustness for the two headline FEMALE coefficients (HC3 baseline unchanged)",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
+  "sources": [
+    {
+      "path": "experiments/results/analysis_with_controls.csv",
+      "bytes": 3171452,
+      "sha256": "e51559edde013878632636de0a197f029f2d84722ec9662036babb5d36fca62f",
+      "rows": 7639,
+      "role": "core spec dataset (saved analysis_with_controls.csv)"
+    },
+    {
+      "path": "data/TCPD_GE_All_States_2026-7-26.csv.gz",
+      "bytes": 3279603,
+      "sha256": "0cd0c701d9a229b6c638e90db49be40463dc532957433e770942942087e2039d",
+      "rows_after_load_tcpd_ge": 29831,
+      "rows_after_add_tcpd_expected_vote_share": 24095,
+      "loader": "experiments/tcpd_pipeline.load_tcpd_ge(years=(2004,2009,2014,2019)) then add_tcpd_expected_vote_share",
+      "role": "extended spec dataset (rebuilt via pipeline functions; design identical to headline)"
+    }
+  ],
+  "definitions": {
+    "core": {
+      "dependent_variable": "CAPABILITY",
+      "regressors": [
+        "FEMALE",
+        "HAS_CRIMINAL",
+        "LOG_ASSETS",
+        "EDU_NUM",
+        "EDU_MISSING",
+        "YEAR_2009"
+      ],
+      "n": 7639,
+      "design_columns": [
+        "const",
+        "FEMALE",
+        "HAS_CRIMINAL",
+        "LOG_ASSETS",
+        "EDU_NUM",
+        "EDU_MISSING",
+        "YEAR_2009"
+      ],
+      "dropped_by_drop_redundant_columns": [],
+      "clusters": {
+        "cluster_PCxYEAR": "PC_CLEAN x YEAR",
+        "cluster_PARTY_CLEAN": "PARTY_CLEAN",
+        "cluster_PCxYEAR+PARTY_CLEAN": "two-way PC_CLEAN x YEAR + PARTY_CLEAN (cov_cluster_2groups)",
+        "cluster_STATExYEAR": "STATE x YEAR"
+      }
+    },
+    "extended": {
+      "dependent_variable": "CAPABILITY",
+      "regressors": [
+        "FEMALE",
+        "INCUMBENT",
+        "NATIONAL_PARTY",
+        "IS_INDEPENDENT",
+        "EDU_NUM",
+        "IS_PROFESSIONAL",
+        "IS_BUSINESS",
+        "IS_AGRICULTURE",
+        "YEAR_2009",
+        "YEAR_2014",
+        "YEAR_2019"
+      ],
+      "n": 24095,
+      "design_columns": [
+        "const",
+        "FEMALE",
+        "INCUMBENT",
+        "NATIONAL_PARTY",
+        "IS_INDEPENDENT",
+        "EDU_NUM",
+        "IS_PROFESSIONAL",
+        "IS_BUSINESS",
+        "YEAR_2009",
+        "YEAR_2014",
+        "YEAR_2019"
+      ],
+      "dropped_by_drop_redundant_columns": [
+        "IS_AGRICULTURE"
+      ],
+      "clusters": {
+        "cluster_PCxYEAR": "PC_CLEAN x Year",
+        "cluster_PARTY_CLEAN": "PARTY_CLEAN",
+        "cluster_PCxYEAR+PARTY_CLEAN": "two-way PC_CLEAN x Year + PARTY_CLEAN (cov_cluster_2groups)",
+        "cluster_STATExYEAR": "STATE_CLEAN x Year"
+      },
+      "note": "Pooled full-controls spec of experiments/extended_loksabha_analysis.py; YEAR_2009/2014/2019 and EDU_NUM fillna(0) applied there, reproduced here."
+    },
+    "covariances": {
+      "HC3": "baseline replicate (statsmodels cov_type='HC3'); coef asserted <1e-6 and SE <1e-3 vs headline exact refs",
+      "clustered": "cov_type='cluster', use_correction=True; groups integer-coded, two-way passed as 2-column array -> cov_cluster_2groups",
+      "n_clusters/singletons": "per clustering dimension (semicolon-joined for two-way); HC3 rows blank"
+    },
+    "headline_hc3_targets": {
+      "core": {
+        "coef": -0.59832,
+        "se": 0.40344,
+        "p": 0.1381,
+        "exact_coef": -0.5983156865076957,
+        "exact_se": 0.4034350881653707
+      },
+      "extended": {
+        "coef": -0.1731,
+        "se": 0.2324,
+        "p": 0.4564,
+        "exact_coef_via_fit_ols_female": -0.1730975241891104,
+        "exact_se_via_fit_ols_female": 0.23242252942508937
+      }
+    }
+  },
+  "cluster_counts": {
+    "core": {
+      "cluster_PCxYEAR": {
+        "definition": "PC_CLEAN|YEAR",
+        "dimensions": {
+          "PC_CLEAN|YEAR": {
+            "n_clusters": 985,
+            "singletons": 65,
+            "max_cluster_size": 36
+          }
+        }
+      },
+      "cluster_PARTY_CLEAN": {
+        "definition": "PARTY_CLEAN",
+        "dimensions": {
+          "PARTY_CLEAN": {
+            "n_clusters": 136,
+            "singletons": 24,
+            "max_cluster_size": 3695
+          }
+        }
+      },
+      "cluster_PCxYEAR+PARTY_CLEAN": {
+        "definition": "PC_CLEAN|YEAR + PARTY_CLEAN",
+        "dimensions": {
+          "PC_CLEAN|YEAR": {
+            "n_clusters": 985,
+            "singletons": 65,
+            "max_cluster_size": 36
+          },
+          "PARTY_CLEAN": {
+            "n_clusters": 136,
+            "singletons": 24,
+            "max_cluster_size": 3695
+          }
+        }
+      },
+      "cluster_STATExYEAR": {
+        "definition": "STATE|YEAR",
+        "dimensions": {
+          "STATE|YEAR": {
+            "n_clusters": 61,
+            "singletons": 2,
+            "max_cluster_size": 943
+          }
+        }
+      }
+    },
+    "extended": {
+      "cluster_PCxYEAR": {
+        "definition": "PC_CLEAN|Year",
+        "dimensions": {
+          "PC_CLEAN|Year": {
+            "n_clusters": 2156,
+            "singletons": 5,
+            "max_cluster_size": 183
+          }
+        }
+      },
+      "cluster_PARTY_CLEAN": {
+        "definition": "PARTY_CLEAN",
+        "dimensions": {
+          "PARTY_CLEAN": {
+            "n_clusters": 335,
+            "singletons": 99,
+            "max_cluster_size": 12894
+          }
+        }
+      },
+      "cluster_PCxYEAR+PARTY_CLEAN": {
+        "definition": "PC_CLEAN|Year + PARTY_CLEAN",
+        "dimensions": {
+          "PC_CLEAN|Year": {
+            "n_clusters": 2156,
+            "singletons": 5,
+            "max_cluster_size": 183
+          },
+          "PARTY_CLEAN": {
+            "n_clusters": 335,
+            "singletons": 99,
+            "max_cluster_size": 12894
+          }
+        }
+      },
+      "cluster_STATExYEAR": {
+        "definition": "STATE_CLEAN|Year",
+        "dimensions": {
+          "STATE_CLEAN|Year": {
+            "n_clusters": 137,
+            "singletons": 2,
+            "max_cluster_size": 1121
+          }
+        }
+      }
+    }
+  },
+  "verdict": {
+    "core_nonsig_all": true,
+    "extended_nonsig_all": true,
+    "core": {
+      "nonsig_all_clustered": true,
+      "nonsig_all_incl_hc3": true,
+      "any_significant_at_0_05_clustered": false,
+      "min_p_clustered": 0.13534850536989987,
+      "max_se_ratio_vs_hc3": 1.1061833103727516,
+      "min_se_ratio_vs_hc3": 0.9931122793065367
+    },
+    "extended": {
+      "nonsig_all_clustered": true,
+      "nonsig_all_incl_hc3": true,
+      "any_significant_at_0_05_clustered": false,
+      "min_p_clustered": 0.19830399707977187,
+      "max_se_ratio_vs_hc3": 1.0150960520836396,
+      "min_se_ratio_vs_hc3": 0.5789447022564436
+    },
+    "max_se_ratio_vs_hc3": {
+      "core": 1.1061833103727516,
+      "extended": 1.0150960520836396,
+      "overall": 1.1061833103727516
+    },
+    "any_clustering_significant_at_0_05": false
+  }
+}

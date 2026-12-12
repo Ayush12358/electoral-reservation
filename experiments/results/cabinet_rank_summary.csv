@@ -1,0 +1,33 @@
+row_type,outcome,model,term,subgroup,n,denominator,events,female_events,share,coef,se,p_value,odds_ratio,note
+event_count,any_minister,,,overall,1013,1013,145,16.0,0.14313919052319843,,,,,
+event_count,top_rank_source,,,overall,1013,1013,48,5.0,0.04738400789733465,,,,,
+event_count,promotion_both_defined,,,overall,1013,38,8,1.0,0.21052631578947367,,,,,promotion denominator = both ranks defined
+event_count,source_rank_distribution_code_0,,,overall,1013,145,2,,0.013793103448275862,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_1,,,overall,1013,145,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_2,,,overall,1013,145,46,,0.31724137931034485,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_3,,,overall,1013,145,2,,0.013793103448275862,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_4,,,overall,1013,145,95,,0.6551724137931034,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_5,,,overall,1013,145,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_6,,,overall,1013,145,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_7,,,overall,1013,145,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,any_minister,,,female,116,116,16,16.0,0.13793103448275862,,,,,
+event_count,top_rank_source,,,female,116,116,5,5.0,0.04310344827586207,,,,,
+event_count,promotion_both_defined,,,female,116,5,1,1.0,0.2,,,,,promotion denominator = both ranks defined
+event_count,source_rank_distribution_code_0,,,female,116,16,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_1,,,female,116,16,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_2,,,female,116,16,5,,0.3125,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_3,,,female,116,16,1,,0.0625,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_4,,,female,116,16,10,,0.625,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_5,,,female,116,16,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_6,,,female,116,16,0,,0.0,,,,,ordinal distribution among any_minister==1
+event_count,source_rank_distribution_code_7,,,female,116,16,0,,0.0,,,,,ordinal distribution among any_minister==1
+model,top_rank_source,logit_hc1,const,,1013,1013,48,5.0,,-3.010328722007189,0.26821577754104986,3.125287901880371e-29,0.04927547816377452,
+model,top_rank_source,logit_hc1,capability,,1013,1013,48,5.0,,-0.0032453675806227837,0.012786790131363792,0.7996452249117366,0.9967598929324389,
+model,top_rank_source,logit_hc1,female,,1013,1013,48,5.0,,-0.10829773259113996,0.4834809991880278,0.8227605401121354,0.8973603832212854,uninformative: female top-rank events < 10
+model,top_rank_source,logit_hc1,YEAR_2009,,1013,1013,48,5.0,,0.158673091980177,0.34860753543780953,0.6489923065028489,1.1719547626403855,
+model,top_rank_source,logit_hc1,YEAR_2014,,1013,1013,48,5.0,,-0.07583357840706513,0.39491345684875795,0.8477219842564152,0.9269704616241665,
+model,source_rank_ordinal,ols_hc1,const,,145,145,145,16.0,,3.178829820111813,0.16105183893216085,1.018678545559357e-86,,
+model,source_rank_ordinal,ols_hc1,capability,,145,145,145,16.0,,0.012192327437377002,0.0064772216453781156,0.05978999151432209,,
+model,source_rank_ordinal,ols_hc1,female,,145,145,145,16.0,,0.11667462917245172,0.25719171393067836,0.6500818565813906,,
+model,source_rank_ordinal,ols_hc1,YEAR_2009,,145,145,145,16.0,,-0.013941455542810987,0.19667267298691932,0.9434880145020328,,
+model,source_rank_ordinal,ols_hc1,YEAR_2014,,145,145,145,16.0,,0.006830891837628444,0.2226046040882384,0.975519788059332,,

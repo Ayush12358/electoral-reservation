@@ -1,0 +1,158 @@
+{
+  "strategy": "cabinet-rank descriptive sensitivity on the convergent-validation winner pool",
+  "verdict": "DESCRIPTIVE_ONLY",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux aarch64",
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.3",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6",
+      "sklearn": "1.9.0",
+      "patsy": "1.0.2"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/tcpd/cabinet_data-1/master/cabinet_data_release.csv",
+      "path": "data/raw/cabinet_data_release.csv",
+      "bytes": 1178222,
+      "sha256": "91636fe4452c721df187caa93ee4586ce8ac1707806209e6efc2bd8c6a63cb96",
+      "rows": 3548
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tcpd/cabinet_data/master/TCPD_Indian_Cabinet_1990_2021.csv",
+      "path": "data/raw/TCPD_Indian_Cabinet_1990_2021.csv",
+      "bytes": 514167,
+      "sha256": "5acc295d0d318c2e4e19f23362aa6a9a0a1afcc9ee66ab2bf32dcc448daf17e9",
+      "rows": 1697
+    },
+    {
+      "url": null,
+      "path": "experiments/results/tcpd_future_performance_validation_dataset.csv",
+      "bytes": 158938,
+      "sha256": "171e9a60d4bcd51e76e64c77816b4bd6fb2c8aa7327bc92149ec198692358e2f",
+      "rows": 2572
+    },
+    {
+      "url": null,
+      "path": "data/TCPD_GE_All_States_2026-7-26.csv.gz",
+      "bytes": 3279603,
+      "sha256": "0cd0c701d9a229b6c638e90db49be40463dc532957433e770942942087e2039d",
+      "rows": 91669
+    }
+  ],
+  "definitions": {
+    "pre_specification": "source_rank = min(RANK_PRECEDENCE[r] for spells with ls_number == source_ls); next_rank likewise source_ls+1; top_rank_source = 1(source_rank<=2) [PM/DPM/CM per repo RANK_PRECEDENCE]; promotion = 1(next_rank < source_rank) both defined; ordinal = source_rank 0..7, unknown codes -> 7 (never 99). RANK_PRECEDENCE copied exact from convergent_validation.py.",
+    "RANK_PRECEDENCE": {
+      "PM": 0,
+      "DPM": 1,
+      "CM": 2,
+      "MoS(IC)": 3,
+      "MoS": 4,
+      "DCM": 5,
+      "DM": 6,
+      "Other": 7
+    },
+    "source_ls_by_year": {
+      "2004": 14,
+      "2009": 15,
+      "2014": 16,
+      "2019": 17
+    },
+    "winner_pool": "identical to convergent_validation.py: validation rows with GE Position==1 on pid+Year (1013 expected)",
+    "spell_join": "identical direct ls_pid spells + master_match enrichment (exact name+constituency+year+party match, ambiguous dropped, only pids absent from ls_pid), via imported convergent_validation functions; rank minimum recomputed over ranks_all with unknown->7 (never 99)",
+    "top_rank_source_coding": "1 if source_rank<=2 else 0, including 0 for winners without a source-term spell",
+    "promotion_coding": "blank/undefined unless both source_rank and next_rank defined; then 1 if next_rank < source_rank else 0; denominator = both-defined subset",
+    "ordinal_coding": "source_rank 0..7 among any_minister==1; unknown spell codes -> 7",
+    "models": "logit top_rank_source ~ capability + female + year FE (HC1) only if top-rank events >= 30; female coefficient flagged uninformative if female top-rank events < 10; if female top-rank events < 10 female-stratified inference is not attempted. OLS source_rank ~ capability + female + year FE (HC1) among any_minister==1 only if estimable (n>=30, full-rank design).",
+    "not_a_convergent_validity_claim": "rank patterning is descriptive sensitivity only; no capability-validity inference is drawn from rank"
+  },
+  "enrichment_stats": {
+    "master_ls_spells_considered": 1089,
+    "master_spells_exact_matched_unrestricted": 530,
+    "master_spells_exact_matched_restricted": 88,
+    "master_spells_ambiguous_dropped": 0,
+    "enriched_person_ls_rows": 36,
+    "enriched_unique_pids": 28
+  },
+  "n_winners": 1013,
+  "n_winners_female": 116,
+  "capability_missing_winners": 0,
+  "event_counts": {
+    "overall": {
+      "n": 1013,
+      "any_minister": {
+        "events": 145,
+        "denominator": 1013
+      },
+      "top_rank_source": {
+        "events": 48,
+        "denominator": 1013
+      },
+      "promotion": {
+        "events": 8,
+        "denominator_both_ranks_defined": 38
+      },
+      "source_rank_distribution_among_ministers": {
+        "0": 2,
+        "2": 46,
+        "3": 2,
+        "4": 95
+      },
+      "n_source_rank_undefined": 868
+    },
+    "female": {
+      "n": 116,
+      "any_minister": {
+        "events": 16,
+        "denominator": 116
+      },
+      "top_rank_source": {
+        "events": 5,
+        "denominator": 116
+      },
+      "promotion": {
+        "events": 1,
+        "denominator_both_ranks_defined": 5
+      },
+      "source_rank_distribution_among_ministers": {
+        "2": 5,
+        "3": 1,
+        "4": 10
+      },
+      "n_source_rank_undefined": 100
+    }
+  },
+  "female_top_rank_events": 5,
+  "female_coef_uninformative": true,
+  "female_stratified_inference_attempted": false,
+  "female_stratified_note": "female-stratified inference is not attempted (female top-rank events < 10)",
+  "logit_top_rank": {
+    "fit": true,
+    "n_used": 1013,
+    "n_dropped_missing": 0,
+    "capability_coef": -0.0032453675806227837,
+    "capability_se": 0.012786790131363792,
+    "capability_p": 0.7996452249117366,
+    "capability_odds_ratio": 0.9967598929324389,
+    "female_coef": -0.10829773259113996,
+    "female_se": 0.4834809991880278,
+    "female_p": 0.8227605401121354,
+    "female_odds_ratio": 0.8973603832212854
+  },
+  "ols_ordinal": {
+    "fit": true,
+    "n_used": 145,
+    "n_female_ministers": 16,
+    "capability_coef": 0.012192327437377002,
+    "capability_se": 0.0064772216453781156,
+    "capability_p": 0.05978999151432209,
+    "female_coef": 0.11667462917245172,
+    "female_se": 0.25719171393067836,
+    "female_p": 0.6500818565813906
+  },
+  "include_in_paper_recommendation": "include only if top-rank events>=30",
+  "paper_inclusion_criterion_met": true
+}

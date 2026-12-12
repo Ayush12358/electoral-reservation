@@ -28,6 +28,7 @@ fi
 "$PYTHON_BIN" experiments/interaction_model.py
 "$PYTHON_BIN" experiments/sc_st_analysis.py
 "$PYTHON_BIN" experiments/measurement_validation_suite.py
+"$PYTHON_BIN" experiments/clustered_se_robustness.py
 "$PYTHON_BIN" experiments/fuzzy_match_sensitivity.py
 "$PYTHON_BIN" experiments/apply_entity_resolution_adjudication.py
 "$PYTHON_BIN" experiments/fuzzy_link_prioritization.py
@@ -41,6 +42,7 @@ if [[ "$RUN_EXTENDED" == "1" ]]; then
   "$PYTHON_BIN" experiments/tcpd_future_performance_validation.py
   "$PYTHON_BIN" experiments/convergent_validation.py
   "$PYTHON_BIN" experiments/committee_validation.py
+  "$PYTHON_BIN" experiments/cabinet_rank_validation.py
   "$PYTHON_BIN" experiments/exit_test_sensitivity.py
   "$PYTHON_BIN" experiments/exit_test_breadth_benchmark.py
   "$PYTHON_BIN" experiments/vidhansabha_replication.py
